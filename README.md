@@ -1,13 +1,13 @@
 # bnx — npx for crates
 
-Run a crate by name without installing it globally. bnx finds a prebuilt
-binary for your platform, caches it, and runs it.
+Run a tool by crate or executable name without installing it globally.
+bnx finds a prebuilt binary for your platform, caches it, and runs it.
 
 ```sh
-bnx just --version                   # runs just
+bnx just --version                    # runs just
 bnx links ripgrep                     # print indexed URLs for all targets
-bnx ripgrep --version                 # runs rg
-bnx fd-find Cargo.toml                # passes the pattern to fd
+bnx rg --version                      # runs rg from ripgrep
+bnx fd Cargo.toml                     # runs fd from fd-find
 bnx roger-wilco@0.1.7 roger mcp       # multi-bin crate: name the bin
 ```
 
@@ -26,8 +26,8 @@ cargo install bnx
 
 ## How it works
 
-1. Resolves `crate@version` against crates.io (`@latest` default, cached for
-   1 h to avoid a network request on each run).
+1. Looks up the name in the index, then resolves the selected crate's version
+   on crates.io (`@latest` by default, cached for an hour).
 2. For an exact index hit, downloads the archive from the publisher, checks
    the pinned SHA-256, and installs only the named files at the recorded paths.
    A failed check stops the indexed install. Linux glibc hosts can use musl builds.
@@ -44,12 +44,17 @@ for the first to finish installing and then uses the cache.
 
 ## Binary lookup
 
-`bnx just` fetches the part of the [binary index](https://github.com/JangMan-J/bnx/tree/automation/backfill/links)
-that contains `just`. The lookup key is the crate name, even when the executable
-has a different name (`fd-find` runs `fd`). If a crate has several executables
-and none matches the crate name, supply the binary name after the crate.
+An exact crate name in the [index](https://github.com/JangMan-J/bnx/tree/automation/backfill/links)
+wins. Otherwise, bnx looks for crates that provide the executable. For example,
+`bnx rg pattern` runs `rg` from `ripgrep`, passing `pattern` through unchanged.
+If the index has no match, bnx tries the original name as a crate on crates.io.
 
-`bnx links crate[@version]` prints download URLs without installing anything.
+When several crates provide the same command, bnx lists them alphabetically.
+Enter a number or press Enter for the first provider. Without a terminal, bnx
+lists the choices and exits instead of reading piped input. In scripts, name
+the crate and binary explicitly, for example `bnx fastgrep grep pattern`.
+
+`bnx links name[@version]` prints download URLs without installing anything.
 Both commands cache index files for an hour. Offline, bnx uses the cache and
 a [small bundled index](index/links.json). A missing entry doesn't mean the
 publisher has no binaries.
@@ -64,7 +69,8 @@ and executable headers inside the archives. It doesn't run or vet the programs.
 
 Actions publishes the resulting links and the scan checkpoint together on
 `automation/backfill`. Failed checks leave the previous mapping intact. Each
-`links/xx.json` contains crates whose names hash to the same first SHA-256 byte.
+`links/xx.json` lists providers by the first SHA-256 byte of the requested
+crate or executable name.
 The client reads these files directly, so new entries need no PR or bnx upgrade.
 The index supplies download URLs and hashes; only run software you trust.
 

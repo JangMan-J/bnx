@@ -24,15 +24,16 @@ fn usage() -> ! {
         "bnx — npx for crates
 
 usage:
-  bnx <crate>[@<version>] [bin] [args...]   run a crate binary (cached)
-  bnx links <crate>[@<version>]             print indexed archive URLs for all targets
+  bnx <name>[@<version>] [args...]          run by crate or executable name
+  bnx <crate>[@<version>] <bin> [args...]   choose a provider explicitly
+  bnx links <name>[@<version>]              print indexed archive URLs for all targets
   bnx list                                  list cached binaries
   bnx gc [--max-age-days N]                 remove cache entries not used in N days (default 30)
   bnx --version                             print the bnx version
   bnx --help                                this help
 
 examples:
-  bnx ripgrep --version                     run the crate’s only binary (rg)
+  bnx rg --version                          run rg from the ripgrep crate
   bnx roger-wilco@0.1.7 roger mcp           multi-bin crate: name the bin
   bnx roger-wilco roger mcp                 'roger' matches a bin in metadata, rest are args
 

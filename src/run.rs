@@ -5,12 +5,21 @@ use std::process::ExitCode;
 use anyhow::{Context, Result, bail};
 
 use crate::spec::Spec;
-use crate::{cache, crates_io, install};
+use crate::{cache, crates_io, index, install};
 
 pub fn run(spec: &Spec, rest: &[String]) -> Result<ExitCode> {
-    let version = crates_io::resolve(&spec.name, spec.version.as_deref())?;
+    let (krate, release) = index::resolve(spec, index::Lookup::Run)?;
+    let version = crates_io::resolve(&krate, spec.version.as_deref())?;
+    let pin = index::for_host(release, &version)?;
+    let outcome = install::ensure(&krate, &version, pin)?;
+    if krate != spec.name {
+        // The command already selects a binary. Its first argument is data.
+        if !outcome.bins.contains(&spec.name) {
+            bail!("{krate} {version} does not provide {}", spec.name);
+        }
+        return exec(&krate, &outcome, &spec.name, rest);
+    }
 
-    let outcome = install::ensure(&spec.name, &version, None)?;
     // A positional argument is a selector only if it names an installed binary.
     let (bin, args) = if let Some((first, tail)) = rest.split_first()
         && outcome.bins.contains(first)

@@ -1,6 +1,7 @@
 //! Publisher archives indexed by crate, version and host.
 use std::collections::BTreeMap;
 use std::fs;
+use std::io::{self, IsTerminal};
 use std::time::Duration;
 
 use anyhow::{Context, Result, ensure};
@@ -81,26 +82,90 @@ fn worker_links(name: &str) -> Option<Links> {
     download_shard(key, &path).ok().or(cached)
 }
 
-fn lookup(name: &str, version: Option<&str>) -> Result<Option<Release>> {
-    let requested = |r: &Release| version.is_none_or(|v| v == r.version);
-    if let Some(path) = std::env::var_os("BNX_INDEX") {
+pub enum Lookup {
+    Run,
+    Links,
+}
+
+/// Pick the crate before resolving its version. A command like "rg" can
+/// itself be registered on crates.io without being an indexed provider.
+pub fn resolve(spec: &Spec, mode: Lookup) -> Result<(String, Option<Release>)> {
+    let name = &spec.name;
+    let mut links = if let Some(path) = std::env::var_os("BNX_INDEX") {
         let data = fs::read(path).context("reading BNX_INDEX")?;
-        return Ok(serde_json::from_slice::<Links>(&data)?
-            .remove(name)
-            .filter(requested));
+        serde_json::from_slice::<Links>(&data)?
+    } else {
+        let mut links = worker_links(name).unwrap_or_default();
+        let bundled: Links = serde_json::from_str(include_str!("../index/links.json"))?;
+        for (krate, release) in bundled {
+            if links.get(&krate).is_none_or(|live| {
+                spec.version.as_ref() == Some(&release.version) && live.version != release.version
+            }) {
+                links.insert(krate, release);
+            }
+        }
+        links
+    };
+
+    if let Some(release) = links.remove(name) {
+        return Ok((name.clone(), Some(release)));
     }
-    if let Some(pin) = worker_links(name)
-        .and_then(|mut links| links.remove(name))
-        .filter(requested)
-    {
-        return Ok(Some(pin));
+    links.retain(|krate, release| {
+        Spec::valid_name(krate) && release.targets.values().any(|a| a.bins.contains_key(name))
+    });
+    if links.is_empty() {
+        return Ok((name.clone(), None));
     }
-    let mut bundled: Links = serde_json::from_str(include_str!("../index/links.json"))?;
-    Ok(bundled.remove(name).filter(requested))
+    let provider = choose(spec, &links, mode)?;
+    let release = links.remove(&provider);
+    Ok((provider, release))
+}
+
+fn choose(spec: &Spec, providers: &Links, mode: Lookup) -> Result<String> {
+    let name = &spec.name;
+    let names: Vec<_> = providers.keys().collect();
+    if names.len() == 1 {
+        return Ok(names[0].clone());
+    }
+    eprintln!(":: There are {} providers for {name}:", names.len());
+    let version = spec
+        .version
+        .as_ref()
+        .map(|v| format!("@{v}"))
+        .unwrap_or_default();
+    for (i, krate) in names.iter().enumerate() {
+        let command = match mode {
+            Lookup::Run => format!("bnx {krate}{version} {name}"),
+            Lookup::Links => format!("bnx links {krate}{version}"),
+        };
+        eprintln!("   {}) {krate}  ({command})", i + 1);
+    }
+    let stdin = io::stdin();
+    ensure!(
+        stdin.is_terminal() && io::stderr().is_terminal(),
+        "multiple providers for {name}; specify the crate explicitly"
+    );
+    loop {
+        eprint!("Enter a number (default=1): ");
+        let mut line = String::new();
+        ensure!(stdin.read_line(&mut line)? != 0, "selection cancelled");
+        let choice = line.trim();
+        let n = if choice.is_empty() {
+            1
+        } else {
+            choice.parse().unwrap_or(0)
+        };
+        if (1..=names.len()).contains(&n) {
+            return Ok(names[n - 1].clone());
+        }
+        eprintln!("Choose a number from 1 to {}.", names.len());
+    }
 }
 
 pub fn links(spec: &Spec) -> Result<()> {
-    let r = lookup(&spec.name, spec.version.as_deref())?
+    let (_, release) = resolve(spec, Lookup::Links)?;
+    let r = release
+        .filter(|r| spec.version.as_ref().is_none_or(|v| *v == r.version))
         .context("no indexed links for this crate/version (other releases may exist)")?;
     for archive in r.targets.values() {
         println!("{}", archive.url);
@@ -108,8 +173,8 @@ pub fn links(spec: &Spec) -> Result<()> {
     Ok(())
 }
 
-pub fn for_host(name: &str, version: &str) -> Result<Option<(String, Archive)>> {
-    if let Some(mut release) = lookup(name, Some(version))? {
+pub fn for_host(release: Option<Release>, version: &str) -> Result<Option<(String, Archive)>> {
+    if let Some(mut release) = release.filter(|r| r.version == version) {
         for target in crate::target::candidates() {
             if let Some(archive) = release.targets.remove(&target) {
                 ensure!(

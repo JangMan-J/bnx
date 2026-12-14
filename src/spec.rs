@@ -8,6 +8,13 @@ pub struct Spec {
 }
 
 impl Spec {
+    pub fn valid_name(name: &str) -> bool {
+        !name.is_empty()
+            && name
+                .bytes()
+                .all(|c| c.is_ascii_alphanumeric() || matches!(c, b'-' | b'_'))
+    }
+
     pub fn parse(s: &str) -> Result<Self, String> {
         let (name, version) = match s.split_once('@') {
             Some((n, v)) => {
@@ -19,11 +26,7 @@ impl Spec {
             }
             None => (s, None),
         };
-        if name.is_empty()
-            || !name
-                .chars()
-                .all(|c| c.is_ascii_alphanumeric() || c == '-' || c == '_')
-        {
+        if !Self::valid_name(name) {
             return Err(format!("invalid crate name in spec {s:?}"));
         }
         if let Some(v) = version.as_deref()

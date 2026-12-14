@@ -22,8 +22,11 @@ fn lock_path(krate: &str, version: &str) -> PathBuf {
         .join(format!("install-{krate}-{version}.lock"))
 }
 
-pub fn ensure(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outcome> {
-    let pin = index::for_host(krate, version)?;
+pub fn ensure(
+    krate: &str,
+    version: &str,
+    pin: Option<(String, index::Archive)>,
+) -> Result<Outcome> {
     if let Some(hit) = cached(krate, version, pin.as_ref()) {
         return Ok(hit);
     }
@@ -41,7 +44,7 @@ pub fn ensure(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outc
     } else if let Some((target, archive)) = pin {
         install_indexed(krate, version, target, archive)
     } else {
-        ensure_locked(krate, version, want_bin)
+        ensure_locked(krate, version)
     };
     let _ = lock_file.unlock();
     result
@@ -131,20 +134,12 @@ fn install_indexed(
     })
 }
 
-fn ensure_locked(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outcome> {
+fn ensure_locked(krate: &str, version: &str) -> Result<Outcome> {
     let manifest = crates_io::fetch_manifest(krate, version)?;
     let bins = binstall::known_bins(&manifest, krate);
-    let install_bins: Vec<String> = match want_bin {
-        Some(b) if bins.contains(&b.to_string()) => vec![b.to_string()],
-        Some(b) => bail!(
-            "{krate} {version} has no binary {b:?} (available: {})",
-            bins.join(", ")
-        ),
-        None => bins.clone(),
-    };
     let meta = binstall::parse(&manifest);
 
-    match try_prebuilt(krate, version, &meta, &install_bins) {
+    match try_prebuilt(krate, version, &meta, &bins) {
         Ok(target) => {
             let dir = cache::entry_dir(krate, version, &target);
             cache::touch(&dir);
