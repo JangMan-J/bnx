@@ -1,5 +1,5 @@
 {
-  "cursor": 1500,
+  "cursor": 1800,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -337,10 +337,10 @@
     "techverseodyssey/aerosync": "aerosync: aerosync@0.3.0: not published or yanked; keeping previous index",
     "nficano/debaser": "debaser: debaser-v0.1.12-aarch64-unknown-linux-gnu.tar.gz: missing or conflicting SHA-256",
     "andrewpberg/supp": "supp: supp@0.3.3: not published or yanked; keeping previous index",
-    "knst0/reveal": "reveal: reveal-aarch64-apple-darwin.tar.gz: missing binaries {'info-plist', 'gen-icons'}",
+    "knst0/reveal": "reveal: reveal-aarch64-apple-darwin.tar.gz: missing binaries {'gen-icons', 'info-plist'}",
     "luxass/agent-repos": "agent-repos: agent-repos-0.0.5-x86_64-pc-windows-msvc.zip: missing binaries {'agent-repos'}",
     "ractive/hoppy": "hoppy-cli: hoppy-v0.10.0-aarch64-apple-darwin.tar.gz: missing binaries {'fixture-refresh'}",
-    "dnvt/termiflow": "termiflow: termiflow-v0.2.9-aarch64-apple-darwin.tar.gz: missing binaries {'cargo-metadata-to-graph', 'graph-to-mermaid'}",
+    "dnvt/termiflow": "termiflow: termiflow-v0.2.9-aarch64-apple-darwin.tar.gz: missing binaries {'graph-to-mermaid', 'cargo-metadata-to-graph'}",
     "getappz/agentflare": "agentflare: agentflare@1.8.1: not published or yanked; keeping previous index",
     "drm3labs-oss/drm3-rpc-pool": "drm3-rpc-pool: drm3-rpc-pool@0.2.9: not published or yanked; keeping previous index",
     "user123cy/esmeril": "esmeril: File is not a zip file",
@@ -357,13 +357,13 @@
     "eugenehp/emotibit-rs": "emotibit: emotibit-0.1.1-x86_64-pc-windows-msvc.zip: missing binaries {'emotibit', 'emotibit-flash'}",
     "stondo/hxr": "hxr-picker: hxr-picker@0.8.0: not published or yanked; keeping previous index",
     "dariodaddamio/lock": "lock-hook: lock-hook@0.3.6: not published or yanked; keeping previous index",
-    "classevelabs/rai": "classeve-rai-infer: rai-0.2.6-aarch64-apple-darwin.tar.gz: missing binaries {'bw-bench', 'profile-fwd', 'gemm-bench'}",
+    "classevelabs/rai": "classeve-rai-infer: rai-0.2.6-aarch64-apple-darwin.tar.gz: missing binaries {'gemm-bench', 'bw-bench', 'profile-fwd'}",
     "velvet-tiger/jumble": "jumble: jumble@1.0.0: not published or yanked; keeping previous index",
     "lightjunction/ssmcp": "ssmcp: ssmcp@0.27.2: not published or yanked; keeping previous index",
     "developjik/damon-agent-core": "damon-core: damon-aarch64-apple-darwin.tar.gz: ambiguous or unsafe member damond",
     "mostrop2p/serbero": "serbero: serbero-v0.2.6-aarch64-apple-darwin.tar.gz: missing binaries {'serbero-eval'}",
     "indus-stack/rekuiper": "rekuiper-cli: rekuiper-v2026.12.1-aarch64-apple-darwin.tar.gz: missing binaries {'rekuiper'}",
-    "eagleoutice/satex-analyzer": "satex-analyzer: satex-0.2.7-aarch64-apple-darwin.tar.gz: missing binaries {'satex-vscode', 'satex-doc', 'satex-oracle', 'satex-playground'}",
+    "eagleoutice/satex-analyzer": "satex-analyzer: satex-0.2.7-aarch64-apple-darwin.tar.gz: missing binaries {'satex-vscode', 'satex-oracle', 'satex-playground', 'satex-doc'}",
     "prongbang/shlane": "shlane: shlane@0.5.5: not published or yanked; keeping previous index",
     "glennib/chairlift": "chairlift: chairlift-x86_64-pc-windows-msvc.zip: missing binaries {'corpus'}",
     "chaliy/trickery": "trickery: trickery@0.1.4: not published or yanked; keeping previous index",
@@ -376,7 +376,7 @@
     "nabbisen/mimlys": "mimlys: mimlys-0.15.0-aarch64-apple-darwin.tar.gz: missing binaries {'mimlys-probe-tool', 'mimlys-mcp-testserver', 'mimlys-testloop'}",
     "qxide-lang/qxide": "qxide: qxide@0.9.0: not published or yanked; keeping previous index",
     "syshin0116/clidex": "clidex: clidex-aarch64-apple-darwin.tar.gz: missing binaries {'build_index'}",
-    "starfield17/wordglide": "wordglide: wordglide-v0.7.0-aarch64-apple-darwin.tar.gz: missing binaries {'dict-bench', 'dict-build'}",
+    "starfield17/wordglide": "wordglide: wordglide-v0.7.0-aarch64-apple-darwin.tar.gz: missing binaries {'dict-build', 'dict-bench'}",
     "othmaneblial/rusdox": "rusdox: rusdox-aarch64-apple-darwin.tar.gz: missing binaries {'stress_1000_pages', 'generate_stress_1000_pages_yaml'}",
     "bitbrew-dev/cj-rs": "cj-rs: cj-rs-1.0.1-aarch64-apple-darwin.tar.gz: missing binaries {'cj-test-tool'}",
     "loong10k/diskgraph": "diskgraph-cli: diskgraph-x86_64-pc-windows-msvc.zip: missing binaries {'diskgraph'}",
@@ -52908,20 +52908,20 @@
         "prefix": "cant"
       },
       {
-        "version": "0.0.38",
+        "version": "0.0.39",
         "targets": {
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/cantainer/cantainer/releases/download/v0.0.38/cant-v0.0.38-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "cd3ed94912ef0052bd5bd64f975c5254d02095ddf4d3074700756048cdc25018",
+            "url": "https://github.com/cantainer/cantainer/releases/download/v0.0.39/cant-v0.0.39-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "27cfe5148ce0d3f7ea6e0c8e02ffd38833ba3416f8482692b32e4fa721f142ab",
             "bins": {
-              "cant": "cant-v0.0.38-aarch64-unknown-linux-musl/cant"
+              "cant": "cant-v0.0.39-aarch64-unknown-linux-musl/cant"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/cantainer/cantainer/releases/download/v0.0.38/cant-v0.0.38-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "603237bce36dff7726f40b5a57f47abf6e4e5b89849e526f6bc08566cea561d3",
+            "url": "https://github.com/cantainer/cantainer/releases/download/v0.0.39/cant-v0.0.39-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "7f708d7b7e4387a1616f9f37c18d1b5fa8515e3a14a5834885a80db3907f9faa",
             "bins": {
-              "cant": "cant-v0.0.38-x86_64-unknown-linux-musl/cant"
+              "cant": "cant-v0.0.39-x86_64-unknown-linux-musl/cant"
             }
           }
         }
@@ -56202,60 +56202,60 @@
         ]
       },
       {
-        "version": "2.2.3",
+        "version": "2.2.4",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-aarch64-apple-darwin.tar.gz",
-            "sha256": "2e4e7d6df4c12c4612cfdc2bf03aaea67237ba8c72e2de2604e37578a56fab23",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-aarch64-apple-darwin.tar.gz",
+            "sha256": "b4b16220dd658cb6ed2d933e6ca4ad641a7998e5ba1624b698e7aef1d6b1105b",
             "bins": {
               "arks": "arks-aarch64-apple-darwin/arks"
             }
           },
           "aarch64-pc-windows-msvc": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-aarch64-pc-windows-msvc.zip",
-            "sha256": "7c2c5bf976414c446f2291fadbc7c22dbb7865472baa7666d48eca61c06ad25b",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-aarch64-pc-windows-msvc.zip",
+            "sha256": "012b39aec0ab42f5eff2a0d9a33b41a299a4a8603df679334fc880e2797123cb",
             "bins": {
               "arks": "arks-aarch64-pc-windows-msvc/arks.exe"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "47d7c512d164c6b39a2081f0924a561876267853356242035b1f576d624d0651",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "58d4786f94f6a386f255ef5b218f24b1c1ff8707feed4075e967e8f400819b30",
             "bins": {
               "arks": "arks-aarch64-unknown-linux-gnu/arks"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "eba1a4775c4f0512032e883846248ef2084125f8274f4c7437015312e67dd6a7",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "6b54023be66e8c6d183511b48d9159b267cc146f4e075f5f4420ebb9528e27ec",
             "bins": {
               "arks": "arks-aarch64-unknown-linux-musl/arks"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-x86_64-apple-darwin.tar.gz",
-            "sha256": "e127612cb10a265b6234bff7d362a52daf87ebaf19120fcd75b5845c64443654",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-x86_64-apple-darwin.tar.gz",
+            "sha256": "404e1b50a228be7e00437bd42e578b306048b79f17e29ed84ee8e153d12aece0",
             "bins": {
               "arks": "arks-x86_64-apple-darwin/arks"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-x86_64-pc-windows-msvc.zip",
-            "sha256": "f3292932a1cc7b7780c8733c46d7778ff9b85bb3c386621222b3e07b02888950",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-x86_64-pc-windows-msvc.zip",
+            "sha256": "adca775437c22c62ce72e548e8ee0d94b7875496f0c91fa8d886c9ea6feb93fd",
             "bins": {
               "arks": "arks-x86_64-pc-windows-msvc/arks.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "122a990ed96ec6d6ea8032ec64ea092d53422262f007aded3ddba70ec084d9e9",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "3bbba91bfe332e6e1380b99a69ffcce85b674626c501347bd7034ed3042be5d1",
             "bins": {
               "arks": "arks-x86_64-unknown-linux-gnu/arks"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/modootoday/arks/releases/download/v2.2.3/arks-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "4a0b6d19e576e4abbd95853a4ba67f73439d73e1f2515cdfd990cce3d06536e1",
+            "url": "https://github.com/modootoday/arks/releases/download/v2.2.4/arks-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "faf59ffde8a7fb997b731f2a939c33af3c86434849120d984aa3b59d9bcf3d29",
             "bins": {
               "arks": "arks-x86_64-unknown-linux-musl/arks"
             }
