@@ -1,4 +1,171 @@
 {
+  "aprender-db": {
+    "targets": {
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "aprender-db": "aprender-db-v0.76.1-aarch64-unknown-linux-gnu/aprender-db"
+        },
+        "sha256": "81eff61c3aa6955fb3891a800c439562da698ca965682f8191164ef9a4184ebc",
+        "url": "https://github.com/paiml/aprender/releases/download/v0.76.1/aprender-db-v0.76.1-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "aprender-db": "aprender-db-v0.76.1-x86_64-unknown-linux-gnu/aprender-db"
+        },
+        "sha256": "be4e5a7e3b09177680b9c79ae0871754925c0e28798460334c21960b1c42bfe3",
+        "url": "https://github.com/paiml/aprender/releases/download/v0.76.1/aprender-db-v0.76.1-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "0.76.1"
+  },
+  "armerge": {
+    "targets": {
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "armerge": "armerge"
+        },
+        "sha256": "58150ac1bb8b87bed390c23db8d4a948d2263a4e6742f0bdfc786d32488d1241",
+        "url": "https://github.com/tux3/armerge/releases/download/v2.2.2/armerge-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "universal-apple-darwin": {
+        "bins": {
+          "armerge": "armerge"
+        },
+        "sha256": "cb21c22fbc2948f2efe4174c70a1bf1a5a222d4e68612438a921dfa704619806",
+        "url": "https://github.com/tux3/armerge/releases/download/v2.2.2/armerge-universal-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "armerge": "armerge.exe"
+        },
+        "sha256": "fa50d11ec9a6ebb183c9a783593eb06d192f9fd28875f3e2831cd753be3a1dc6",
+        "url": "https://github.com/tux3/armerge/releases/download/v2.2.2/armerge-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "armerge": "armerge"
+        },
+        "sha256": "6d8406445bfd483409f5f0075ce8095d1c3766fd5adb4e7f5fb3692df510ab5d",
+        "url": "https://github.com/tux3/armerge/releases/download/v2.2.2/armerge-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "2.2.2"
+  },
+  "atuin": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "atuin": "atuin-aarch64-apple-darwin/atuin"
+        },
+        "sha256": "5cd735f8522a202249b371707dab09bd78669c557fac6c31360878fe7a861c34",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "atuin": "atuin.exe"
+        },
+        "sha256": "0feada6ab26c232ee25aafde2cba88d8b76aa550ceb3ad45098f243ed0ae07d2",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-pc-windows-msvc.zip"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "atuin": "atuin-aarch64-unknown-linux-gnu/atuin"
+        },
+        "sha256": "a913dc6c1bc365b0de1f846908eb53a722ea81b2a9e7f326865a0e4d17af8430",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "atuin": "atuin-aarch64-unknown-linux-musl/atuin"
+        },
+        "sha256": "8848770807b2a9916d644ab84353f6f897b00ed5f9607d9c06b00d24d48621ba",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "atuin": "atuin-x86_64-apple-darwin/atuin"
+        },
+        "sha256": "0ac4b1ffcb82154043eee3a45e037b257daccf8ceaa951b21f188cb092546755",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "atuin": "atuin.exe"
+        },
+        "sha256": "5b1a9e2f726201a734c462a812f41c50525dacda4750c39635816777e68d5ab0",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "atuin": "atuin-x86_64-unknown-linux-gnu/atuin"
+        },
+        "sha256": "666c459d10732bc675bb97c04b335bde3726702bc3a2108c78660cdd2f439f30",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "atuin": "atuin-x86_64-unknown-linux-musl/atuin"
+        },
+        "sha256": "f497f5c9af88c45f2015683330d292939ede572283f86b11bf97102d221e0119",
+        "url": "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "18.28.0"
+  },
+  "bacon": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-aarch64-apple-darwin/bacon"
+        },
+        "sha256": "c9a2106073b5421ace629a1b149a342069e36146cc86aa30e5ed3dfbfa16e3f5",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-aarch64-unknown-linux-gnu/bacon"
+        },
+        "sha256": "2d58dfc5fd74b03647fcad1deb696ee74ebcbac9c838fa04a81f56c6bb5014e4",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-aarch64-unknown-linux-musl/bacon"
+        },
+        "sha256": "a8113f7a22a4ce76ee0b5b7626dbd90eca30f9acb12a849ade4347fcb4dfbea6",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-x86_64-apple-darwin/bacon"
+        },
+        "sha256": "1398bacade8963e3fbbb7c48ee12a65504777b5ed6d3aa34f3bac9106a8354e4",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-gnu": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-x86_64-pc-windows-gnu/bacon.exe"
+        },
+        "sha256": "67548183923cc452eefce93b768bf8e624bdd67007eb06a62a8908a7d292a462",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-pc-windows-gnu.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-x86_64-unknown-linux-gnu/bacon"
+        },
+        "sha256": "8c79e6817b41c3f48307797654b430afdc5af95581b8f16de5a715f036849c7f",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "bacon": "bacon-v3.27.0-x86_64-unknown-linux-musl/bacon"
+        },
+        "sha256": "3450503b6c2e6f11d13d1cad868c4ebf5f95d455204d7305a0e69bb86dd64654",
+        "url": "https://github.com/Canop/bacon/releases/download/v3.27.0/bacon-v3.27.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "3.27.0"
+  },
   "bat": {
     "targets": {
       "aarch64-apple-darwin": {
@@ -94,6 +261,190 @@
       }
     },
     "version": "0.27.0"
+  },
+  "cargo-auditable": {
+    "targets": {
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "cargo-auditable": "cargo-auditable.exe"
+        },
+        "sha256": "ad556313642a13e4f883b86f137299873f304fbd0bcfe25daee3860c25b3193d",
+        "url": "https://github.com/rust-secure-code/cargo-auditable/releases/download/v0.7.8/cargo-auditable-aarch64-pc-windows-msvc.zip"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "cargo-auditable": "cargo-auditable.exe"
+        },
+        "sha256": "c6c104a0f9d9ca84d907eff894a07ac8d21072fd30b243b989849548da46904f",
+        "url": "https://github.com/rust-secure-code/cargo-auditable/releases/download/v0.7.8/cargo-auditable-x86_64-pc-windows-msvc.zip"
+      }
+    },
+    "version": "0.7.8"
+  },
+  "cargo-dist": {
+    "targets": {
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "dist": "dist.exe"
+        },
+        "sha256": "7bb53fbc998321f77a3bbb044084a52747c8ed041cf6d6a604802aa57b9c80c6",
+        "url": "https://github.com/axodotdev/cargo-dist/releases/download/v0.34.0/cargo-dist-x86_64-pc-windows-msvc.zip"
+      }
+    },
+    "version": "0.34.0"
+  },
+  "cargo-outdated": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "cargo-outdated": "cargo-outdated"
+        },
+        "sha256": "8a13987870605e6e9d27db67a3c7c3cd8e297a79295a73f04549d9909b7be5d9",
+        "url": "https://github.com/kbknapp/cargo-outdated/releases/download/v0.20.0/cargo-outdated-0.20.0-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "cargo-outdated": "cargo-outdated.exe"
+        },
+        "sha256": "23a7a5bed5678feb5c1cc49cec8786a1ca5c96788c429e5990d7850a886b502f",
+        "url": "https://github.com/kbknapp/cargo-outdated/releases/download/v0.20.0/cargo-outdated-0.20.0-aarch64-pc-windows-msvc.zip"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "cargo-outdated": "cargo-outdated"
+        },
+        "sha256": "369ee40d1e27e072eee4c77bc16216d73111f7249dbb440ecb32542d1bee4505",
+        "url": "https://github.com/kbknapp/cargo-outdated/releases/download/v0.20.0/cargo-outdated-0.20.0-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "cargo-outdated": "cargo-outdated"
+        },
+        "sha256": "537353aa5690e74a7827a012a13583a3525bb6ef8091ba161d8c1236c26d2972",
+        "url": "https://github.com/kbknapp/cargo-outdated/releases/download/v0.20.0/cargo-outdated-0.20.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "cargo-outdated": "cargo-outdated.exe"
+        },
+        "sha256": "3e81831460509ab931a52b8c377f743a07b4be8c83b1b92d2c0e2ed683c2a527",
+        "url": "https://github.com/kbknapp/cargo-outdated/releases/download/v0.20.0/cargo-outdated-0.20.0-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "cargo-outdated": "cargo-outdated"
+        },
+        "sha256": "537fecfc25b29389759b939e0ee7ed5a22eeaedc2ff26c3baf051237b87f017b",
+        "url": "https://github.com/kbknapp/cargo-outdated/releases/download/v0.20.0/cargo-outdated-0.20.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.20.0"
+  },
+  "cargo-tarpaulin": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "9d9a91ee39a0634fe0640490d90547110c8bc29683ea5ce2a4c1ffa22ab85aa2",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "3e83380a5f3a4060b48fb5f600070fb1a7b3c847ffab599dbe930bc21562fe5a",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "b635f1392034a82694bc41290196ba97abf25c8c1491a4b739c3d44150b216c5",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "universal-apple-darwin": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "2894b4186fece0e85da74ca34fcd367ccb119ac027ff23f3b81a56f8865662c8",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-universal-apple-darwin.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "cd1330f63224a7b261822612375329642a1b1429fa460f07dc0faae04e3defd6",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin.exe"
+        },
+        "sha256": "d7f09990c911295b884d9a7d851e47c55146ddfa0816cebd7529c0af2e41302e",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "8a9e110c473b953e881835aa56046ea5aef560874de7744042b435b69c26e27a",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "cargo-tarpaulin": "cargo-tarpaulin"
+        },
+        "sha256": "ffaa9962907e420269960e40a58a175cbfd83624051af48cc6b9c7a5ba537d1b",
+        "url": "https://github.com/xd009642/tarpaulin/releases/download/0.38.1/cargo-tarpaulin-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.38.1"
+  },
+  "diffutils": {
+    "targets": {
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "diffutils": "diffutils.exe"
+        },
+        "sha256": "69063ab317b737314ac509a1db0edee4be0b75892ac098969104103d9748e413",
+        "url": "https://github.com/uutils/diffutils/releases/download/v0.6.0/diffutils-x86_64-pc-windows-msvc.zip"
+      }
+    },
+    "version": "0.6.0"
+  },
+  "dora-cli": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "dora": "dora-cli-aarch64-apple-darwin/dora"
+        },
+        "sha256": "39cbd4b5995107492f903663c8259c4068ba5d411833c4b787a19833cfa44335",
+        "url": "https://github.com/dora-rs/dora/releases/download/v1.2.0/dora-cli-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "dora": "dora-cli-aarch64-unknown-linux-gnu/dora"
+        },
+        "sha256": "132a8c4c0d9e988cadcd2112c7a6b8483ccc9134d54d2643de42c4b4dc583d31",
+        "url": "https://github.com/dora-rs/dora/releases/download/v1.2.0/dora-cli-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "dora": "dora.exe"
+        },
+        "sha256": "b4f62d7a6e494df83abd4b43b27fb1032c8db4d3f058e3072246f89a56e62759",
+        "url": "https://github.com/dora-rs/dora/releases/download/v1.2.0/dora-cli-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "dora": "dora-cli-x86_64-unknown-linux-gnu/dora"
+        },
+        "sha256": "ba28decf95f0de9d0d242e1e3630e499afc6b59c1c31f00343b94240a7a60fb6",
+        "url": "https://github.com/dora-rs/dora/releases/download/v1.2.0/dora-cli-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "1.2.0"
   },
   "fd-find": {
     "targets": {
@@ -204,6 +555,492 @@
       }
     },
     "version": "10.5.2"
+  },
+  "fuel-core-bin": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "fuel-core": "fuel-core-0.48.5-aarch64-apple-darwin/fuel-core"
+        },
+        "sha256": "b590c2c9ca077c66a35926e648bd637859947101d81f2c1560bdb104c01dd24c",
+        "url": "https://github.com/FuelLabs/fuel-core/releases/download/v0.48.5/fuel-core-0.48.5-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "fuel-core": "fuel-core-0.48.5-aarch64-unknown-linux-gnu/fuel-core"
+        },
+        "sha256": "fcd945fc58776a4a75ec2305794d981aaa2015b44fb41a68f6183c2c98e1d87a",
+        "url": "https://github.com/FuelLabs/fuel-core/releases/download/v0.48.5/fuel-core-0.48.5-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "fuel-core": "fuel-core-0.48.5-x86_64-apple-darwin/fuel-core"
+        },
+        "sha256": "50f7264baa1a88717f4570d6f37003a16d57520e3dd74a03c1672773c41271c8",
+        "url": "https://github.com/FuelLabs/fuel-core/releases/download/v0.48.5/fuel-core-0.48.5-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "fuel-core": "fuel-core-0.48.5-x86_64-unknown-linux-gnu/fuel-core"
+        },
+        "sha256": "e8212a3501bd16f600bfb7def2b70b248ccadbc26f33c9ec706ccac666bc87b2",
+        "url": "https://github.com/FuelLabs/fuel-core/releases/download/v0.48.5/fuel-core-0.48.5-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "0.48.5"
+  },
+  "iroh-relay": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "iroh-relay": "./iroh-relay"
+        },
+        "sha256": "6e9931ffbbcf697541bbe8ec5ce2c94e466256094a3bf655ede0b9eadb28c2ed",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "iroh-relay": "./iroh-relay"
+        },
+        "sha256": "070782ee10d5eaa9c9a07250a9ca8c5fd48485ff9b194df2f2d5786dab5567b3",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "iroh-relay": "./iroh-relay"
+        },
+        "sha256": "20ce9b66f2f288e6c7ae7debd3db798c9ae0d3a6d2ed3d16d7ef825377062171",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "iroh-relay": "./iroh-relay"
+        },
+        "sha256": "f259d2ea088c4c8fc73a5b107ecba505fdb23edfa2899b91f1d69fcf135be7d8",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "iroh-relay": "iroh-relay.exe"
+        },
+        "sha256": "da7c9eab71622fc04e43c0cdc036a7764736c177304976375e69f1993d29302f",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "iroh-relay": "./iroh-relay"
+        },
+        "sha256": "15e01332b48af012904863495af7ba096ca5d44cc2972ec33228b86b298d2a0a",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "iroh-relay": "./iroh-relay"
+        },
+        "sha256": "5bae9cb4a5cc08a727d2dc8cb1572908daf1311db60daff863b60cb021f53704",
+        "url": "https://github.com/n0-computer/iroh/releases/download/v1.7.0/iroh-relay-v1.7.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "1.7.0"
+  },
+  "just": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "6574cea774ed4cae12e24b6aa11857de33e80dab4667cf628fd5840df96a2a9d",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "just": "just.exe"
+        },
+        "sha256": "a72808bc8f8028c25aaae87cf26405d2bd85d2769a779380b344c69607216971",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-pc-windows-msvc.zip"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "23871b1702bfd550fb5f901778fd4290ecf2ee034a45a889fbe96d89b188086d",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "arm-unknown-linux-musleabihf": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "080ea650f9aef32e0b371af71dc0c8dc3a355f74007ebbe350dc31d2fb510a02",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-arm-unknown-linux-musleabihf.tar.gz"
+      },
+      "armv7-unknown-linux-musleabihf": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "928e2a0fe5fcade06415c55210608efefe43e985a757ded3e219ac4a13b6ed0e",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-armv7-unknown-linux-musleabihf.tar.gz"
+      },
+      "loongarch64-unknown-linux-musl": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "c6a684e2094e5a762e45765e35e7beac037f83fa44a521cd40221caa3a170179",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-loongarch64-unknown-linux-musl.tar.gz"
+      },
+      "riscv64gc-unknown-linux-musl": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "698951bdc89869cd8a3c0229402944c628e67d1e41e9179d8ef2b35301b666b4",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-riscv64gc-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "036ead9df9bc31dbae9934ae3b4236ed124d0bafcffd33439460ae084d5c9cb7",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "just": "just.exe"
+        },
+        "sha256": "9c5463e2d0974e31bee71346aa5cbf19167de1585a4abc1bae7b3b04604ea9c0",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "just": "just"
+        },
+        "sha256": "409044617b6f06517c1035e55ca38c8c856ff8b650e41bc2aa1ef82d5903a23e",
+        "url": "https://github.com/casey/just/releases/download/1.59.0/just-1.59.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "1.59.0"
+  },
+  "keepawake": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "keepawake": "keepawake-v0.6.1-aarch64-apple-darwin/keepawake"
+        },
+        "sha256": "96f30270ac8f78a2efb920b1e4dd02e1c2dc16f9ead9114c88d5e432baa163d8",
+        "url": "https://github.com/segevfiner/keepawake-rs/releases/download/v0.6.1/keepawake-v0.6.1-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "keepawake": "keepawake-v0.6.1-aarch64-pc-windows-msvc/keepawake.exe"
+        },
+        "sha256": "4e4dd5a6d9362e26604917908fbf88615f897a532f98c72b0fb37129cd1e1270",
+        "url": "https://github.com/segevfiner/keepawake-rs/releases/download/v0.6.1/keepawake-v0.6.1-aarch64-pc-windows-msvc.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "keepawake": "keepawake-v0.6.1-aarch64-unknown-linux-musl/keepawake"
+        },
+        "sha256": "1725a2bbbe0e0baae3bed7389f17b88ed986f665497532cc0f58803dbb3427b3",
+        "url": "https://github.com/segevfiner/keepawake-rs/releases/download/v0.6.1/keepawake-v0.6.1-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "keepawake": "keepawake-v0.6.1-x86_64-apple-darwin/keepawake"
+        },
+        "sha256": "cf20c5de4657cdf83a4e3741861e962bedaaba307d2ee869cb8b01ecd6659551",
+        "url": "https://github.com/segevfiner/keepawake-rs/releases/download/v0.6.1/keepawake-v0.6.1-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "keepawake": "keepawake-v0.6.1-x86_64-pc-windows-msvc/keepawake.exe"
+        },
+        "sha256": "4b8e3803fc333bf4cc1a445036ab036cdfdadcf35aaa8423ff9bfb07e9769a75",
+        "url": "https://github.com/segevfiner/keepawake-rs/releases/download/v0.6.1/keepawake-v0.6.1-x86_64-pc-windows-msvc.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "keepawake": "keepawake-v0.6.1-x86_64-unknown-linux-musl/keepawake"
+        },
+        "sha256": "f1fb1ea7da22206f7c2b30074f2402567f4f1b868cccd623ad3be11781b974ca",
+        "url": "https://github.com/segevfiner/keepawake-rs/releases/download/v0.6.1/keepawake-v0.6.1-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.6.1"
+  },
+  "komac": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "komac": "komac"
+        },
+        "sha256": "ff8d71eb1b8b5e2b2102aa3818312d877ca06faf479cdcad1835ea211cbefe8d",
+        "url": "https://github.com/russellbanks/Komac/releases/download/v2.17.2/komac-2.17.2-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "komac": "komac"
+        },
+        "sha256": "f880bff72f9f634ba72e478fb2f1f0f6bc08f22d5b7c073d636314a23bc1d2de",
+        "url": "https://github.com/russellbanks/Komac/releases/download/v2.17.2/komac-2.17.2-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "komac": "komac"
+        },
+        "sha256": "4165c11f28cec366ca7b0db361960bcd75654a50690f712fed12085ea1daad6b",
+        "url": "https://github.com/russellbanks/Komac/releases/download/v2.17.2/komac-2.17.2-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "komac": "komac"
+        },
+        "sha256": "b03b020eec98acfb0b53e284a6e21815b884be33de6785b97e7a120f0e748966",
+        "url": "https://github.com/russellbanks/Komac/releases/download/v2.17.2/komac-2.17.2-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "2.17.2"
+  },
+  "lscolors": {
+    "targets": {
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-aarch64-unknown-linux-gnu/lscolors"
+        },
+        "sha256": "11d336ebbd71c80a178148428f14d4af39750e4314f9122e98d8ed12c21753d5",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "arm-unknown-linux-gnueabihf": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-arm-unknown-linux-gnueabihf/lscolors"
+        },
+        "sha256": "697f5f2b7a29352bf9de65efa3a45313488682d05ddcdc2bbc5beaee6d31858e",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-arm-unknown-linux-gnueabihf.tar.gz"
+      },
+      "arm-unknown-linux-musleabihf": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-arm-unknown-linux-musleabihf/lscolors"
+        },
+        "sha256": "b92bded31451ad8882fbb986db17cf2478b56a9f08bfec631ec234f7bccf3409",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-arm-unknown-linux-musleabihf.tar.gz"
+      },
+      "i686-pc-windows-msvc": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-i686-pc-windows-msvc/lscolors.exe"
+        },
+        "sha256": "81803a03cc115f587242ec852b83f8d528f1ed0b23ca3160b3d24455c7987501",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-i686-pc-windows-msvc.zip"
+      },
+      "i686-unknown-linux-gnu": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-i686-unknown-linux-gnu/lscolors"
+        },
+        "sha256": "da31497674e75bedba9ed4ec54513abebf8d14046dbe335b0e491775e05882ea",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-i686-unknown-linux-gnu.tar.gz"
+      },
+      "i686-unknown-linux-musl": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-i686-unknown-linux-musl/lscolors"
+        },
+        "sha256": "d4b6efeae02be9f2f313989aeb379befcd0f96fd53712ec92074d7941a503eb4",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-i686-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-x86_64-apple-darwin/lscolors"
+        },
+        "sha256": "8e817cd92e368dad2a32bf4523e1fea74c0987d092dfcabe32ccbee588449f72",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-gnu": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-x86_64-pc-windows-gnu/lscolors.exe"
+        },
+        "sha256": "92edaf679d0daee785a45c672a643ee55ecbedfc6887cc609e6e9c4cb67f8809",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-x86_64-pc-windows-gnu.zip"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-x86_64-pc-windows-msvc/lscolors.exe"
+        },
+        "sha256": "b5dd8f24e7add12fd0a32ff00e03c898eeb1b4c4b7ed629002e9bc1b855cae8b",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-x86_64-unknown-linux-gnu/lscolors"
+        },
+        "sha256": "ae917b96439fa04f91db234db25a946abe317f79ed3f5a89bd569a1bc5621299",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "lscolors": "lscolors-v0.21.0-x86_64-unknown-linux-musl/lscolors"
+        },
+        "sha256": "02a08e8d7f9d6c0f754dd44e39d1d99bfa17b70bb57165f22d84fec9f87adce8",
+        "url": "https://github.com/sharkdp/lscolors/releases/download/v0.21.0/lscolors-v0.21.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.21.0"
+  },
+  "mitts": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "mitts": "mitts"
+        },
+        "sha256": "a2dcee7d6b326b5bd63fe2c9c60f3fc9bf2f0e75ff5846d8a75f3b29b53569ea",
+        "url": "https://github.com/alex09x/mitts/releases/download/v0.5.23/mitts-v0.5.23-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "mitts": "mitts"
+        },
+        "sha256": "c44b5c498d2f37dfa935f9ecd5c8a42806ed610960431be28cc66b5dabcf9d90",
+        "url": "https://github.com/alex09x/mitts/releases/download/v0.5.23/mitts-v0.5.23-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "riscv64gc-unknown-linux-gnu": {
+        "bins": {
+          "mitts": "mitts"
+        },
+        "sha256": "472a45a16a8839576094b9e7de484301c22615717bdc7eec5f5875ea04beb872",
+        "url": "https://github.com/alex09x/mitts/releases/download/v0.5.23/mitts-v0.5.23-riscv64gc-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "mitts": "mitts.exe"
+        },
+        "sha256": "0ce249c1d40362c6a637e851f236e404bfcc6b1e57147da13a17462dadf8a155",
+        "url": "https://github.com/alex09x/mitts/releases/download/v0.5.23/mitts-v0.5.23-x86_64-pc-windows-msvc.tar.gz"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "mitts": "mitts"
+        },
+        "sha256": "1631f2a4d3fff4dd80ca8c0298ddc6a286559f509bf3cb970864a61ae79658bc",
+        "url": "https://github.com/alex09x/mitts/releases/download/v0.5.23/mitts-v0.5.23-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "0.5.23"
+  },
+  "nu": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "nu": "nu-0.117.0-aarch64-apple-darwin/nu"
+        },
+        "sha256": "1d0e642ef3bff22113a82749a0fa24a0126f4fea0db46a5909e56e94a4b57527",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "nu": "nu.exe"
+        },
+        "sha256": "68f4188b0ddb883ec17d9265909e18c4cc551bbd6b61c82fa6c5c641afc3198f",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-pc-windows-msvc.zip"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "nu": "nu-0.117.0-aarch64-unknown-linux-gnu/nu"
+        },
+        "sha256": "e1a4ff6baa2d7976bb51eccfd44295a871cdd0bc69890a5e9b3b83a0abd9acb1",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "nu": "nu-0.117.0-aarch64-unknown-linux-musl/nu"
+        },
+        "sha256": "19966b94ae19f52e2cf0402cb99844ddfa06e2361cf6c77b1b2e29abd17e9188",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "armv7-unknown-linux-gnueabihf": {
+        "bins": {
+          "nu": "nu-0.117.0-armv7-unknown-linux-gnueabihf/nu"
+        },
+        "sha256": "b60d26660a82e88c66f9cca1a7c39be90ba337245f83759dbf876734c7517795",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-gnueabihf.tar.gz"
+      },
+      "armv7-unknown-linux-musleabihf": {
+        "bins": {
+          "nu": "nu-0.117.0-armv7-unknown-linux-musleabihf/nu"
+        },
+        "sha256": "a0a3706dbf31e2f42c0b6ca7d5e73f671f42cdaf6ef56eaf30779ee3d6770c47",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-armv7-unknown-linux-musleabihf.tar.gz"
+      },
+      "loongarch64-unknown-linux-gnu": {
+        "bins": {
+          "nu": "nu-0.117.0-loongarch64-unknown-linux-gnu/nu"
+        },
+        "sha256": "6929e2583a5aebaa9db7aca8d681501bd6af8af768f6cedd1a1c8e18fc641f5a",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-gnu.tar.gz"
+      },
+      "loongarch64-unknown-linux-musl": {
+        "bins": {
+          "nu": "nu-0.117.0-loongarch64-unknown-linux-musl/nu"
+        },
+        "sha256": "1d52ba4304eb57bc8f9f52e6b529a4d80d88e550cb34f7b859648d5074ae5607",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-loongarch64-unknown-linux-musl.tar.gz"
+      },
+      "riscv64gc-unknown-linux-gnu": {
+        "bins": {
+          "nu": "nu-0.117.0-riscv64gc-unknown-linux-gnu/nu"
+        },
+        "sha256": "0fbf1053cc9d9e7563f46b2c871531280bc977214dc9164457fadc2de6cd0ba5",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-riscv64gc-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "nu": "nu-0.117.0-x86_64-apple-darwin/nu"
+        },
+        "sha256": "f44a99227d1fd19d7da9b4a60adbe32bf45700dc25f1a3cb08e4979dee0c1b2f",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "nu": "nu.exe"
+        },
+        "sha256": "8a135f25d3f22f1542107eb117e94628af35ce65402cbc098bfb26914227d3b2",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "nu": "nu-0.117.0-x86_64-unknown-linux-gnu/nu"
+        },
+        "sha256": "33b907da92b0e80bd10fea9fa0e8a1624cabfebd89ee2568e365da3c492ffc68",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "nu": "nu-0.117.0-x86_64-unknown-linux-musl/nu"
+        },
+        "sha256": "2b808786d44af41170a29f8b9a15b5113bb6ea5dda9221098eca932f8a149924",
+        "url": "https://github.com/nushell/nushell/releases/download/0.117.0/nu-0.117.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.117.0"
+  },
+  "oneio": {
+    "targets": {
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "oneio": "oneio"
+        },
+        "sha256": "f2bd40d750d5caa67075fb2e74dddc5686c980c36dcee44a8589a27a68798efc",
+        "url": "https://github.com/bgpkit/oneio/releases/download/v0.28.1/oneio-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "universal-apple-darwin": {
+        "bins": {
+          "oneio": "oneio"
+        },
+        "sha256": "700cf611ca48cfbd2e783eadb1e26b73b30b217d91c7c75a6cd5d542a776d504",
+        "url": "https://github.com/bgpkit/oneio/releases/download/v0.28.1/oneio-universal-apple-darwin.tar.gz"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "oneio": "oneio"
+        },
+        "sha256": "564ef52b01b8195f6d966ea6812c65464d66ef9141d4d5cce359478f9241a79e",
+        "url": "https://github.com/bgpkit/oneio/releases/download/v0.28.1/oneio-x86_64-unknown-linux-gnu.tar.gz"
+      }
+    },
+    "version": "0.28.1"
   },
   "ripgrep": {
     "targets": {
@@ -383,6 +1220,139 @@
     },
     "version": "0.1.7"
   },
+  "rsgen-avro": {
+    "targets": {
+      "x86_64-apple-darwin": {
+        "bins": {
+          "rsgen-avro": "rsgen-avro"
+        },
+        "sha256": "30c062d4a0f4f9cecaa44f8cd32419297ef30b0127a2fa6e044163473d017c5b",
+        "url": "https://github.com/lerouxrgd/rsgen-avro/releases/download/0.19.4/rsgen-avro-0.19.4-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "rsgen-avro": "rsgen-avro"
+        },
+        "sha256": "7551d9858a7b9f19a759f085e57a5ba1a48a9e918ca558e8271c8a60fd3f2558",
+        "url": "https://github.com/lerouxrgd/rsgen-avro/releases/download/0.19.4/rsgen-avro-0.19.4-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.19.4"
+  },
+  "rust-script": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "bd0ae17d4a7969c18840b2bc2e5723b4a271da05205ff221aca5b31c9242876e",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "650059eae66de119bf29853bb4a0820a01a6c278e17b1e6a53f9a0ca6ebc74db",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "0043273166d64c94945cee4a3c593f6741cb186be291418b499b420ce88b66ad",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "universal-apple-darwin": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "6b5161060ce5bb6d1881697183b19b4bd5ae35fc7e615647f00e12f4bae86ef6",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-universal-apple-darwin.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "9c5971131289da92c170f2393e7eaffb33f44dae81c81bfc61d68705ec8ea569",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "rust-script": "rust-script.exe"
+        },
+        "sha256": "9c724d7708929b53b68003e82a9eb0324870615aa6919bf25b7bf898b2c750c5",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "974484518ebd6dbe18f356fd5446171c43dc590d7189c53e7482b36c3af88a4b",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "rust-script": "rust-script"
+        },
+        "sha256": "d6d0e0617f4a9e0dffdc1d9af84f62c77c39bb0504d00457889655c50f80096c",
+        "url": "https://github.com/fornwall/rust-script/releases/download/0.36.0/rust-script-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.36.0"
+  },
+  "svm-rs": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "solc": "svm-rs-aarch64-apple-darwin/solc",
+          "svm": "svm-rs-aarch64-apple-darwin/svm"
+        },
+        "sha256": "f58ff6999e8322e0892b7c7859aa7b7f0b97b4fc281b762bab4b813da10273f2",
+        "url": "https://github.com/alloy-rs/svm-rs/releases/download/v0.5.32/svm-rs-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-unknown-linux-gnu": {
+        "bins": {
+          "solc": "svm-rs-aarch64-unknown-linux-gnu/solc",
+          "svm": "svm-rs-aarch64-unknown-linux-gnu/svm"
+        },
+        "sha256": "935d34adb4b348bf79902fd85df6242ff66c645194d93e2c9033d9494bc992c5",
+        "url": "https://github.com/alloy-rs/svm-rs/releases/download/v0.5.32/svm-rs-aarch64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "solc": "svm-rs-x86_64-apple-darwin/solc",
+          "svm": "svm-rs-x86_64-apple-darwin/svm"
+        },
+        "sha256": "1afe7cd2939a212c36d7bc549e45c7d9fd27f8fa76a7b6302f4e9fd83ca2cec5",
+        "url": "https://github.com/alloy-rs/svm-rs/releases/download/v0.5.32/svm-rs-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "solc": "solc.exe",
+          "svm": "svm.exe"
+        },
+        "sha256": "2cd0e33ebd0872328fad63189244b8cd50bbbafd69e1cdd91d7f2c53fceac992",
+        "url": "https://github.com/alloy-rs/svm-rs/releases/download/v0.5.32/svm-rs-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-gnu": {
+        "bins": {
+          "solc": "svm-rs-x86_64-unknown-linux-gnu/solc",
+          "svm": "svm-rs-x86_64-unknown-linux-gnu/svm"
+        },
+        "sha256": "29778a89fc6158b403ccc911f18b5bfc2a90b76cf01d9d0646045a4536fff9d5",
+        "url": "https://github.com/alloy-rs/svm-rs/releases/download/v0.5.32/svm-rs-x86_64-unknown-linux-gnu.tar.gz"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "solc": "svm-rs-x86_64-unknown-linux-musl/solc",
+          "svm": "svm-rs-x86_64-unknown-linux-musl/svm"
+        },
+        "sha256": "1e98ecf6970db8624eae9401e76eea3c2b55b1a084eaa3bc813e36985f00401b",
+        "url": "https://github.com/alloy-rs/svm-rs/releases/download/v0.5.32/svm-rs-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.5.32"
+  },
   "tui-see": {
     "targets": {
       "aarch64-apple-darwin": {
@@ -415,5 +1385,111 @@
       }
     },
     "version": "0.1.0"
+  },
+  "watchexec-cli": {
+    "targets": {
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "watchexec": "watchexec-2.9.1-aarch64-pc-windows-msvc/watchexec.exe"
+        },
+        "sha256": "4baf63e1e432dd753c33e0a332830ddf325f7be7973af2244f8b92fba1e8d861",
+        "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-aarch64-pc-windows-msvc.zip"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "watchexec": "watchexec-2.9.1-x86_64-pc-windows-msvc/watchexec.exe"
+        },
+        "sha256": "859e5fc095ee7d1aa7d0880576d63d91396b665aac570f1a9658cb401b44eb22",
+        "url": "https://github.com/watchexec/watchexec/releases/download/v2.9.1/watchexec-2.9.1-x86_64-pc-windows-msvc.zip"
+      }
+    },
+    "version": "2.9.1"
+  },
+  "zepter": {
+    "targets": {
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "zepter": "zepter.exe"
+        },
+        "sha256": "1cc3a68838ce7e01a8b64906a3ac489b89d3c79b8013eae94a70baa1070cbfaa",
+        "url": "https://github.com/ggwpez/zepter/releases/download/v1.88.2/zepter-x86_64-pc-windows-msvc.zip"
+      }
+    },
+    "version": "1.88.2"
+  },
+  "zoxide": {
+    "targets": {
+      "aarch64-apple-darwin": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-apple-darwin.tar.gz"
+      },
+      "aarch64-pc-windows-msvc": {
+        "bins": {
+          "zoxide": "zoxide.exe"
+        },
+        "sha256": "210038c6290280dacb5c7bc2d35a1da2dc22a2fc3d315b9f61e3cb2331fafd37",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-pc-windows-msvc.zip"
+      },
+      "aarch64-unknown-linux-musl": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "e45793bd38b9ef8aedfda080180a8e34a34ff09a66b0c01f4c610d7ef0ee1bf5",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-aarch64-unknown-linux-musl.tar.gz"
+      },
+      "arm-unknown-linux-musleabihf": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "282d5f8cbd147b3b42a237d2fc9a744fe582e62cb00d25fea27447197cbfde19",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-arm-unknown-linux-musleabihf.tar.gz"
+      },
+      "armv7-unknown-linux-musleabihf": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "9c52f6fbe4127eb847480dfb31c8d2dd1fe448058cf2abb98f6d380a1f0625db",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-armv7-unknown-linux-musleabihf.tar.gz"
+      },
+      "i686-unknown-linux-musl": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "cf1a00087b27bafe1f2bd9ff46082830b90d431a0324ad51adebce6ed1e0baf0",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-i686-unknown-linux-musl.tar.gz"
+      },
+      "riscv64gc-unknown-linux-musl": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "d09e9c173d1b022ca657ae2b7a8cb69abc5b075d4b0ceb8f208827c82c6da01f",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-riscv64gc-unknown-linux-musl.tar.gz"
+      },
+      "x86_64-apple-darwin": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "e14c3f17aa93ff5b4478c96ed46fe364b3723a342c8cb2d9255c94b02f75ed76",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-apple-darwin.tar.gz"
+      },
+      "x86_64-pc-windows-msvc": {
+        "bins": {
+          "zoxide": "zoxide.exe"
+        },
+        "sha256": "cfc6e70f4daa794502023f90eb810756e678e90c7c98d8b95e55c26daa25c6e8",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-pc-windows-msvc.zip"
+      },
+      "x86_64-unknown-linux-musl": {
+        "bins": {
+          "zoxide": "zoxide"
+        },
+        "sha256": "566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0",
+        "url": "https://github.com/ajeetdsouza/zoxide/releases/download/v0.11.0/zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz"
+      }
+    },
+    "version": "0.11.0"
   }
 }
