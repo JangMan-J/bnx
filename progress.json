@@ -1,5 +1,5 @@
 {
-  "cursor": 900,
+  "cursor": 1200,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -257,10 +257,9 @@
     "valeratrades/social_networks": "social_networks: social_networks@0.6.21: not published or yanked; keeping previous index",
     "guibeira/datastore-emulator": "datastore-emulator: datastore-emulator-0.1.14-aarch64-apple-darwin.tar.gz: missing binaries {'loadgen'}",
     "j4crev/dimedb": "dimedb: dimedb-aarch64-apple-darwin.tar.gz: missing binaries {'bench'}",
-    "colesmcintosh/pdfmd": "pdfmd: pdfmd-aarch64-apple-darwin.tar.gz: missing binaries {'profile', 'quality', 'opendataloader'}",
+    "colesmcintosh/pdfmd": "pdfmd: pdfmd-aarch64-apple-darwin.tar.gz: missing binaries {'profile', 'opendataloader', 'quality'}",
     "cabinpkg/cabin": "cabinpkg: cabin-0.18.0-aarch64-pc-windows-msvc.zip: missing binaries {'cabin'}",
     "casoon/auditmysite": "auditmysite: auditmysite-v2.3.0-aarch64-apple-darwin.tar.gz: missing binaries {'auditmysite-dev'}",
-    "martin-rancourt/spl-asdlc": "spl-asdlc: spl-asdlc@2.1.0: not published or yanked; keeping previous index",
     "valnesfjord/tg-ws-proxy-rs": "tg-ws-proxy-rs: tg-ws-proxy-rs@2.9.0: not published or yanked; keeping previous index",
     "luxass/actioneer": "actioneer: actioneer-0.2.0-x86_64-pc-windows-msvc.zip: missing binaries {'actioneer'}",
     "tumf/agent-exec": "agent-exec: agent-exec-v0.2.40-aarch64-apple-darwin.tar.gz: missing binaries {'agent-exec-embedded-consumer'}",
@@ -270,7 +269,7 @@
     "agentsyaml/mineru-rs": "mineru: mineru-v0.6.0-aarch64-apple-darwin.tar.gz: missing binaries {'mineru-api'}",
     "gitbutlerapp/grit": "grit-cli: grit-cli@0.5.33: not published or yanked; keeping previous index",
     "joshlong145/ambits": "ambits: ambits@0.27.0: not published or yanked; keeping previous index",
-    "wiresock/alighieri": "alighieri: alighieri-v0.8.0-aarch64-apple-darwin.tar.gz: missing binaries {'alighieri-rdp-transport', 'alighieri-installer-fs', 'alighieri-rdp-agent'}",
+    "wiresock/alighieri": "alighieri: alighieri-v0.8.0-aarch64-apple-darwin.tar.gz: missing binaries {'alighieri-rdp-agent', 'alighieri-rdp-transport', 'alighieri-installer-fs'}",
     "natlabrockies/infrastore": "infrastore-cli: infrastore-aarch64-unknown-linux-gnu.tar.gz: missing binaries {'infrastore'}",
     "ptlzc/theway": "theway-tui: theway-v0.1.27-x86_64-pc-windows-msvc.zip: missing binaries {'theway'}; theway-daemon: theway-daemon-v0.1.27-x86_64-pc-windows-msvc.zip: missing binaries {'thewayd'}",
     "seahorse-byte/scrubkit": "scrubkit: scrubkit@0.1.26: not published or yanked; keeping previous index",
@@ -287,14 +286,14 @@
     "scbrown/yupana": "yupana: unexpected asset URL https://github.com/intigraph/yupana/releases/download/v0.25.8/yupana-v0.25.8-aarch64-apple-darwin.tar.gz",
     "eddiethedean/strixonomy": "strixonomy-cli: strixonomy-v0.28.1-x86_64-unknown-linux-gnu.tar.gz: missing binaries {'strixonomy'}",
     "industrial/assay": "nix-assay: nix-assay@0.3.0: not published or yanked; keeping previous index",
-    "xentrick/rlstatsapi": "rlstatsapi: rlstatsapi-x86_64-pc-windows-msvc.zip: missing binaries {'player_board', 'rl_command', 'raw_events', 'tick_listener', 'mock_broadcast'}",
+    "xentrick/rlstatsapi": "rlstatsapi: rlstatsapi-x86_64-pc-windows-msvc.zip: missing binaries {'player_board', 'mock_broadcast', 'rl_command', 'tick_listener', 'raw_events'}",
     "enjoyablework/mcp-doctor": "mcp-doctor: mcp-doctor-v0.4.2-aarch64-unknown-linux-gnu.tar.gz: missing binaries {'mcp-doctor-stdio-fixture'}",
     "brennhill/sloppy-joe": "sloppy-joe: sloppy-joe@2.1.3: not published or yanked; keeping previous index",
     "lacausecrypto/mcp-wallfacer": "mcp-wallfacer: mcp-wallfacer@0.9.0: not published or yanked; keeping previous index",
     "yohawing/mmd-anim": "mmd-anim-cli: mmd-anim-cli@0.5.8: not published or yanked; keeping previous index",
     "major/fez": "rusty-fez: fez-v0.6.0-aarch64-unknown-linux-gnu.tar.gz: missing binaries {'fez-fake-bridge'}",
     "modiqo/cliare": "cliare: cliare@0.1.9: not published or yanked; keeping previous index",
-    "janyork/llm-wiki-cli": "lwc: lwc-0.20.0-aarch64-apple-darwin.tar.gz: missing binaries {'lwc-practice', 'lwc-tutor', 'lwc-book'}",
+    "janyork/llm-wiki-cli": "lwc: lwc-0.20.0-aarch64-apple-darwin.tar.gz: missing binaries {'lwc-tutor', 'lwc-practice', 'lwc-book'}",
     "seuros/orbitcast": "orbitcast: orbitcast@0.3.5: not published or yanked; keeping previous index",
     "kiwilus/bloomery": "blm: blm@2.2.0: not published or yanked; keeping previous index",
     "agent-grounds/rhei": "rhei-cli: rhei-0.7.2-aarch64-apple-darwin.tar.gz: missing binaries {'rh'}",
@@ -38206,11 +38205,11 @@
         ]
       },
       {
-        "version": "0.1.377",
+        "version": "0.1.390",
         "targets": {
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/0xbadcaffe/yoctui/releases/download/v0.1.377/yoctui-v0.1.377-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "8ca54b03ec56cefff1afe5ccda6dac6331b44b563929d6fcbc081233dc215e64",
+            "url": "https://github.com/0xbadcaffe/yoctui/releases/download/v0.1.390/yoctui-v0.1.390-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "3343c09bdd7ec11419d61220e6220a52c09c4e2f940c69851127f2dd85d66000",
             "bins": {
               "yoctui": "yoctui"
             }
@@ -311863,6 +311862,47 @@
             "sha256": "14be560fa47ecf34b2f06971e72385e8f57d0e334e54e84d729a8a938c9ee7c3",
             "bins": {
               "dreamerd": "dreamer-server-0.25.0-x86_64-unknown-linux-gnu/bin/dreamerd"
+            }
+          }
+        }
+      }
+    ],
+    "spl-asdlc": [
+      {
+        "repo": "Martin-Rancourt/spl-asdlc",
+        "bins": [
+          "spl-asdlc"
+        ]
+      },
+      {
+        "version": "2.2.0",
+        "targets": {
+          "aarch64-apple-darwin": {
+            "url": "https://github.com/Martin-Rancourt/spl-asdlc/releases/download/v2.2.0/spl-asdlc-v2.2.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "cc7b8b4892fb139f2933522f49bbf0793359c71e4a7b70e28b27f5743e8092f7",
+            "bins": {
+              "spl-asdlc": "spl-asdlc-v2.2.0-aarch64-apple-darwin/spl-asdlc"
+            }
+          },
+          "x86_64-apple-darwin": {
+            "url": "https://github.com/Martin-Rancourt/spl-asdlc/releases/download/v2.2.0/spl-asdlc-v2.2.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "8094e91de8ab28c4c908743e63a5813c9d44688670adbaec2e2305b0e78b5c3f",
+            "bins": {
+              "spl-asdlc": "spl-asdlc-v2.2.0-x86_64-apple-darwin/spl-asdlc"
+            }
+          },
+          "x86_64-pc-windows-msvc": {
+            "url": "https://github.com/Martin-Rancourt/spl-asdlc/releases/download/v2.2.0/spl-asdlc-v2.2.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "a49357cc6ecc48243b3b663a4318ba667a891140b8023090cd02510d4107e635",
+            "bins": {
+              "spl-asdlc": "spl-asdlc-v2.2.0-x86_64-pc-windows-msvc/spl-asdlc.exe"
+            }
+          },
+          "x86_64-unknown-linux-gnu": {
+            "url": "https://github.com/Martin-Rancourt/spl-asdlc/releases/download/v2.2.0/spl-asdlc-v2.2.0-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "5ded0e657384f5340ab4ae3f97273dc1d482e684e59077f9f978b804f6917dc7",
+            "bins": {
+              "spl-asdlc": "spl-asdlc-v2.2.0-x86_64-unknown-linux-gnu/spl-asdlc"
             }
           }
         }
