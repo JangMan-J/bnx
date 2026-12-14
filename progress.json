@@ -1,5 +1,5 @@
 {
-  "cursor": 1200,
+  "cursor": 1500,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -301,13 +301,13 @@
     "lokeshmohanty/ecr": "ecr-cli: ecr-aarch64-unknown-linux-gnu.tar.gz: ambiguous or unsafe member ecr-aarch64-unknown-linux-gnu/share/bash-completion/completions/ecr",
     "utensils/scriber": "claudex-cli: claudex-cli@0.18.1: not published or yanked; keeping previous index",
     "dkdc-io/db": "dkdc-db-cli: dkdc-db-cli@0.3.1: not published or yanked; keeping previous index",
-    "chesterra/cccc": "cccc: cccc@0.4.72: not published or yanked; keeping previous index",
+    "chesterra/cccc": "cccc: cccc@0.4.73: not published or yanked; keeping previous index",
     "strangequery/heartburn": "heartburn: heartburn-aarch64-apple-darwin.tar.gz: missing binaries {'heartburn-tools'}",
-    "deminden/rsfgsea": "rsfgsea: rsfgsea-aarch64-apple-darwin.tar.gz: missing binaries {'rsfgsea-plot-enrichment', 'rsfgsea-plot-gsea-table'}",
+    "deminden/rsfgsea": "rsfgsea: rsfgsea-aarch64-apple-darwin.tar.gz: missing binaries {'rsfgsea-plot-gsea-table', 'rsfgsea-plot-enrichment'}",
     "noefontana/tf_tree": "tf_tree: tf_tree-v0.0.9-aarch64-unknown-linux-gnu.tar.gz: missing binaries {'tf_tree_rendezvous_child'}",
     "aofusa/veil-proxy": "veil-proxy: veil-0.11.0-x86_64-unknown-freebsd.tar.gz: ambiguous or unsafe member veil-0.11.0-x86_64-unknown-freebsd/rc.d/veil",
-    "zllm-lab/zllm": "zllm: zllm-metal-0.8.11-aarch64-apple-darwin.tar.gz: missing binaries {'zllm-rt-cuda', 'zllm-rt-rocm', 'zllm-rt-vulkan', 'zllm-rt-qnn', 'zllm-rt-cpu', 'zllm-windows-cuda', 'zllm-server', 'zllm-rt-meta",
-    "menketechnologies/rubylang": "rubylang: rubylang-v0.1.21-aarch64-apple-darwin.tar.gz: missing binaries {'parity', 'gen-docs', 'parity-fuzz'}",
+    "zllm-lab/zllm": "zllm: zllm-metal-0.8.11-aarch64-apple-darwin.tar.gz: missing binaries {'zllm-rt-cuda', 'zllm-rt-rocm', 'zllm-rt-cpu', 'zllm-rt-metal', 'zllm-fedora-cuda', 'zllm-server', 'zllm-rt-vulkan', 'zllm-window",
+    "menketechnologies/rubylang": "rubylang: rubylang-v0.1.21-aarch64-apple-darwin.tar.gz: missing binaries {'gen-docs', 'parity-fuzz', 'parity'}",
     "geosiris-technologies/energyml-rust": "energyml-cli: energyml-v0.5.0-aarch64-apple-darwin.tar.gz: missing binaries {'enyml'}",
     "rustakka/atomr-agents": "atomr-agents-cli: atomr-agents-cli@0.21.0: not published or yanked; keeping previous index",
     "luismichio/context-pipe": "cpipe: cpipe-aarch64-apple-darwin.tar.gz: missing binaries {'cpipe'}",
@@ -317,10 +317,9 @@
     "mrgnw/spatial-maker": "spatial-maker: spatial-maker@0.8.0: not published or yanked; keeping previous index",
     "lucheeseng827/lakeleto": "lakeleto: lakeleto-aarch64-apple-darwin.tar.gz: missing binaries {'lakeleto-desktop'}",
     "caniko/visual-rubric": "visual-rubric: visual-rubric-0.4.5-aarch64-unknown-linux-musl.tar.gz: missing binaries {'fake-codex-acp', 'fake-opencode'}",
-    "rigspark/rigspark": "rigspark-cli: rigspark-aarch64-apple-darwin.tar.gz: missing binaries {'llmup-catalog-site', 'llmup-catalog-enrich', 'llmup-catalog-request', 'llmup-catalog-propose', 'llmup-catalog-coverage', 'llmup-c",
+    "rigspark/rigspark": "rigspark-cli: rigspark-aarch64-apple-darwin.tar.gz: missing binaries {'llmup-dist', 'llmup-catalog-request', 'llmup-catalog-coverage', 'llmup-catalog-refresh', 'llmup-generation-enrich', 'llmup-catalo",
     "rry-web/rynx-browser": "rynx: rynx@0.3.7: not published or yanked; keeping previous index",
     "deectxone/deectx": "deectx: deectx-aarch64-apple-darwin.tar.gz: missing binaries {'ner_spike'}",
-    "limetip/tapid": "tapid: tapid@0.0.14: not published or yanked; keeping previous index",
     "hibiscusconsulting/nectar-lang": "nectar-lang: nectar-lang@0.2.6: not published or yanked; keeping previous index",
     "nu11ptr/connect2axum": "connect2axum-codegen: connect2axum-codegen-v0.2.0-aarch64-apple-darwin.tar.gz: missing binaries {'protoc-gen-connect2mcp'}",
     "mmhorda/eclipse": "eclipse-cli: eclipse-cli@0.35.17: not published or yanked; keeping previous index",
@@ -2335,7 +2334,8 @@
     "wallago/praline": "praline-rs: praline-rs@0.5.1: not published or yanked; keeping previous index",
     "telotonet/rustytop": "rustytop: rustytop@0.2.2: not published or yanked; keeping previous index",
     "pa-decarvalho/templator3000": "tpl3k: unexpected asset URL https://github.com/pa-decarvalho/tpl3k/releases/download/0.6.0/tpl3k-aarch64-apple-darwin.tar.gz",
-    "habibium/whatsapp-mcp": "whatsapp-mcp: whatsapp-mcp@0.2.0: not published or yanked; keeping previous index"
+    "habibium/whatsapp-mcp": "whatsapp-mcp: whatsapp-mcp@0.2.0: not published or yanked; keeping previous index",
+    "graphrt/graphrt": "graphrt-cli: https://github.com/Graphrt/graphrt/releases/download/v0.18.0/graphrt-aarch64-unknown-linux-musl.tar.gz: checksum changed for pinned version"
   },
   "pending": {
     "aprender-cbtop": [
@@ -311903,6 +311903,61 @@
             "sha256": "5ded0e657384f5340ab4ae3f97273dc1d482e684e59077f9f978b804f6917dc7",
             "bins": {
               "spl-asdlc": "spl-asdlc-v2.2.0-x86_64-unknown-linux-gnu/spl-asdlc"
+            }
+          }
+        }
+      }
+    ],
+    "tapid": [
+      {
+        "repo": "LimeTip/tapid",
+        "bins": [
+          "tapid"
+        ]
+      },
+      {
+        "version": "0.0.14",
+        "targets": {
+          "aarch64-apple-darwin": {
+            "url": "https://github.com/LimeTip/tapid/releases/download/v0.0.14/tapid-0.0.14-aarch64-apple-darwin.tar.gz",
+            "sha256": "d195489f3782b89e250fd5517918ad2a738664fcdc9584a8f77bd343709fcdd1",
+            "bins": {
+              "tapid": "tapid"
+            }
+          },
+          "aarch64-pc-windows-msvc": {
+            "url": "https://github.com/LimeTip/tapid/releases/download/v0.0.14/tapid-0.0.14-aarch64-pc-windows-msvc.tar.gz",
+            "sha256": "0a7d5ec732d3dbb1bbb7250967bc8f889cdaf81dfdff6558249a54ffafee88c2",
+            "bins": {
+              "tapid": "tapid.exe"
+            }
+          },
+          "aarch64-unknown-linux-gnu": {
+            "url": "https://github.com/LimeTip/tapid/releases/download/v0.0.14/tapid-0.0.14-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "490c204af6ff9258143c1eade1c8b61f9248c2e8f279127c2acf019400f66659",
+            "bins": {
+              "tapid": "tapid"
+            }
+          },
+          "x86_64-apple-darwin": {
+            "url": "https://github.com/LimeTip/tapid/releases/download/v0.0.14/tapid-0.0.14-x86_64-apple-darwin.tar.gz",
+            "sha256": "0f2fdac1e5ec0bfe7b7007c55e860e5ee28d8f2bcc1a6a37c3a61159a7e01575",
+            "bins": {
+              "tapid": "tapid"
+            }
+          },
+          "x86_64-pc-windows-msvc": {
+            "url": "https://github.com/LimeTip/tapid/releases/download/v0.0.14/tapid-0.0.14-x86_64-pc-windows-msvc.tar.gz",
+            "sha256": "6c79a3473fd2c6124c06f660568587fb3f88739c2578f367b4d1629adb565645",
+            "bins": {
+              "tapid": "tapid.exe"
+            }
+          },
+          "x86_64-unknown-linux-gnu": {
+            "url": "https://github.com/LimeTip/tapid/releases/download/v0.0.14/tapid-0.0.14-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "49135463c3462ac5f78e195929e183f8417af2a4ef806212908716fa06fc8b96",
+            "bins": {
+              "tapid": "tapid"
             }
           }
         }
