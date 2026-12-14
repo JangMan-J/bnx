@@ -1,7 +1,7 @@
 [package]
 name = "bnx"
-version = "0.1.0"
-description = "npx for crates: run crate binaries without installing them globally (prebuilt via cargo-binstall metadata, cached per project)"
+version = "0.2.0"
+description = "npx for crates: find, cache and run prebuilt crate binaries without installing them globally"
 edition = "2024"
 license = "MIT"
 repository = "https://github.com/JangMan-J/bnx"

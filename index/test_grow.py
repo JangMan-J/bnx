@@ -28,13 +28,34 @@ class BackfillTests(unittest.TestCase):
             self.assertEqual(list(leads), ["sharkdp/fd"])
             self.assertEqual(len(leads["sharkdp/fd"]["v1.2.3"]), 1)
 
-    def test_handoff_and_review(self):
+    def test_publish_by_crate_not_executable(self):
+        rows = [["owner/tools", {"watchexec-cli": ["watchexec"], "just": ["just"]}]]
+        state = {"pending": {}}
+        target = "x86_64-unknown-linux-gnu"
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "links"
+            for crate, bins in rows[0][1].items():
+                name = bins[0]
+                spec = {"repo": "Owner/tools", "bins": bins, "prefix": name}
+                url = f"https://github.com/Owner/tools/releases/download/v1.0.0/{name}-{target}.tar.gz"
+                archive = {"url": url, "sha256": "ab" * 32, "bins": {name: f"bin/{name}"}}
+                pin = {"version": "1.0.0", "targets": {target: archive}}
+                state["pending"][crate] = [spec, pin]
+            grow.publish(rows, state, path)
+            self.assertTrue((path / "25.json").is_file())
+            data = json.loads((path / "25.json").read_text())
+            self.assertEqual(data["watchexec-cli"], state["pending"]["watchexec-cli"][1])
+            self.assertIn("just", json.loads((path / "b2.json").read_text()))
+            archive["sha256"] = "bad"
+            with self.assertRaises(ValueError):
+                grow.publish(rows, state, path)
+
+    def test_handoff(self):
         rows = [["a/b", {"fd-find": ["fd"]}], ["c/d", {"rg": ["rg"]}]]
         state = {"cursor": 1, "pending": {"fd-find": [{}, {}], "rg": [{}, {}]}}
         self.assertFalse(grow.ready(state, len(rows)))
         state["cursor"] = 2
         self.assertTrue(grow.ready(state, len(rows)))
-        self.assertEqual(grow.selection(state, rows, {"fd-find": {}}, 1), ["rg"])
         state["passes"] = 1
         state["cursor"] = 0
         self.assertTrue(grow.ready(state, len(rows)))

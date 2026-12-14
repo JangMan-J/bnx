@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency: bnx-index-refresh
 
@@ -18,7 +17,6 @@ jobs:
     timeout-minutes: 30
     env:
       QUEUE: ../bnx-backfill-queue
-      BRANCH: automation/binary-links
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -45,39 +43,19 @@ jobs:
             flags+=(--stale)
           fi
           python3 -Bu index/grow.py "$QUEUE/catalog.jsonl" --ci --limit 300 --seconds 600 "${flags[@]}"
-      - name: Save progress independently of review
+      - name: Publish the client index and checkpoint together
         if: success() || steps.scan.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          python3 -B index/grow.py "$QUEUE/catalog.jsonl" --publish | tee -a "$GITHUB_STEP_SUMMARY"
           cd "$QUEUE"
           jq -r --arg total "$(wc -l < catalog.jsonl)" \
-            '"Repos: \(.cursor)/\($total) · Pending crates: \(.pending|length) · Archives: \([.pending[][1].targets[]]|length) · Repos with exceptions: \(.errors|length)"' \
+            '"Repos: \(.cursor)/\($total) · Repos with exceptions: \(.errors|length)"' \
             progress.json >> "$GITHUB_STEP_SUMMARY"
-          if ! git diff --quiet -- progress.json; then
-            git add progress.json
-            git commit -m "Checkpoint publisher backfill"
+          git add progress.json links/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update crate binary lookups and scan checkpoint"
             git push origin HEAD:refs/heads/automation/backfill
           fi
-      - name: Recheck and propose a batch if review is free
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          open=$(gh pr list --head "$BRANCH" --base main --json url --jq '.[0].url // empty')
-          if [[ -n "$open" ]]; then
-            echo "Waiting for review: $open" >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          python3 -Bu index/grow.py "$QUEUE/catalog.jsonl" --propose --limit 25
-          if git diff --quiet -- index/crates.json index/links.json; then exit 0; fi
-          cargo test --locked
-          git add index/crates.json index/links.json
-          git commit -m 'Update checked publisher archives'
-          if git ls-remote --exit-code origin "refs/heads/$BRANCH" >/dev/null; then
-            git fetch origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
-          fi
-          git push --force-with-lease origin "HEAD:refs/heads/$BRANCH"
-          gh pr create --head "$BRANCH" --base main --title 'Update checked publisher archives' \
-            --body 'Review publisher identities, package names, versions, URLs, SHA-256 pins and executable paths. Header checks do not establish trust in a publisher. No automatic merge.'

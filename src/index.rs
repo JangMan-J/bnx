@@ -1,10 +1,12 @@
-//! Curated publisher archives. Match the requested version and target exactly.
+//! Publisher archives indexed by crate, version and host.
 use std::collections::BTreeMap;
+use std::fs;
+use std::time::Duration;
 
 use anyhow::{Context, Result, ensure};
 use serde::Deserialize;
 
-use crate::{binstall, spec::Spec};
+use crate::{binstall, cache, crates_io, spec::Spec};
 
 #[derive(Deserialize)]
 pub struct Release {
@@ -30,24 +32,76 @@ impl Archive {
     }
 }
 
+type Links = BTreeMap<String, Release>;
+
+fn download_shard(key: &str, path: &std::path::Path) -> Result<Links> {
+    let url = format!(
+        "https://raw.githubusercontent.com/JangMan-J/bnx/automation/backfill/links/{key}.json"
+    );
+    let data = ureq::get(&url)
+        .header("User-Agent", crate::USER_AGENT)
+        .config()
+        .timeout_global(Some(Duration::from_secs(5)))
+        .build()
+        .call()?
+        .body_mut()
+        .with_config()
+        .limit(2 << 20)
+        .read_to_vec()?;
+    let links = serde_json::from_slice(&data)?;
+    // Readers should see either the old shard or a complete replacement.
+    let tmp = path.with_extension(format!("{}.tmp", std::process::id()));
+    if let Some(dir) = path.parent()
+        && fs::create_dir_all(dir).is_ok()
+        && fs::write(&tmp, data).is_ok()
+        && fs::rename(&tmp, path).is_err()
+    {
+        let _ = fs::remove_file(tmp);
+    }
+    Ok(links)
+}
+
+fn worker_links(name: &str) -> Option<Links> {
+    // Same first SHA-256 byte as index/grow.py. A shard caches misses too.
+    let key = &binstall::sha256_hex(name.as_bytes())[..2];
+    let path = cache::root()
+        .join(".locks/links")
+        .join(format!("{key}.json"));
+    let cached = fs::read(&path)
+        .ok()
+        .and_then(|b| serde_json::from_slice(&b).ok());
+    let fresh = fs::metadata(&path)
+        .and_then(|m| m.modified())
+        .ok()
+        .and_then(|m| m.elapsed().ok())
+        .is_some_and(|age| age < Duration::from_secs(3600));
+    if crates_io::offline() || (fresh && cached.is_some()) {
+        return cached;
+    }
+    download_shard(key, &path).ok().or(cached)
+}
+
 fn lookup(name: &str, version: Option<&str>) -> Result<Option<Release>> {
-    let local = std::env::var_os("BNX_INDEX")
-        .map(std::fs::read_to_string)
-        .transpose()
-        .context("reading BNX_INDEX")?;
-    let mut index: BTreeMap<String, Release> = serde_json::from_str(
-        local
-            .as_deref()
-            .unwrap_or(include_str!("../index/links.json")),
-    )?;
-    Ok(index
-        .remove(name)
-        .filter(|r| version.is_none_or(|v| v == r.version)))
+    let requested = |r: &Release| version.is_none_or(|v| v == r.version);
+    if let Some(path) = std::env::var_os("BNX_INDEX") {
+        let data = fs::read(path).context("reading BNX_INDEX")?;
+        return Ok(serde_json::from_slice::<Links>(&data)?
+            .remove(name)
+            .filter(requested));
+    }
+    if let Some(pin) = worker_links(name)
+        .and_then(|mut links| links.remove(name))
+        .filter(requested)
+    {
+        return Ok(Some(pin));
+    }
+    let mut bundled: Links = serde_json::from_str(include_str!("../index/links.json"))?;
+    Ok(bundled.remove(name).filter(requested))
 }
 
 pub fn links(spec: &Spec) -> Result<()> {
     let r = lookup(&spec.name, spec.version.as_deref())?
-        .context("no curated links for this crate/version (other releases may exist)")?;
+        .context("no indexed links for this crate/version (other releases may exist)")?;
     for archive in r.targets.values() {
         println!("{}", archive.url);
     }

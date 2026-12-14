@@ -1,11 +1,12 @@
 # bnx — npx for crates
 
-Run a crate's binary without installing it globally. bnx checks a curated
-index of publisher archives first, then tries cargo-binstall metadata or
+Run a crate's binary without installing it globally. bnx looks up the crate's
+publisher archive by name, version and platform, then tries cargo-binstall metadata or
 a source build for versions and targets outside the index.
 
 ```sh
-bnx links ripgrep                    # print indexed URLs for all targets, offline
+bnx just --version                   # runs just
+bnx links ripgrep                     # print indexed URLs for all targets
 bnx ripgrep --version                 # runs rg
 bnx fd-find Cargo.toml                # passes the pattern to fd
 bnx roger-wilco@0.1.7 roger mcp       # multi-bin crate: name the bin
@@ -44,50 +45,31 @@ cargo install bnx --locked
 Concurrent runs are serialized with a lock file; a second process waits
 for the first to finish installing and then uses the cache.
 
-## Curating the binary index
+## Binary lookup
 
-[`index/links.json`](index/links.json) lists one reviewed release per crate.
-`bnx links crate[@version]` reads the bundled snapshot without installing anything.
-A miss means **not indexed**, not that binaries don't exist. To use a newer
-reviewed snapshot without rebuilding bnx, set `BNX_INDEX` to its local path.
-Trust this file like executable code: it selects both downloads and digests.
+`bnx just` fetches the part of the [binary index](https://github.com/JangMan-J/bnx/tree/automation/backfill/links)
+that contains `just`. The lookup key is the crate name, even when the executable
+has a different name (`fd-find` runs `fd`). If a crate has several executables
+and none matches the crate name, supply the binary name after the crate.
 
-1. Use the extracted crates.io dump to propose entries locally (requires uv):
-   ```sh
-   uv run index/discover.py ripgrep fd-find --dump ~/Downloads/db-dump
-   # Optional: restrict the scan to candidates in existing checksum harvests.
-   uv run index/discover.py --dump ~/Downloads/db-dump --harvest /path/to/assets-*.jsonl
-   ```
-2. Review the repository and binary names before adding an entry to
-   [`index/crates.json`](index/crates.json). Set `prefix` if the filename
-   starts with a different name (e.g. `fd` for `fd-find`).
-3. Run `python3 index/refresh.py` and review the diff. It checks GitHub's
-   latest stable release against the sparse registry, not a guessed Git tag.
-   It accepts `<prefix>-<tag>-<target>.tar.gz` or `.zip` assets with a GitHub
-   digest or publisher checksum. The refresh checks the digest and requires archives to
-   contain the named files with executable headers. It doesn't run them or
-   prove their runtime compatibility. Unchanged pins reuse the inspected paths.
+`bnx links crate[@version]` prints download URLs without installing anything.
+Both commands cache index files for an hour. Offline, bnx uses the cache and
+a [small bundled index](index/links.json). A missing entry doesn't mean the
+publisher has no binaries.
 
 ### Continuous backfill
 
-The [hourly workflow](.github/workflows/index.yml) reads a separate
-[`automation/backfill`](https://github.com/JangMan-J/bnx/tree/automation/backfill)
-branch. Its `catalog.jsonl` groups crates by repository. `progress.json` records
-the next repo, verification failures and pending candidates. Neither file is
-used by the client.
+The [hourly workflow](.github/workflows/index.yml) scans up to 300 repositories
+in batches of 50. It stops starting batches after ten minutes and wraps around
+at the end of `catalog.jsonl`. It checks matching releases against the sparse
+registry, verifies SHA-256 digests, and looks for the expected binary names
+and executable headers inside the archives. It doesn't run or vet the programs.
 
-The initial server pass runs four repo checks at a time and pushes checkpoints
-about five minutes apart. Actions takes over at the end of the pass or after
-three hours without a checkpoint. Each run starts up to 300 repos in batches
-of 50, stops starting batches after ten minutes and wraps around at the end
-of the catalog. It checks the sparse registry only for matching assets.
-
-While a PR is open the scan continues without editing the PR. When review is
-free, Actions rechecks up to 25 additions (one per repo) and 12 existing
-entries and proposes the changes together. Failed checks leave existing pins
-intact. Review the publisher and binaries before merging: a valid checksum
-doesn't identify who controls a project. A rejected candidate can recur on
-the next pass.
+Actions publishes the resulting links and the scan checkpoint together on
+`automation/backfill`. Failed checks leave the previous mapping intact. Each
+`links/xx.json` contains crates whose names hash to the same first SHA-256 byte.
+The client reads these files directly, so new entries need no PR or bnx upgrade.
+The index supplies download URLs and hashes; only run software you trust.
 
 To seed a fresh data branch from an extracted dump, use an empty checkout
 of `automation/backfill` for `$queue`. The optional snapshot contains one
@@ -114,7 +96,7 @@ bnx gc [--max-age-days N]   # drop entries unused for N days (default 30)
 
 | Variable        | Effect                                        |
 | --------------- | --------------------------------------------- |
-| `BNX_INDEX`     | trusted local links.json instead of the bundled snapshot |
+| `BNX_INDEX`     | use a trusted local links.json instead of the online and bundled indexes |
 | `BNX_CACHE_DIR` | override the cache directory                  |
 | `BNX_OFFLINE`   | cache only; no network                        |
 | `BNX_NO_BUILD`  | disable fallback to source builds             |

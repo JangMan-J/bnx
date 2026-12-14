@@ -25,9 +25,10 @@ fn usage() -> ! {
 
 usage:
   bnx <crate>[@<version>] [bin] [args...]   run a crate binary (cached)
-  bnx links <crate>[@<version>]             print curated archive URLs for all targets
+  bnx links <crate>[@<version>]             print indexed archive URLs for all targets
   bnx list                                  list cached binaries
   bnx gc [--max-age-days N]                 remove cache entries not used in N days (default 30)
+  bnx --version                             print the bnx version
   bnx --help                                this help
 
 examples:
@@ -38,7 +39,7 @@ examples:
 env:
   BNX_OFFLINE=1      use cache only, no network
   BNX_NO_BUILD=1     never fall back to cargo install (prebuilt only)
-  BNX_INDEX          use a trusted local links.json instead of the bundled index
+  BNX_INDEX          use a local links.json instead of the online and bundled indexes
   BNX_CACHE_DIR      override the cache directory"
     );
     std::process::exit(2)
@@ -48,6 +49,10 @@ fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
         None | Some("--help" | "-h") => usage(),
+        Some("--version" | "-V") => {
+            println!("bnx {}", env!("CARGO_PKG_VERSION"));
+            return ExitCode::SUCCESS;
+        }
         Some("links") => {
             if args.len() != 2 {
                 usage();

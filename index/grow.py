@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a ranked repo queue locally; resume it here or in GitHub Actions."""
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -70,49 +71,31 @@ def ready(state, total, stale=False):
     return state["cursor"] >= total or bool(state.get("passes")) or bool(state.get("ci")) or stale
 
 
-def selection(state, rows, policy, count):
-    # At most one new crate per workspace, in catalog order.
-    chosen = []
-    for _, crates in rows:
-        for crate in crates:
-            if crate not in policy and crate in state["pending"]:
-                chosen.append(crate)
-                break
-        if len(chosen) >= count:
-            break
-    return chosen
-
-
-def propose(state, rows, count):
-    """Recheck pending pins, plus a rotating slice of the existing index."""
-    crates = refresh.HERE / "crates.json"
-    policy = json.loads(crates.read_text())
-    pins = json.loads(refresh.INDEX.read_text())
-    curated = sorted(policy)
-    offset = int(time.time() // 3600) * 12 % max(1, len(curated))
-    due = (curated[offset:] + curated[:offset])[:12]
-    additions = selection(state, rows, policy, count)
-    work = {c: (policy[c], pins[c]) for c in due}
-    work.update({c: state["pending"][c] for c in additions})
-    repos = list(dict.fromkeys(spec["repo"] for spec, _ in work.values()))
-    releases = {}
-    for i in range(0, len(repos), BATCH):
-        chunk = repos[i:i + BATCH]
-        releases.update(zip(chunk, batch(chunk), strict=True))
-    for crate, (spec, prior) in work.items():
-        try:
-            repo = spec["repo"]
-            listing = stable(repo, releases[repo])
-            if not listing:
-                raise ValueError("no supported latest release")
-            checked = refresh.refresh(crate, spec, prior, listing=listing, workers=2)
-        except Exception as exc:
-            print(f"holding {crate}: {str(exc)[:200]!r}", flush=True)
-            continue
-        policy[crate], pins[crate] = spec, checked
-    lines = [f"  {json.dumps(c)}: {json.dumps(policy[c])}" for c in sorted(policy)]
-    crates.write_text("{\n" + ",\n".join(lines) + "\n}\n")
-    refresh.INDEX.write_text(json.dumps(pins, sort_keys=True, indent=2) + "\n")
+def publish(rows, state, directory):
+    """Write the same crate -> release map as links.json, split by SHA-256 byte."""
+    catalog = {name: (repo, bins) for repo, crates in rows for name, bins in crates.items()}
+    shards = [{} for _ in range(256)]
+    programs = set()
+    archives = 0
+    for crate, (spec, pin) in state["pending"].items():
+        repo, bins = catalog[crate]
+        if (repo != spec["repo"].lower() or bins != spec["bins"] or not bins
+                or not STABLE.fullmatch(pin["version"]) or not pin["targets"]):
+            raise ValueError(f"{crate}: catalog mismatch")
+        for target, archive in pin["targets"].items():
+            url = URL.fullmatch(archive["url"])
+            if (not url or url[1].lower() != repo or url[2].removeprefix("v") != pin["version"]
+                    or target not in url[3] or not re.fullmatch("[0-9a-f]{64}", archive["sha256"])
+                    or set(archive["bins"]) != set(bins)):
+                raise ValueError(f"{crate}: invalid archive for {target}")
+        shards[hashlib.sha256(crate.encode()).digest()[0]][crate] = pin
+        programs.update(bins)
+        archives += len(pin["targets"])
+    directory.mkdir(exist_ok=True)
+    for i, shard in enumerate(shards):
+        data = json.dumps(shard, sort_keys=True, separators=(",", ":"))
+        (directory / f"{i:02x}.json").write_text(data + "\n")
+    print(f"{len(state['pending'])} crates · {len(programs)} executable names · {archives} archives")
 
 
 def completed(state, repo, verified, error):
@@ -164,7 +147,7 @@ def stable(repo, info):
     return tag, assets
 
 
-def check(row, info, policy, pending):
+def check(row, info, pending):
     repo, crates = row
     found, errors = {}, []
     listing = stable(repo, info)
@@ -172,8 +155,6 @@ def check(row, info, policy, pending):
         return found, None
     tag, assets = listing
     for crate, bins in crates.items():
-        if crate in policy:
-            continue
         prefix = match(crate, bins, tag, assets)
         if not prefix:
             continue
@@ -207,9 +188,6 @@ def batch(repos):
 
 
 def scan(rows, state, path, count, workers, seconds):
-    policy = json.loads((refresh.HERE / "crates.json").read_text())
-    for name in policy:
-        state["pending"].pop(name, None)
     start = state["cursor"]
     stop = min(len(rows), start + count)
     deadline = time.monotonic() + seconds
@@ -219,7 +197,7 @@ def scan(rows, state, path, count, workers, seconds):
                 break
             chunk = rows[i:min(stop, i + BATCH)]
             infos = batch([repo for repo, _ in chunk])
-            jobs = [pool.submit(check, row, info, policy, state["pending"])
+            jobs = [pool.submit(check, row, info, state["pending"])
                     for row, info in zip(chunk, infos, strict=True)]
             for (repo, _), job in zip(chunk, jobs, strict=True):
                 try:
@@ -232,7 +210,7 @@ def scan(rows, state, path, count, workers, seconds):
                 if verified and state["cursor"] % 10 == 0:
                     save(path, state)
             save(path, state)
-            print(f"{state['cursor']}/{len(rows)} repos, {len(state['pending'])} pending, "
+            print(f"{state['cursor']}/{len(rows)} repos, {len(state['pending'])} matches, "
                   f"{len(state['errors'])} exceptions", flush=True)
             if state["cursor"] < stop:
                 time.sleep(2)
@@ -247,7 +225,7 @@ if __name__ == "__main__":
     mode = p.add_mutually_exclusive_group()
     mode.add_argument("--initial", action="store_true", help="stop after the first pass")
     mode.add_argument("--ci", action="store_true", help="wait for the local sweep, then rotate")
-    mode.add_argument("--propose", action="store_true", help="prepare a review batch, without moving the cursor")
+    mode.add_argument("--publish", action="store_true", help="export client lookups beside the catalog")
     p.add_argument("--limit", type=int, default=200)
     p.add_argument("--workers", type=int, choices=range(1, 5), default=1)
     p.add_argument("--seconds", type=int, default=600)
@@ -259,11 +237,15 @@ if __name__ == "__main__":
         rows = list(map(json.loads, args.catalog.read_text().splitlines()))
         path = args.catalog.with_name("progress.json")
         state = json.loads(path.read_text()) if path.exists() else {"cursor": 0, "pending": {}}
-        if args.propose:
-            propose(state, rows, args.limit)
+        # Keep the checkpoint key from the first sweep. It now feeds clients directly.
+        seed_specs = json.loads((refresh.HERE / "crates.json").read_text())
+        for name, pin in json.loads(refresh.INDEX.read_text()).items():
+            state["pending"].setdefault(name, [seed_specs[name], pin])
+        if args.publish:
+            publish(rows, state, path.parent / "links")
             raise SystemExit(0)
         if args.ci and not ready(state, len(rows), args.stale):
-            print(f"Local initial fill: {state['cursor']}/{len(rows)}; {len(state['pending'])} pending")
+            print(f"Local initial fill: {state['cursor']}/{len(rows)}; {len(state['pending'])} matches")
             raise SystemExit(0)
         if args.ci and args.stale:
             state["ci"] = True
