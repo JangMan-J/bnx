@@ -68,10 +68,40 @@ Trust this file like executable code: it selects both downloads and digests.
    contain the named files with executable headers. It doesn't run them or
    prove their runtime compatibility. Unchanged pins reuse the inspected paths.
 
-The [daily workflow](.github/workflows/index.yml) checks only the curated
-repositories. It proposes changes by PR; it doesn't merge them. Conflicting
-hashes, missing binaries or a replaced archive fail the refresh before writing
-the snapshot. A changed pin for the same version requires manual investigation.
+### Continuous backfill
+
+The [hourly workflow](.github/workflows/index.yml) reads a separate
+[`automation/backfill`](https://github.com/JangMan-J/bnx/tree/automation/backfill)
+branch. Its `catalog.jsonl` groups crates by repository. `progress.json` records
+the next repo, verification failures and pending candidates. Neither file is
+used by the client.
+
+The initial server pass runs four repo checks at a time and pushes checkpoints
+about five minutes apart. Actions takes over at the end of the pass or after
+three hours without a checkpoint. Each run starts up to 300 repos in batches
+of 50, stops starting batches after ten minutes and wraps around at the end
+of the catalog. It checks the sparse registry only for matching assets.
+
+While a PR is open the scan continues without editing the PR. When review is
+free, Actions rechecks up to 25 additions (one per repo) and 12 existing
+entries and proposes the changes together. Failed checks leave existing pins
+intact. Review the publisher and binaries before merging: a valid checksum
+doesn't identify who controls a project. A rejected candidate can recur on
+the next pass.
+
+To seed a fresh data branch from an extracted dump, use an empty checkout
+of `automation/backfill` for `$queue`. The optional snapshot contains one
+JSON string per publisher download URL. The importer ignores scanner crate
+labels, versions and hashes; it uses observed filenames only to rank repos.
+
+```sh
+uv run --no-project --with duckdb==2.0.1 python index/grow.py "$queue/catalog.jsonl" \
+  --dump ~/Downloads/db-dump --snapshot publisher.jsonl --harvest /path/to/assets-*.jsonl
+index/bootstrap.sh "$queue"  # authenticated gh and git, plus jq
+```
+
+The catalog is a snapshot. New crates enter the queue on a fresh seed;
+repeat passes pick up new releases in the existing catalog.
 
 ## Commands
 

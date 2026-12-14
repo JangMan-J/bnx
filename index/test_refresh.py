@@ -22,6 +22,7 @@ class IndexTests(unittest.TestCase):
         name = "asset.tar.gz"
         sha = "ab" * 32
         for side, line in [(".sha256", sha), (".sha256", sha + "  " + name),
+                           (".sha256sum", sha + "  gh-release/" + name),
                            ("SHA256SUMS", sha + " *" + name)]:
             key = name + side if side.startswith(".") else side
             assets = {name: {}, key: {"browser_download_url": "unused"}}

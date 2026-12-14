@@ -1,8 +1,8 @@
-name: Refresh binary links
+name: Grow binary links
 
 on:
   schedule:
-    - cron: '37 4 * * *'
+    - cron: '37 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,38 +15,69 @@ jobs:
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
+    env:
+      QUEUE: ../bnx-backfill-queue
+      BRANCH: automation/binary-links
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Inspect publisher archives
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 index/refresh.py
-      - name: Validate the snapshot before opening a PR
-        run: |
-          python3 -m unittest discover -s index
-          if ! git diff --quiet -- index/links.json; then cargo test --locked; fi
-      - name: Propose changes for review
+      - name: Load the data branch, run code only from main
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if git diff --quiet -- index/links.json; then exit 0; fi
-          branch=automation/binary-links
           gh auth setup-git
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index/links.json
+          git fetch --depth=1 origin refs/heads/automation/backfill
+          git worktree add --detach "$QUEUE" FETCH_HEAD
+          python3 -B -m unittest discover -s index
+      - name: Advance one paced slice after bootstrap
+        id: scan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          flags=()
+          if (( $(date +%s) - $(git -C "$QUEUE" log -1 --format=%ct) > 10800 )); then
+            flags+=(--stale)
+          fi
+          python3 -Bu index/grow.py "$QUEUE/catalog.jsonl" --ci --limit 300 --seconds 600 "${flags[@]}"
+      - name: Save progress independently of review
+        if: success() || steps.scan.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$QUEUE"
+          jq -r --arg total "$(wc -l < catalog.jsonl)" \
+            '"Repos: \(.cursor)/\($total) · Pending crates: \(.pending|length) · Archives: \([.pending[][1].targets[]]|length) · Repos with exceptions: \(.errors|length)"' \
+            progress.json >> "$GITHUB_STEP_SUMMARY"
+          if ! git diff --quiet -- progress.json; then
+            git add progress.json
+            git commit -m "Checkpoint publisher backfill"
+            git push origin HEAD:refs/heads/automation/backfill
+          fi
+      - name: Recheck and propose a batch if review is free
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          open=$(gh pr list --head "$BRANCH" --base main --json url --jq '.[0].url // empty')
+          if [[ -n "$open" ]]; then
+            echo "Waiting for review: $open" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 -Bu index/grow.py "$QUEUE/catalog.jsonl" --propose --limit 25
+          if git diff --quiet -- index/crates.json index/links.json; then exit 0; fi
+          cargo test --locked
+          git add index/crates.json index/links.json
           git commit -m 'Update checked publisher archives'
-          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
-            git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+          if git ls-remote --exit-code origin "refs/heads/$BRANCH" >/dev/null; then
+            git fetch origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
           fi
-          if ! git rev-parse --verify --quiet "origin/$branch" >/dev/null || ! git diff --quiet "origin/$branch" HEAD -- index/links.json; then
-            git push --force-with-lease origin "HEAD:refs/heads/$branch"
-          fi
-          if [[ -z "$(gh pr list --head "$branch" --base main --json number --jq '.[0].number // empty')" ]]; then
-            gh pr create --head "$branch" --base main --title 'Update checked publisher archives' \
-              --body 'Review release versions, URLs, archive hashes and binary paths. No automatic merge.'
-          fi
+          git push --force-with-lease origin "HEAD:refs/heads/$BRANCH"
+          gh pr create --head "$BRANCH" --base main --title 'Update checked publisher archives' \
+            --body 'Review publisher identities, package names, versions, URLs, SHA-256 pins and executable paths. Header checks do not establish trust in a publisher. No automatic merge.'

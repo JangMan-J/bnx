@@ -10,28 +10,34 @@ import json
 import re
 from pathlib import Path
 
-import duckdb
-
 from refresh import candidates
 
 
-def scan(root):
+def scan(root, *, ranked=False):
+    import duckdb
+
     data = next((p for p in [root, root / "data", *sorted(root.glob("*/data"), reverse=True)]
                  if (p / "default_versions.csv").is_file()), None)
     if not data:
         raise ValueError(f"no extracted dump under {root}")
     with duckdb.connect(config={"threads": 12, "preserve_insertion_order": False}) as db:
-        for table in ("crates", "default_versions", "versions"):
+        tables = ["crates", "default_versions", "versions"]
+        if ranked:
+            tables.append("crate_downloads")
+        for table in tables:
             db.read_csv(str(data / f"{table}.csv"), header=True, all_varchar=True,
                         delimiter=",", quotechar='"', escapechar='"',
                         max_line_size=8388608, buffer_size=33554432).create_view(table)
-        return db.execute("""
+        popularity = "LEFT JOIN crate_downloads x ON c.id=x.crate_id" if ranked else ""
+        order = "x.downloads::BIGINT DESC, c.name" if ranked else "c.name"
+        return db.execute(f"""
             SELECT c.name, v.bin_names, coalesce(nullif(trim(v.repository), ''), c.repository)
             FROM default_versions d
             JOIN versions v ON v.crate_id=d.crate_id AND v.id=d.version_id
             JOIN crates c ON c.id=d.crate_id
-            WHERE NOT v.yanked::boolean AND v.bin_names <> '{}'
-            ORDER BY c.name
+            {popularity}
+            WHERE NOT v.yanked::boolean AND v.bin_names <> '{{}}'
+            ORDER BY {order}
         """).fetchall()
 
 

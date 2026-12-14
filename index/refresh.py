@@ -52,6 +52,8 @@ def release(repo):
         assets = []
         page = 1
         while True:
+            if page > 10:
+                raise ValueError(f"{repo}: too many release assets")
             part = github(f"{root}/{rel['id']}/assets?per_page=100&page={page}")
             assets.extend(part)
             if len(part) < 100:
@@ -62,8 +64,10 @@ def release(repo):
 
 def candidates(prefix, tag, assets):
     # Require an explicit platform and an exact package prefix, even in workspaces.
-    pattern = re.compile(re.escape(prefix + "-" + tag + "-")
-                         + r"([a-z0-9_]+-(?:unknown-linux-[a-z0-9]+|apple-darwin|pc-windows-[a-z0-9]+))\.(tar\.gz|zip)")
+    version = re.escape(tag.removeprefix("v"))
+    pattern = re.compile(re.escape(prefix + "-") + rf"(?:v?{version}-)?"
+                         + r"([a-z0-9_]+-(?:unknown-linux-[a-z0-9]+|apple-darwin|pc-windows-[a-z0-9]+"
+                         + r"|unknown-(?:freebsd|netbsd|openbsd|illumos)))\.(tar\.gz|zip)")
     targets = {}
     for name in sorted(assets):
         if match := pattern.fullmatch(name):
@@ -97,8 +101,12 @@ def expected_hash(name, assets):
             if len(parts) == 1:
                 if not key.startswith(name + "."):
                     continue
-            elif parts[1].removeprefix("*").removeprefix("./") != name:
-                continue
+            else:
+                filename = parts[1].removeprefix("*").removeprefix("./")
+                if key.startswith(name + "."):
+                    filename = filename.rsplit("/", 1)[-1]
+                if filename != name:
+                    continue
             hashes.add(parts[0].lower())
             matched = True
         if not matched and key.startswith(name + "."):
@@ -150,15 +158,19 @@ def inspect_archive(data, name, bins, target):
     return paths
 
 
-def refresh(crate, spec, old):
-    tag, assets = release(spec["repo"])
+def refresh(crate, spec, old, *, listing=None, workers=4):
+    tag, assets = listing or release(spec["repo"])
+    targets = candidates(spec.get("prefix", crate), tag, assets)
     version = tag.removeprefix("v")
     if not published(crate, version):
         raise ValueError(f"{crate}@{version}: not published or yanked; keeping previous index")
     if not spec["bins"] or any(not re.fullmatch(r"[A-Za-z0-9_-]+", b) for b in spec["bins"]):
         raise ValueError(f"{crate}: invalid curated binary names")
-    targets = candidates(spec.get("prefix", crate), tag, assets)
     previous = old.get("targets", {}) if version == old.get("version") else {}
+    if previous.keys() - targets.keys():
+        raise ValueError(f"{crate}: previously pinned target disappeared")
+    if old and tuple(map(int, version.split("."))) < tuple(map(int, old["version"].split("."))):
+        raise ValueError(f"{crate}: refusing version rollback")
 
     def check(target):
         name = targets[target]
@@ -177,7 +189,7 @@ def refresh(crate, spec, old):
         paths = inspect_archive(data, name, spec["bins"], target)
         return {"url": url, "sha256": digest, "bins": paths}
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=workers) as pool:
         checked = dict(zip(targets, pool.map(check, targets)))
     print(f"{crate} {version}: {len(checked)} archives", flush=True)
     return {"version": version, "targets": checked}
