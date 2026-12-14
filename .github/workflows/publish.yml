@@ -1,0 +1,67 @@
+name: Publish to crates.io
+
+# First publish is manual (crates.io trusted publishing can only be
+# configured for an existing crate):
+#
+#   cargo login
+#   cargo publish --locked
+#
+# Then add the trusted publisher on crates.io (crate settings → GitHub
+# Actions: JangMan-J/bnx, workflow publish.yml, environment crates-io) and
+# later releases run with: gh workflow run publish.yml --ref vX.Y.Z -f publish=true
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish for real instead of a dry run
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Match the ref to the crate version
+        if: inputs.publish
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF_TYPE" != tag ]]; then
+            echo "::error::Publishing requires a version tag ref"
+            exit 1
+          fi
+          cargo metadata --locked --no-deps --format-version 1 |
+            jq -e --arg tag "$GITHUB_REF_NAME" 'all(.packages[]; "v" + .version == $tag)'
+      - run: cargo fetch --locked
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test --locked
+      - name: Dry-run the release
+        if: ${{ !inputs.publish }}
+        run: cargo publish --locked --dry-run
+
+  publish:
+    if: inputs.publish
+    needs: check
+    runs-on: ubuntu-latest
+    environment: crates-io
+    concurrency: crates-io
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+        id: auth
+      - name: Publish
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+        run: cargo publish --locked
