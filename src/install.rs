@@ -37,7 +37,6 @@ pub fn ensure(
     let lock = lock_path(krate, version);
     std::fs::create_dir_all(lock.parent().unwrap())?;
     let lock_file = std::fs::File::create(&lock)?;
-    eprintln!("bnx: installing {krate} {version} ...");
     lock_file.lock_exclusive()?;
     let result = if let Some(hit) = cached(krate, version, pin.as_ref()) {
         Ok(hit)
