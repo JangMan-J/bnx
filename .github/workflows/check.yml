@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       tag: ${{ steps.version.outputs.tag }}
+      crate_tag: ${{ steps.version.outputs.crate_tag }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -25,7 +26,7 @@ jobs:
       - run: cargo fmt --all -- --check
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test --locked
-      - name: Check for an unreleased crate version
+      - name: Check GitHub and crates.io for the current version
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         id: version
         run: |
@@ -35,7 +36,16 @@ jobs:
           if [[ -z "$existing" ]]; then
             echo "tag=$tag" >> "$GITHUB_OUTPUT"
           else
-            echo "$tag already exists; skipping release"
+            echo "$tag already exists; skipping binary release"
+          fi
+
+          # A GitHub release can succeed before a crates.io upload fails.
+          published=$(curl -fsS --retry 3 https://index.crates.io/3/b/bnx |
+            jq -sr --arg version "${tag#v}" 'any(.[]; .vers == $version)')
+          if [[ "$published" == false ]]; then
+            echo "crate_tag=$tag" >> "$GITHUB_OUTPUT"
+          else
+            echo "$tag is already on crates.io"
           fi
 
   build:
@@ -121,3 +131,37 @@ jobs:
         run: |
           gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --title "$TAG" --generate-notes -- *.tar.gz *.zip SHA256SUMS
+
+  publish:
+    needs: [check, release]
+    # Allow a skipped binary build only when the tag already existed.
+    if: >-
+      !cancelled() && needs.check.result == 'success' &&
+      needs.check.outputs.crate_tag != '' &&
+      (needs.release.result == 'success' || needs.check.outputs.tag == '')
+    runs-on: ubuntu-latest
+    environment: crates-io
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/tags/${{ needs.check.outputs.crate_tag }}
+          persist-credentials: false
+      - name: Verify the crate matches the released commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.check.outputs.crate_tag }}
+        run: |
+          set -euo pipefail
+          released=$(gh release view "$TAG" --json isDraft,targetCommitish --jq 'select(.isDraft == false) | .targetCommitish')
+          test "$(git rev-parse HEAD)" = "$released"
+          cargo metadata --locked --no-deps --format-version 1 |
+            jq -e --arg tag "$TAG" 'any(.packages[]; .name == "bnx" and "v" + .version == $tag)'
+      - uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
+        id: auth
+      - name: Publish to crates.io
+        env:
+          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+        run: cargo publish --locked
