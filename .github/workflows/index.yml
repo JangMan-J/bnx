@@ -1,0 +1,52 @@
+name: Refresh binary links
+
+on:
+  schedule:
+    - cron: '37 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: bnx-index-refresh
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Inspect publisher archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 index/refresh.py
+      - name: Validate the snapshot before opening a PR
+        run: |
+          python3 -m unittest discover -s index
+          if ! git diff --quiet -- index/links.json; then cargo test --locked; fi
+      - name: Propose changes for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- index/links.json; then exit 0; fi
+          branch=automation/binary-links
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index/links.json
+          git commit -m 'Update checked publisher archives'
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch"
+          fi
+          if ! git rev-parse --verify --quiet "origin/$branch" >/dev/null || ! git diff --quiet "origin/$branch" HEAD -- index/links.json; then
+            git push --force-with-lease origin "HEAD:refs/heads/$branch"
+          fi
+          if [[ -z "$(gh pr list --head "$branch" --base main --json number --jq '.[0].number // empty')" ]]; then
+            gh pr create --head "$branch" --base main --title 'Update checked publisher archives' \
+              --body 'Review release versions, URLs, archive hashes and binary paths. No automatic merge.'
+          fi

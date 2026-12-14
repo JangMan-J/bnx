@@ -1,14 +1,14 @@
 # bnx — npx for crates
 
-Run a crate's binary without installing it globally. bnx fetches prebuilt
-binaries using the crate's [cargo-binstall](https://github.com/cargo-bins/cargo-binstall)
-metadata, caches them per version, and execs — typically ~10 ms on a warm
-cache, ~1–2 s cold. If no prebuilt exists it falls back to `cargo install`.
+Run a crate's binary without installing it globally. bnx checks a curated
+index of publisher archives first, then tries cargo-binstall metadata or
+a source build for versions and targets outside the index.
 
 ```sh
-bnx ripgrep --version                 # bin defaults to the crate name
+bnx links ripgrep                    # print indexed URLs for all targets, offline
+bnx ripgrep --version                 # runs rg
+bnx fd-find Cargo.toml                # passes the pattern to fd
 bnx roger-wilco@0.1.7 roger mcp       # multi-bin crate: name the bin
-bnx cargo-nextest@0.9 nextest run
 ```
 
 ## Why
@@ -29,19 +29,49 @@ cargo install bnx --locked
 ## How it works
 
 1. Resolves `crate@version` against crates.io (`@latest` default, cached for
-   1 h so warm runs never touch the network).
-2. Downloads the crate's published manifest and reads
-   `[package.metadata.binstall]` to find GitHub release assets for your
-   target triple (glibc hosts also accept musl static builds).
-3. Downloads the archive, verifies `SHA256SUMS` when the release publishes
-   one, extracts the binaries into
-   `$XDG_CACHE_HOME/bnx/<crate>/<version>/<target>/bin/`.
+   1 h to avoid a network request on each run).
+2. For an exact index hit, downloads the archive from the publisher, checks
+   the pinned SHA-256, and installs only the named files at the recorded paths.
+   A failed check stops the indexed install. Linux glibc hosts can use musl builds.
+3. On an index miss, downloads the published crate manifest and tries
+   `[package.metadata.binstall]` or default URL templates. This path checks
+   `SHA256SUMS` or a per-asset `.sha256` when available. Binaries are cached
+   in `$XDG_CACHE_HOME/bnx/<crate>/<version>/<target>/bin/`.
 4. Falls back to `cargo install --locked --root <cache>` when no prebuilt
    matches (set `BNX_NO_BUILD=1` to forbid this).
 5. `exec`s the binary, forwarding args, stdio, and the exit code.
 
 Concurrent runs are serialized with a lock file; a second process waits
 for the first to finish installing and then uses the cache.
+
+## Curating the binary index
+
+[`index/links.json`](index/links.json) lists one reviewed release per crate.
+`bnx links crate[@version]` reads the bundled snapshot without installing anything.
+A miss means **not indexed**, not that binaries don't exist. To use a newer
+reviewed snapshot without rebuilding bnx, set `BNX_INDEX` to its local path.
+Trust this file like executable code: it selects both downloads and digests.
+
+1. Use the extracted crates.io dump to propose entries locally (requires uv):
+   ```sh
+   uv run index/discover.py ripgrep fd-find --dump ~/Downloads/db-dump
+   # Optional: restrict the scan to candidates in existing checksum harvests.
+   uv run index/discover.py --dump ~/Downloads/db-dump --harvest /path/to/assets-*.jsonl
+   ```
+2. Review the repository and binary names before adding an entry to
+   [`index/crates.json`](index/crates.json). Set `prefix` if the filename
+   starts with a different name (e.g. `fd` for `fd-find`).
+3. Run `python3 index/refresh.py` and review the diff. It checks GitHub's
+   latest stable release against the sparse registry, not a guessed Git tag.
+   It accepts `<prefix>-<tag>-<target>.tar.gz` or `.zip` assets with a GitHub
+   digest or publisher checksum. The refresh checks the digest and requires archives to
+   contain the named files with executable headers. It doesn't run them or
+   prove their runtime compatibility. Unchanged pins reuse the inspected paths.
+
+The [daily workflow](.github/workflows/index.yml) checks only the curated
+repositories. It proposes changes by PR; it doesn't merge them. Conflicting
+hashes, missing binaries or a replaced archive fail the refresh before writing
+the snapshot. A changed pin for the same version requires manual investigation.
 
 ## Commands
 
@@ -54,9 +84,10 @@ bnx gc [--max-age-days N]   # drop entries unused for N days (default 30)
 
 | Variable        | Effect                                        |
 | --------------- | --------------------------------------------- |
+| `BNX_INDEX`     | trusted local links.json instead of the bundled snapshot |
 | `BNX_CACHE_DIR` | override the cache directory                  |
 | `BNX_OFFLINE`   | cache only; no network                        |
-| `BNX_NO_BUILD`  | never fall back to building from source       |
+| `BNX_NO_BUILD`  | disable fallback to source builds             |
 
 ## MCP server configs
 

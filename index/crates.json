@@ -1,0 +1,7 @@
+{
+  "bat": {"repo": "sharkdp/bat", "bins": ["bat"]},
+  "fd-find": {"repo": "sharkdp/fd", "bins": ["fd"], "prefix": "fd"},
+  "ripgrep": {"repo": "BurntSushi/ripgrep", "bins": ["rg"]},
+  "roger-wilco": {"repo": "JangMan-J/roger-wilco", "bins": ["roger", "wilco"]},
+  "tui-see": {"repo": "JangMan-J/tui-see", "bins": ["tui-see"]}
+}

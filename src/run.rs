@@ -10,30 +10,19 @@ use crate::{cache, crates_io, install};
 pub fn run(spec: &Spec, rest: &[String]) -> Result<ExitCode> {
     let version = crates_io::resolve(&spec.name, spec.version.as_deref())?;
 
-    // Split rest into (bin?, args): if the first arg names a bin the crate
-    // provides, use it; otherwise the bin defaults to the crate name and the
-    // arg is passed through.
-    let (bin, args): (String, &[String]) = match rest.split_first() {
-        Some((first, tail)) if !first.starts_with('-') => (first.clone(), tail),
-        _ => (spec.name.clone(), rest),
-    };
-
     let outcome = install::ensure(&spec.name, &version, None)?;
-    let defaulted = bin == spec.name;
-    let bin = if outcome.bins.contains(&bin) {
-        bin
-    } else if defaulted && outcome.bins.len() == 1 {
-        // Single-bin crate whose bin differs from the crate name (ripgrep → rg).
-        outcome.bins[0].clone()
-    } else if defaulted && outcome.bins.contains(&spec.name) {
-        spec.name.clone()
-    } else if rest.first().is_some_and(|f| !f.starts_with('-')) && outcome.bins.contains(&spec.name)
+    // A positional argument is a selector only if it names an installed binary.
+    let (bin, args) = if let Some((first, tail)) = rest.split_first()
+        && outcome.bins.contains(first)
     {
-        // First arg was not a bin; default to crate-name bin and pass it through.
-        return exec(&spec.name, &outcome, &spec.name, rest);
+        (first, tail)
+    } else if outcome.bins.contains(&spec.name) {
+        (&spec.name, rest)
+    } else if let [only] = outcome.bins.as_slice() {
+        (only, rest)
     } else {
         bail!(
-            "{} {} provides {} — no binary {bin:?}",
+            "{} {} provides {} — select a binary",
             spec.name,
             outcome.version,
             outcome
@@ -44,7 +33,7 @@ pub fn run(spec: &Spec, rest: &[String]) -> Result<ExitCode> {
                 .join(", ")
         );
     };
-    exec(&spec.name, &outcome, &bin, args)
+    exec(&spec.name, &outcome, bin, args)
 }
 
 fn exec(krate: &str, outcome: &install::Outcome, bin: &str, args: &[String]) -> Result<ExitCode> {

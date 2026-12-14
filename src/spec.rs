@@ -26,6 +26,15 @@ impl Spec {
         {
             return Err(format!("invalid crate name in spec {s:?}"));
         }
+        if let Some(v) = version.as_deref()
+            && (v.is_empty()
+                || v.starts_with('.')
+                || !v
+                    .bytes()
+                    .all(|b| b.is_ascii_alphanumeric() || matches!(b, b'-' | b'+' | b'.')))
+        {
+            return Err(format!("invalid version in spec {s:?}"));
+        }
         Ok(Spec {
             name: name.to_string(),
             version,

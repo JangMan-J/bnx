@@ -8,7 +8,7 @@ use std::path::{Path, PathBuf};
 use anyhow::{Context, Result, bail};
 use fs2::FileExt;
 
-use crate::{binstall, cache, crates_io};
+use crate::{binstall, cache, crates_io, index};
 
 pub struct Outcome {
     pub version: String,
@@ -23,18 +23,12 @@ fn lock_path(krate: &str, version: &str) -> PathBuf {
 }
 
 pub fn ensure(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outcome> {
-    // Fast path: already cached for some candidate target.
-    for target in crate::target::candidates() {
-        let dir = cache::entry_dir(krate, version, &target);
-        if dir.join("bin").is_dir() {
-            cache::touch(&dir);
-            let bins = list_bins(&dir);
-            return Ok(Outcome {
-                version: version.into(),
-                target,
-                bins,
-            });
-        }
+    let pin = index::for_host(krate, version)?;
+    if let Some(hit) = cached(krate, version, pin.as_ref()) {
+        return Ok(hit);
+    }
+    if crates_io::offline() {
+        bail!("BNX_OFFLINE: no matching cached binary for {krate}@{version}");
     }
 
     let lock = lock_path(krate, version);
@@ -42,7 +36,13 @@ pub fn ensure(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outc
     let lock_file = std::fs::File::create(&lock)?;
     eprintln!("bnx: installing {krate} {version} ...");
     lock_file.lock_exclusive()?;
-    let result = ensure_locked(krate, version, want_bin);
+    let result = if let Some(hit) = cached(krate, version, pin.as_ref()) {
+        Ok(hit)
+    } else if let Some((target, archive)) = pin {
+        install_indexed(krate, version, target, archive)
+    } else {
+        ensure_locked(krate, version, want_bin)
+    };
     let _ = lock_file.unlock();
     result
 }
@@ -62,20 +62,76 @@ fn list_bins(dir: &Path) -> Vec<String> {
         .unwrap_or_default()
 }
 
-fn ensure_locked(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outcome> {
-    // Re-check after acquiring the lock: another process may have installed it.
+fn cached(krate: &str, version: &str, pin: Option<&(String, index::Archive)>) -> Option<Outcome> {
     for target in crate::target::candidates() {
         let dir = cache::entry_dir(krate, version, &target);
-        if dir.join("bin").is_dir() {
+        if !dir.join("bin").is_dir() {
+            continue;
+        }
+        if let Some((wanted, archive)) = pin
+            && (wanted != &target
+                || std::fs::read_to_string(dir.join("archive.sha256"))
+                    .ok()
+                    .as_ref()
+                    != Some(&archive.sha256)
+                || !archive
+                    .bins
+                    .keys()
+                    .all(|b| cache::bin_path(krate, version, &target, b).is_file()))
+        {
+            continue;
+        }
+        let bins = list_bins(&dir);
+        if !bins.is_empty() {
             cache::touch(&dir);
-            return Ok(Outcome {
+            return Some(Outcome {
                 version: version.into(),
                 target,
-                bins: list_bins(&dir),
+                bins,
             });
         }
     }
+    None
+}
 
+fn install_indexed(
+    krate: &str,
+    version: &str,
+    target: String,
+    archive: index::Archive,
+) -> Result<Outcome> {
+    // Bad pins and missing members are hard errors, not permission to try another URL.
+    let bytes = crates_io::download(&archive.url)?;
+    archive.verify(&bytes)?;
+    let fmt = if archive.url.ends_with(".zip") {
+        "zip"
+    } else {
+        "tgz"
+    };
+    let dir = cache::entry_dir(krate, version, &target);
+    let stage = dir.join("staging");
+    if stage.exists() {
+        std::fs::remove_dir_all(&stage)?;
+    }
+    std::fs::create_dir_all(&stage)?;
+    for (bin, path) in &archive.bins {
+        extract_bin(&bytes, fmt, path, &stage, bin, true)?;
+    }
+    let dest = dir.join("bin");
+    if dest.exists() {
+        std::fs::remove_dir_all(&dest)?;
+    }
+    std::fs::rename(stage, dest)?;
+    std::fs::write(dir.join("archive.sha256"), &archive.sha256)?;
+    cache::touch(&dir);
+    Ok(Outcome {
+        version: version.into(),
+        target,
+        bins: archive.bins.into_keys().collect(),
+    })
+}
+
+fn ensure_locked(krate: &str, version: &str, want_bin: Option<&str>) -> Result<Outcome> {
     let manifest = crates_io::fetch_manifest(krate, version)?;
     let bins = binstall::known_bins(&manifest, krate);
     let install_bins: Vec<String> = match want_bin {
@@ -154,7 +210,7 @@ fn try_prebuilt(
         };
 
         let bytes = crates_io::download(&url)?;
-        verify_if_sums_available(&url, &bytes);
+        verify_if_sums_available(&url, &bytes)?;
         let dest = cache::entry_dir(krate, version, &target).join("bin");
         std::fs::create_dir_all(&dest)?;
         for bin in bins {
@@ -162,7 +218,7 @@ fn try_prebuilt(
                 .into_iter()
                 .find(|c| c.url == url)
                 .expect("same url for every bin");
-            if let Err(e) = extract_bin(&bytes, &archive_fmt, &cand.bin_dir, &dest, bin) {
+            if let Err(e) = extract_bin(&bytes, &archive_fmt, &cand.bin_dir, &dest, bin, false) {
                 last_err = Some(e.context(format!("extracting {bin} from {url}")));
                 continue 'targets;
             }
@@ -172,22 +228,38 @@ fn try_prebuilt(
     Err(last_err.unwrap_or_else(|| anyhow::anyhow!("no prebuilt candidates")))
 }
 
-/// Best-effort SHA256SUMS verification: if the release publishes one next to
-/// the asset, enforce it; otherwise skip silently.
-fn verify_if_sums_available(asset_url: &str, bytes: &[u8]) {
-    let Some(base) = asset_url.rsplit_once('/').map(|(b, _)| b) else {
-        return;
-    };
-    let asset_name = asset_url.rsplit('/').next().unwrap_or(asset_url);
-    if let Ok(sums) = crates_io::download(&format!("{base}/SHA256SUMS"))
-        && let Ok(text) = std::str::from_utf8(&sums)
-        && let Err(e) = binstall::verify_sha256sums(asset_name, bytes, text)
-    {
-        eprintln!("bnx: warning: checksum verification failed: {e:#}");
+// Unindexed publishers may provide either a manifest or a per-asset checksum.
+fn verify_if_sums_available(url: &str, bytes: &[u8]) -> Result<()> {
+    if let Some((base, name)) = url.rsplit_once('/') {
+        if let Ok(sums) = crates_io::download(&format!("{base}/SHA256SUMS")) {
+            binstall::verify_sha256sums(name, bytes, std::str::from_utf8(&sums)?)?;
+        } else if let Ok(sidecar) = crates_io::download(&format!("{url}.sha256")) {
+            let hash = std::str::from_utf8(&sidecar)?
+                .split_whitespace()
+                .next()
+                .unwrap_or("");
+            if !hash.eq_ignore_ascii_case(&binstall::sha256_hex(bytes)) {
+                bail!("SHA-256 mismatch for {name}");
+            }
+        }
     }
+    Ok(())
 }
 
-fn extract_bin(archive: &[u8], fmt: &str, bin_dir: &str, dest: &Path, bin: &str) -> Result<()> {
+fn matches_path(path: &Path, wanted: &str, exact: bool) -> bool {
+    let wanted = Path::new(wanted);
+    path == wanted
+        || (!exact && path.file_name().is_some() && path.file_name() == wanted.file_name())
+}
+
+fn extract_bin(
+    archive: &[u8],
+    fmt: &str,
+    bin_dir: &str,
+    dest: &Path,
+    bin: &str,
+    exact: bool,
+) -> Result<()> {
     let out = dest.join(format!("{}{}", bin, crate::target::binary_ext()));
     match fmt {
         "tgz" | "txz" | "tbz2" => {
@@ -200,12 +272,9 @@ fn extract_bin(archive: &[u8], fmt: &str, bin_dir: &str, dest: &Path, bin: &str)
             for entry in ar.entries()? {
                 let mut entry = entry?;
                 let path = entry.path()?.to_path_buf();
-                if path == Path::new(bin_dir)
-                    || path
-                        .file_name()
-                        .is_some_and(|n| n == Path::new(bin_dir).file_name().unwrap())
-                {
-                    entry.unpack(&out)?;
+                if entry.header().entry_type().is_file() && matches_path(&path, bin_dir, exact) {
+                    let mut outf = std::fs::File::create(&out)?;
+                    std::io::copy(&mut entry, &mut outf)?;
                     make_executable(&out)?;
                     return Ok(());
                 }
@@ -217,11 +286,7 @@ fn extract_bin(archive: &[u8], fmt: &str, bin_dir: &str, dest: &Path, bin: &str)
             for i in 0..zip.len() {
                 let mut file = zip.by_index(i)?;
                 let name = file.name()?.into_owned();
-                if name == bin_dir
-                    || Path::new(&name)
-                        .file_name()
-                        .is_some_and(|n| n == Path::new(bin_dir).file_name().unwrap())
-                {
+                if file.is_file() && matches_path(Path::new(&name), bin_dir, exact) {
                     let mut outf = std::fs::File::create(&out)?;
                     std::io::copy(&mut file, &mut outf)?;
                     make_executable(&out)?;
@@ -291,7 +356,7 @@ mod tests {
         }
         let dir = std::env::temp_dir().join(format!("bnx-ziptest-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
-        extract_bin(buf.get_ref(), "zip", "roger.exe", &dir, "roger").unwrap();
+        extract_bin(buf.get_ref(), "zip", "roger.exe", &dir, "roger", false).unwrap();
         assert_eq!(
             std::fs::read(dir.join(format!("roger{}", std::env::consts::EXE_SUFFIX))).unwrap(),
             b"MZ-fake"
@@ -315,7 +380,7 @@ mod tests {
         let bytes = enc.finish().unwrap();
         let dir = std::env::temp_dir().join(format!("bnx-tgztest-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
-        extract_bin(&bytes, "tgz", "wilco", &dir, "wilco").unwrap();
+        extract_bin(&bytes, "tgz", "wilco", &dir, "wilco", false).unwrap();
         assert_eq!(std::fs::read(dir.join("wilco")).unwrap(), b"#!/bin/sh\n");
         std::fs::remove_dir_all(&dir).ok();
     }

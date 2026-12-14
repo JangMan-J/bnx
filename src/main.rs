@@ -5,6 +5,7 @@
 mod binstall;
 mod cache;
 mod crates_io;
+mod index;
 mod install;
 mod run;
 mod spec;
@@ -24,18 +25,20 @@ fn usage() -> ! {
 
 usage:
   bnx <crate>[@<version>] [bin] [args...]   run a crate binary (cached)
+  bnx links <crate>[@<version>]             print curated archive URLs for all targets
   bnx list                                  list cached binaries
   bnx gc [--max-age-days N]                 remove cache entries not used in N days (default 30)
   bnx --help                                this help
 
 examples:
-  bnx ripgrep --version                     bin defaults to the crate name
+  bnx ripgrep --version                     run the crate’s only binary (rg)
   bnx roger-wilco@0.1.7 roger mcp           multi-bin crate: name the bin
   bnx roger-wilco roger mcp                 'roger' matches a bin in metadata, rest are args
 
 env:
   BNX_OFFLINE=1      use cache only, no network
   BNX_NO_BUILD=1     never fall back to cargo install (prebuilt only)
+  BNX_INDEX          use a trusted local links.json instead of the bundled index
   BNX_CACHE_DIR      override the cache directory"
     );
     std::process::exit(2)
@@ -45,6 +48,21 @@ fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
         None | Some("--help" | "-h") => usage(),
+        Some("links") => {
+            if args.len() != 2 {
+                usage();
+            }
+            return match spec::Spec::parse(&args[1])
+                .map_err(anyhow::Error::msg)
+                .and_then(|spec| index::links(&spec))
+            {
+                Ok(()) => ExitCode::SUCCESS,
+                Err(err) => {
+                    eprintln!("bnx: {err:#}");
+                    ExitCode::FAILURE
+                }
+            };
+        }
         Some("list") => return cache::list(),
         Some("gc") => {
             let days = parse_gc_days(&args[1..]);
