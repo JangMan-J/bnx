@@ -1,8 +1,7 @@
 # bnx — npx for crates
 
-Run a crate's binary without installing it globally. bnx looks up the crate's
-publisher archive by name, version and platform, then tries cargo-binstall metadata or
-a source build for versions and targets outside the index.
+Run a crate by name without installing it globally. bnx finds a prebuilt
+binary for your platform, caches it, and runs it.
 
 ```sh
 bnx just --version                   # runs just
