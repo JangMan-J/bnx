@@ -216,7 +216,7 @@ fn extract_bin(archive: &[u8], fmt: &str, bin_dir: &str, dest: &Path, bin: &str)
             let mut zip = zip::ZipArchive::new(std::io::Cursor::new(archive))?;
             for i in 0..zip.len() {
                 let mut file = zip.by_index(i)?;
-                let name = file.name().to_string();
+                let name = file.name()?.into_owned();
                 if name == bin_dir
                     || Path::new(&name)
                         .file_name()
@@ -273,4 +273,50 @@ fn cargo_install(krate: &str, version: &str, target: &str) -> Result<()> {
         bail!("cargo install {krate} {version} failed");
     }
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn extracts_from_zip() {
+        let mut buf = std::io::Cursor::new(Vec::new());
+        {
+            let mut zw = zip::ZipWriter::new(&mut buf);
+            let opts = zip::write::SimpleFileOptions::default();
+            zw.start_file("roger.exe", opts).unwrap();
+            std::io::Write::write_all(&mut zw, b"MZ-fake").unwrap();
+            zw.finish().unwrap();
+        }
+        let dir = std::env::temp_dir().join(format!("bnx-ziptest-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        extract_bin(buf.get_ref(), "zip", "roger.exe", &dir, "roger").unwrap();
+        assert_eq!(
+            std::fs::read(dir.join(format!("roger{}", std::env::consts::EXE_SUFFIX))).unwrap(),
+            b"MZ-fake"
+        );
+        std::fs::remove_dir_all(&dir).ok();
+    }
+
+    #[test]
+    fn extracts_from_tgz() {
+        let mut enc = flate2::write::GzEncoder::new(Vec::new(), flate2::Compression::fast());
+        {
+            let mut tb = tar::Builder::new(&mut enc);
+            let data = b"#!/bin/sh\n";
+            let mut header = tar::Header::new_gnu();
+            header.set_size(data.len() as u64);
+            header.set_mode(0o755);
+            header.set_cksum();
+            tb.append_data(&mut header, "wilco", &data[..]).unwrap();
+            tb.finish().unwrap();
+        }
+        let bytes = enc.finish().unwrap();
+        let dir = std::env::temp_dir().join(format!("bnx-tgztest-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        extract_bin(&bytes, "tgz", "wilco", &dir, "wilco").unwrap();
+        assert_eq!(std::fs::read(dir.join("wilco")).unwrap(), b"#!/bin/sh\n");
+        std::fs::remove_dir_all(&dir).ok();
+    }
 }
