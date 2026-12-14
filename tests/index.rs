@@ -104,14 +104,14 @@ fn executable_name_selects_the_binary_and_keeps_the_first_argument() {
     let index = root.join("links.json");
     let pin = serde_json::json!({"tools":{"version":"1.0.0","targets":{(target):{
         "url":"https://github.com/owner/tools/releases/download/v1.0.0/tools.tar.gz",
-        "sha256":"ab".repeat(32), "bins":{"say":"say","other":"other"}
+        "sha256":"ab".repeat(32), "bins":{"echo":"echo","false":"false"}
     }}}});
     std::fs::write(&index, pin.to_string()).unwrap();
     std::fs::write(dir.join("archive.sha256"), "ab".repeat(32)).unwrap();
-    std::os::unix::fs::symlink("/bin/echo", dir.join("bin/say")).unwrap();
-    std::os::unix::fs::symlink("/bin/false", dir.join("bin/other")).unwrap();
+    std::os::unix::fs::symlink("/bin/echo", dir.join("bin/echo")).unwrap();
+    std::os::unix::fs::symlink("/bin/false", dir.join("bin/false")).unwrap();
     let out = Command::new(env!("CARGO_BIN_EXE_bnx"))
-        .args(["say@1.0.0", "other", "argument"])
+        .args(["echo@1.0.0", "false", "argument"])
         .env("BNX_CACHE_DIR", &root)
         .env("BNX_INDEX", &index)
         .env("BNX_OFFLINE", "1")
@@ -123,7 +123,7 @@ fn executable_name_selects_the_binary_and_keeps_the_first_argument() {
         "{}",
         String::from_utf8_lossy(&out.stderr)
     );
-    assert_eq!(out.stdout, b"other argument\n");
+    assert_eq!(out.stdout, b"false argument\n");
 }
 
 #[test]
