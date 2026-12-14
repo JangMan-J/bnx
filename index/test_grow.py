@@ -28,8 +28,9 @@ class BackfillTests(unittest.TestCase):
             self.assertEqual(list(leads), ["sharkdp/fd"])
             self.assertEqual(len(leads["sharkdp/fd"]["v1.2.3"]), 1)
 
-    def test_publish_by_crate_not_executable(self):
-        rows = [["owner/tools", {"watchexec-cli": ["watchexec"], "just": ["just"]}]]
+    def test_publish_by_crate_and_executable(self):
+        rows = [["owner/tools", {"watchexec-cli": ["watchexec"], "just": ["just"],
+                                 "fastgrep": ["grep"], "uu_grep": ["grep"]}]]
         state = {"pending": {}}
         target = "x86_64-unknown-linux-gnu"
         with tempfile.TemporaryDirectory() as d:
@@ -46,6 +47,10 @@ class BackfillTests(unittest.TestCase):
             data = json.loads((path / "25.json").read_text())
             self.assertEqual(data["watchexec-cli"], state["pending"]["watchexec-cli"][1])
             self.assertIn("just", json.loads((path / "b2.json").read_text()))
+            self.assertEqual(json.loads((path / "7f.json").read_text())["watchexec-cli"],
+                             data["watchexec-cli"])
+            providers = json.loads((path / "fa.json").read_text())
+            self.assertEqual(set(providers), {"fastgrep", "uu_grep"})
             archive["sha256"] = "bad"
             with self.assertRaises(ValueError):
                 grow.publish(rows, state, path)

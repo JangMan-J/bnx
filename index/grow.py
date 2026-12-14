@@ -72,7 +72,7 @@ def ready(state, total, stale=False):
 
 
 def publish(rows, state, directory):
-    """Write the same crate -> release map as links.json, split by SHA-256 byte."""
+    """Group releases by the first SHA-256 byte of each lookup name."""
     catalog = {name: (repo, bins) for repo, crates in rows for name, bins in crates.items()}
     shards = [{} for _ in range(256)]
     programs = set()
@@ -88,7 +88,9 @@ def publish(rows, state, directory):
                     or target not in url[3] or not re.fullmatch("[0-9a-f]{64}", archive["sha256"])
                     or set(archive["bins"]) != set(bins)):
                 raise ValueError(f"{crate}: invalid archive for {target}")
-        shards[hashlib.sha256(crate.encode()).digest()[0]][crate] = pin
+        # Keep crate keys so older clients and executables with several providers work.
+        for name in [crate, *bins]:
+            shards[hashlib.sha256(name.encode()).digest()[0]][crate] = pin
         programs.update(bins)
         archives += len(pin["targets"])
     directory.mkdir(exist_ok=True)
