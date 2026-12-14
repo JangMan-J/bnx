@@ -21,9 +21,7 @@ MCP server configs, CI steps, and one-off tooling all want `npx`-style
 ## Install
 
 ```sh
-cargo binstall bnx    # prebuilt, once releases exist
-# or
-cargo install bnx --locked
+cargo install bnx
 ```
 
 ## How it works
