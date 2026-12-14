@@ -1,5 +1,5 @@
 {
-  "cursor": 300,
+  "cursor": 600,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -137,7 +137,7 @@
     "bbox-services/bbox": "bbox-tile-server: bbox-tile-server@0.6.2: not published or yanked; keeping previous index; bbox-server: bbox-server@0.6.2: not published or yanked; keeping previous index",
     "scarabeusiv/geectl": "geectl: unexpected asset URL https://github.com/geckonia/geectl/releases/download/v0.3.8/geectl-0.3.8-aarch64-unknown-linux-gnu.tar.gz",
     "btakita/agent-doc": "agent-doc: agent-doc@0.35.606: not published or yanked; keeping previous index",
-    "tenuo-ai/tenuo": "tenuo: tenuo-v0.3.11-aarch64-apple-darwin.tar.gz: missing binaries {'tenuo-orchestrator', 'tenuo-control', 'tenuo-worker', 'generate_test_vectors', 'tenuo-authorizer'}",
+    "tenuo-ai/tenuo": "tenuo: tenuo-v0.3.11-aarch64-apple-darwin.tar.gz: missing binaries {'generate_test_vectors', 'tenuo-worker', 'tenuo-control', 'tenuo-orchestrator', 'tenuo-authorizer'}",
     "esmevane/apread": "apread: apread-v0.2.1-x86_64-pc-windows-msvc.zip: missing or conflicting SHA-256",
     "icepuma/keron": "keron: keron@0.6.0: not published or yanked; keeping previous index",
     "ruvnet/qudag": "qudag-cli: qudag-cli@1.2.5: not published or yanked; keeping previous index",
@@ -200,11 +200,11 @@
     "tareqmy/gitwig": "gitwig: gitwig-v2.8.3-aarch64-apple-darwin.tar.gz: missing binaries {'gtg'}",
     "passy/podserve": "podserve: podserve-v0.2.0-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
     "reyamira/models": "modelsdev: models-aarch64-apple-darwin.tar.gz: missing binaries {'transform'}",
-    "greenharness/greengate": "amont: amont@6.19.0: not published or yanked; keeping previous index",
+    "greenharness/greengate": "amont: amont@6.20.0: not published or yanked; keeping previous index",
     "epistates/turbovault": "turbovault: turbovault-aarch64-apple-darwin.tar.gz: missing binaries {'turbovault'}",
     "portfoligno/memcordon": "memcordon: memcordon-v0.4.1-aarch64-apple-darwin.tar.gz: missing binaries {'memcordon-embedding-fixture', 'memcordon-test-fixture'}",
     "aibrush/coreutils-rs": "fcoreutils: fcoreutils@0.8.8: not published or yanked; keeping previous index",
-    "lararosekelley/git-stk": "git-stk: git-stk-x86_64-pc-windows-msvc.zip: missing binaries {'git-stk-generate', 'git-stk-bump', 'git-stk-e2e', 'git-stk-fake-provider'}",
+    "lararosekelley/git-stk": "git-stk: git-stk-x86_64-pc-windows-msvc.zip: missing binaries {'git-stk-fake-provider', 'git-stk-e2e', 'git-stk-bump', 'git-stk-generate'}",
     "marcuccio/cvm": "cvm: cvm@0.5.1: not published or yanked; keeping previous index",
     "ckaznable/yadio": "yadio: yadio-x86_64-unknown-linux-gnu.tar.gz: missing or conflicting SHA-256",
     "nycodeghg/patchouli": "patchouli: invalid checksum file: patchouli-0.1.0-x86_64-apple-darwin.tar.gz.sha256",
@@ -12489,34 +12489,34 @@
         ]
       },
       {
-        "version": "0.63.0",
+        "version": "0.64.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.63.0/agentplane-0.63.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "a330c3aa1ebca162f51e34d39672182f6715ff19cce92d45f506813666659e7c",
+            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.64.0/agentplane-0.64.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "7751adde93c6abd883edac692e3b4f850c626fcb28404e84109051577d2a3c3e",
             "bins": {
-              "agentplane": "agentplane-0.63.0-aarch64-apple-darwin/agentplane"
+              "agentplane": "agentplane-0.64.0-aarch64-apple-darwin/agentplane"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.63.0/agentplane-0.63.0-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "ceced937d76a34fca0556a9dee5c1c55017e9be62723fdbc1f3b77c04fd66c53",
+            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.64.0/agentplane-0.64.0-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "164ae26e2a3ed19594d35166e66ab33fd38bd18761d32d87f5a9b1921dd04971",
             "bins": {
-              "agentplane": "agentplane-0.63.0-aarch64-unknown-linux-gnu/agentplane"
+              "agentplane": "agentplane-0.64.0-aarch64-unknown-linux-gnu/agentplane"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.63.0/agentplane-0.63.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "6c8bb2df6f82c805b0fc90feded049f4dc2d3cecb9803f9ad7179e3e16fb385e",
+            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.64.0/agentplane-0.64.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "f85bbdded13b7eb008f786876a7ce2a6be6438fcc8db4da9d9db183114442c8e",
             "bins": {
-              "agentplane": "agentplane-0.63.0-x86_64-apple-darwin/agentplane"
+              "agentplane": "agentplane-0.64.0-x86_64-apple-darwin/agentplane"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.63.0/agentplane-0.63.0-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "91e1d6ba0a8fa9a374aa71dab30d15c06718b98bb2852301a7fcca03054df41b",
+            "url": "https://github.com/hupe1980/agentplane/releases/download/v0.64.0/agentplane-0.64.0-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "e40acc7f5520190c0967021418204d4b2008207ee1acc51fb358166778f45159",
             "bins": {
-              "agentplane": "agentplane-0.63.0-x86_64-unknown-linux-gnu/agentplane"
+              "agentplane": "agentplane-0.64.0-x86_64-unknown-linux-gnu/agentplane"
             }
           }
         }
@@ -17957,48 +17957,48 @@
         ]
       },
       {
-        "version": "6.19.0",
+        "version": "6.20.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/greenharness/greengate/releases/download/v6.19.0/greengate-6.19.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "6b1dd397b7f653b93ed4aa60f3dacd24b7da7dec866b46acf6ea3f588d88446f",
+            "url": "https://github.com/greenharness/greengate/releases/download/v6.20.0/greengate-6.20.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "10a220480f26f7f514c16b141efcdf73bdfdd7098a85735a645b341c54664512",
             "bins": {
-              "greengate": "greengate-6.19.0-aarch64-apple-darwin/greengate"
+              "greengate": "greengate-6.20.0-aarch64-apple-darwin/greengate"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/greenharness/greengate/releases/download/v6.19.0/greengate-6.19.0-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "3341a0f708ac5d25d01756558d531d689c17976ab74227a09dbb3d5161074479",
+            "url": "https://github.com/greenharness/greengate/releases/download/v6.20.0/greengate-6.20.0-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "2adc061f52ac749c80c2c86dff734786546aac6a7b786cff68746ec5b792135b",
             "bins": {
-              "greengate": "greengate-6.19.0-aarch64-unknown-linux-gnu/greengate"
+              "greengate": "greengate-6.20.0-aarch64-unknown-linux-gnu/greengate"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/greenharness/greengate/releases/download/v6.19.0/greengate-6.19.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "b94b6a44fcbcc27b20cc92683e034942da0279dd8114bbed5f3dc87e0ddcddf5",
+            "url": "https://github.com/greenharness/greengate/releases/download/v6.20.0/greengate-6.20.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "e66af3d4f0d85b370114e9cd8984d8fa71c8cf958114cfcaf7b1ee437ef1da2b",
             "bins": {
-              "greengate": "greengate-6.19.0-x86_64-apple-darwin/greengate"
+              "greengate": "greengate-6.20.0-x86_64-apple-darwin/greengate"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/greenharness/greengate/releases/download/v6.19.0/greengate-6.19.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "bd61871f487759afd7a0aa4d314f80c7bc44219a2663dc0b868abf771c9c451d",
+            "url": "https://github.com/greenharness/greengate/releases/download/v6.20.0/greengate-6.20.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "07f383608adce1378542c9543735a6e98fb5545d2bb3a70cc5701202a0ef1d1e",
             "bins": {
-              "greengate": "greengate-6.19.0-x86_64-pc-windows-msvc/greengate.exe"
+              "greengate": "greengate-6.20.0-x86_64-pc-windows-msvc/greengate.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/greenharness/greengate/releases/download/v6.19.0/greengate-6.19.0-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "218ee5c5f17a2644aa3b349ac1f2df21c09924106a608810f909c37421e153cd",
+            "url": "https://github.com/greenharness/greengate/releases/download/v6.20.0/greengate-6.20.0-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "4a86fe3bda0fc700ed60949b6406c611f2c909ade35c1053e777e0e79e204731",
             "bins": {
-              "greengate": "greengate-6.19.0-x86_64-unknown-linux-gnu/greengate"
+              "greengate": "greengate-6.20.0-x86_64-unknown-linux-gnu/greengate"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/greenharness/greengate/releases/download/v6.19.0/greengate-6.19.0-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "926ad340cf98285864d2f089b2186688114cfd8578649ae8a1ec3655c8fbb92c",
+            "url": "https://github.com/greenharness/greengate/releases/download/v6.20.0/greengate-6.20.0-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "52c321cb54bec8a908056f57aeb328f640c139632055ffb6ede6edefe8acceab",
             "bins": {
-              "greengate": "greengate-6.19.0-x86_64-unknown-linux-musl/greengate"
+              "greengate": "greengate-6.20.0-x86_64-unknown-linux-musl/greengate"
             }
           }
         }
