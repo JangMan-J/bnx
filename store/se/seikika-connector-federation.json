@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-federation-x86_64-pc-windows-msvc.zip","sha256":"5808119749182a3f5a8cf29f9e4abb0d98c927597731f50a149bd2fd490fa741","bins":{"seikika-connector-federation":"seikika-connector-federation.exe"}}}}}}

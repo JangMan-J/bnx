@@ -1,0 +1,1 @@
+{"releases":{"0.20.0":{"repository":"beeb/lintspec","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/beeb/lintspec/releases/download/v0.20.0/lintspec-x86_64-pc-windows-msvc.zip","sha256":"e4691068df0ec1a6a526b9231aa8b33e9752bdad43aa7c9b2c4326c5de5fc699","bins":{"lintspec":"lintspec.exe"}}}}}}

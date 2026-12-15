@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"radical-beard/breach","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/radical-beard/breach/releases/download/v0.1.0/breach-cli-x86_64-pc-windows-msvc.zip","sha256":"b935d265766770674c921b85cb3cf480863d58e7f5bfe7cda5fde5fa49eb3d50","bins":{"breach":"breach.exe"}}}}}}

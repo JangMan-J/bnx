@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"h4x0r/npmls","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/h4x0r/npmls/releases/download/v0.4.0/npmls-v0.4.0-x86_64-pc-windows-msvc.zip","sha256":"159576e66eecac01bf0bbfff2b16eb1eadd7083b055869a2d28a6ebd53c33aeb","bins":{"npmls":"npmls.exe"}}}}}}

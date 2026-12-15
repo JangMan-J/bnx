@@ -1,0 +1,1 @@
+{"releases":{"1.9.4":{"repository":"Vesperis-group/mnemo","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/Vesperis-group/mnemo/releases/download/v1.9.4/mnemo-v1.9.4-x86_64-unknown-linux-musl.tar.gz","sha256":"75727f7a6c5a062e3fc36d944b1f79267516933a8c9f53459616cfa10e7094f1","bins":{"mnemo":"mnemo-v1.9.4-x86_64-unknown-linux-musl/mnemo"}}}}}}

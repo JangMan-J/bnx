@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"cibyr/qftf","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cibyr/qftf/releases/download/v1.0.0/qftf-x86_64-pc-windows-msvc.zip","sha256":"96d577147da9b7f8827182d013de85ba69dbe3b405e8b1e9e1123b0e98338823","bins":{"qftf":"qftf.exe"}}}}}}

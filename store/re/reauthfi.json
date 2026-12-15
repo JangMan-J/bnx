@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"kazu728/reauthfi","targets":{"aarch64-apple-darwin":{"url":"https://github.com/kazu728/reauthfi/releases/download/v0.1.5/reauthfi-0.1.5-aarch64-apple-darwin.tar.gz","sha256":"184bffcd2ae282fa5b6c3fc437317e5d83a51172676b6205797ee90a7fee04d8","bins":{"reauthfi":"reauthfi"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"ZacSweers/kempt","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ZacSweers/kempt/releases/download/v0.7.0/kempt-fmt-x86_64-pc-windows-msvc.zip","sha256":"00b210f2339c28acab7e88c18a507f93dadf2d74aa1f8478610f1e37f7180ab3","bins":{"kempt":"kempt.exe"}}}}}}

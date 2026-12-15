@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"ImanolGo/overflight","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ImanolGo/overflight/releases/download/v0.6.0/overflight-x86_64-pc-windows-msvc.zip","sha256":"7a56ff43eda5fb14ac335ec41cb249387bfaea7e97a3e327dcc5db815bd1ee2a","bins":{"overflight":"overflight.exe"}}}}}}

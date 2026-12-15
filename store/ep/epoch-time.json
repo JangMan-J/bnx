@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"BorhanSaflo/epoch-time","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/BorhanSaflo/epoch-time/releases/download/v0.1.0/epoch-time-x86_64-pc-windows-msvc.zip","sha256":"6281804778b17c4a5998ed5b5c55749ce1041621c6a88481f2c48d9e2a902255","bins":{"et":"et.exe"}}}}}}

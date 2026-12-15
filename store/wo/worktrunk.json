@@ -1,0 +1,1 @@
+{"releases":{"0.85.1":{"repository":"max-sixty/worktrunk","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/max-sixty/worktrunk/releases/download/v0.85.1/worktrunk-x86_64-pc-windows-msvc.zip","sha256":"eca646c420de77942c64680aeb66a361ef70304530bf853ae573f7ba5a46c893","bins":{"git-wt":"git-wt.exe","wt":"wt.exe"}}}}}}

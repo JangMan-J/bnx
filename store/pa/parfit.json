@@ -1,0 +1,1 @@
+{"releases":{"0.4.4":{"repository":"caldempsey/parfit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/caldempsey/parfit/releases/download/v0.4.4/parfit-x86_64-pc-windows-msvc.zip","sha256":"79474c675e9cbe2aa2d8d6091b3ee603aa41851c52787be44607158e9ce3221b","bins":{"parfit":"parfit.exe"}}}}}}

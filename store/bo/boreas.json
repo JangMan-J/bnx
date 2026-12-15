@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"EmreCelenli/boreas","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/EmreCelenli/boreas/releases/download/v0.2.1/boreas-x86_64-pc-windows-msvc.zip","sha256":"f7267cfe855e36daa92134df4bd4397528544071de7df8a098a3c28746da867a","bins":{"boreas":"boreas.exe"}}}}}}

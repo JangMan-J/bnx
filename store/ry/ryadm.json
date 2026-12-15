@@ -1,0 +1,1 @@
+{"releases":{"1.0.6":{"repository":"saitota/ryadm","targets":{"aarch64-apple-darwin":{"url":"https://github.com/saitota/ryadm/releases/download/v1.0.6/ryadm-1.0.6-aarch64-apple-darwin.tar.gz","sha256":"b881a56c85080d96d70bdf8f81f28fb5ddaba0c59a29635f6f20f9d58feeff1f","bins":{"ryadm":"ryadm"}}}}}}

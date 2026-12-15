@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"NikoSanko/miwa","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/NikoSanko/miwa/releases/download/v0.7.2/miwa-cli-x86_64-pc-windows-msvc.zip","sha256":"a627d3efd67400dd475cc2effb80575c3eed00f631d6d40ae898c28f4d781819","bins":{"miwa":"miwa.exe"}}}}}}

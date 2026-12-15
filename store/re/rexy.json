@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"sumbad/rexy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sumbad/rexy/releases/download/0.3.0/rexy-x86_64-pc-windows-msvc.zip","sha256":"430e3d602859e1bdc912b3ebfcc9db96683bea583222c69d826e490bd35733de","bins":{"rexy":"rexy.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.3.0":{"repository":"Spectra010s/fstrace","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Spectra010s/fstrace/releases/download/v1.3.0/fstrace-x86_64-pc-windows-msvc.zip","sha256":"c403a6249179385327aad0f3bd2f54ac43862e7df7c7f7930f41707ce659eae6","bins":{"fstrace":"fstrace.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"2.0.0":{"repository":"Peacanduck/solignition-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Peacanduck/solignition-cli/releases/download/v2.0.0/solignition-cli-x86_64-pc-windows-msvc.zip","sha256":"7010d8dfedb08594d67f2efe11704fb0d8ff3961bf978da36383a4a9d40ecedc","bins":{"solignition":"solignition.exe"}}}}}}

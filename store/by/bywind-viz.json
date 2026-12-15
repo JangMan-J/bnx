@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"Anvoker/bywind","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Anvoker/bywind/releases/download/v0.2.0/bywind-viz-x86_64-pc-windows-msvc.zip","sha256":"3613e1172318f2138a217f645674c3b58b95f37d662e96cad84a7f0053340fce","bins":{"bywind-viz":"bywind-viz.exe"}}}}}}

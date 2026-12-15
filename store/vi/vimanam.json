@@ -1,0 +1,1 @@
+{"releases":{"2.6.0":{"repository":"noemaforge/vimanam","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/noemaforge/vimanam/releases/download/v2.6.0/vimanam-x86_64-pc-windows-msvc.zip","sha256":"9fb6d1e30fb3d9a06f89bf61b94d34dd53deba2a6fcaa9c448fb3cbe01c22a60","bins":{"vimanam":"vimanam.exe"}}}}}}

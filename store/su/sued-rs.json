@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"Danilo-Guedes/sued-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Danilo-Guedes/sued-rs/releases/download/v0.1.2/sued-rs-x86_64-pc-windows-msvc.zip","sha256":"4fe1f3363f7488a26c27eb58f839f002ce75c2dd823edc2a3443204285a8e99a","bins":{"sued-rs":"sued-rs.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.3":{"repository":"kintsugi-tools/paperscope","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kintsugi-tools/paperscope/releases/download/v0.4.3/paperscope-x86_64-pc-windows-msvc.zip","sha256":"e94bf0db32921310f2a1f9344dce13d792d4e4347ea60e27a9a59798db333f8c","bins":{"paper":"paper.exe"}}}}}}

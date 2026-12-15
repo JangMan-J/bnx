@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"jlumbroso/moreover","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jlumbroso/moreover/releases/download/v0.4.0/moreover-x86_64-pc-windows-msvc.zip","sha256":"414be4c4603c10d0c69c4938ba60fbe95116e94f13e378e1ec95c9c170f1757f","bins":{"moreover":"moreover.exe"}}}}}}

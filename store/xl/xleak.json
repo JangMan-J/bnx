@@ -1,0 +1,1 @@
+{"releases":{"0.2.6":{"repository":"bgreenwell/xleak","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bgreenwell/xleak/releases/download/v0.2.6/xleak-x86_64-pc-windows-msvc.zip","sha256":"9d2355f5ed9dd2d08b354ebeb28743319b845c45c7524d384869026b42ed44f4","bins":{"xleak":"xleak.exe"}}}}}}

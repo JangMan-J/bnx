@@ -1,0 +1,1 @@
+{"releases":{"2.5.0":{"repository":"kaxxa123/amareleo-chain","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/kaxxa123/amareleo-chain/releases/download/v2.5.0/amareleo-chain-v2.5.0-x86_64-unknown-linux-gnu.zip","sha256":"bd520ca680ed15d0554802edfbfc53617e79fc4721b5894a60605bf3fe868aa3","bins":{"amareleo-chain":"amareleo-chain"}}}}}}

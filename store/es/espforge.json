@@ -1,0 +1,1 @@
+{"releases":{"0.9.4":{"repository":"mohankumargupta/espforge","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mohankumargupta/espforge/releases/download/v0.9.4/espforge-x86_64-pc-windows-msvc.zip","sha256":"f6e2175c0531553a86542816534c498624c553badb25b3c71577580934cd0a68","bins":{"espforge":"espforge.exe"}}}}}}

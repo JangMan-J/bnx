@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"kdoroszewicz/losslessly","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kdoroszewicz/losslessly/releases/download/v0.1.1/losslessly-x86_64-pc-windows-msvc.zip","sha256":"3f7a5699309455b49e7925a1f4ddf666e544874009a2978ef162a1f3ff810528","bins":{"losslessly":"losslessly.exe"}}}}}}

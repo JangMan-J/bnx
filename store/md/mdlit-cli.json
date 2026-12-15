@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"ohanf/mdlit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ohanf/mdlit/releases/download/v0.2.0/mdlit-cli-x86_64-pc-windows-msvc.zip","sha256":"d9740a894af16b5061b7433fb867cdc6dbc586ec0853a8ad8540a83dee886fa2","bins":{"mdlit":"mdlit.exe"}}}}}}

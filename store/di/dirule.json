@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"Slyverr/dirule","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Slyverr/dirule/releases/download/v0.5.1/dirule-x86_64-pc-windows-msvc.zip","sha256":"d729468879b31f4d77d8c3e66b7a54724521561e2fff04c3e15290a9a5577826","bins":{"dirule":"dirule.exe"}}}}}}

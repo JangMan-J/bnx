@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-git-files-x86_64-pc-windows-msvc.zip","sha256":"a79c8398263d4271b78c60547bda2f70985ff5e3fbd1a56f91adf9247c381fb4","bins":{"seikika-connector-git-files":"seikika-connector-git-files.exe"}}}}}}

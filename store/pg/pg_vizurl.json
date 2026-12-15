@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"jelder/pg_vizurl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jelder/pg_vizurl/releases/download/v0.1.1/pg_vizurl-x86_64-pc-windows-msvc.zip","sha256":"c0d2bca3a9b9a5735ae196f12b725fbd36986de428b49122ad1df51448e8a6c9","bins":{"pg_vizurl":"pg_vizurl.exe"}}}}}}

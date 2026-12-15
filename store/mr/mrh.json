@@ -1,0 +1,1 @@
+{"releases":{"0.13.2":{"repository":"tshepang/mrh","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tshepang/mrh/releases/download/v0.13.2/mrh-x86_64-pc-windows-msvc.zip","sha256":"03f98ce2d3c810e89886ea319db776d3f4cc551d9debc54f0b4bccf5ee2f8d19","bins":{"mrh":"mrh.exe"}}}}}}

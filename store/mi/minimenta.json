@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"OriginalMHV/minimenta","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/OriginalMHV/minimenta/releases/download/v0.2.0/minimenta-x86_64-pc-windows-msvc.zip","sha256":"10827c58d93f22d3e6dd027f8fa534c24bbae970b03fce71b616f7b6cea34a65","bins":{"minimenta":"minimenta.exe","mm":"mm.exe"}}}}}}

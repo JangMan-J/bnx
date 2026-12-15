@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"qy527145/mail-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/qy527145/mail-cli/releases/download/v0.1.1/mail-cli-x86_64-pc-windows-msvc.zip","sha256":"64f6ba058e3edbd6c6cc7d3784875fa1287093dc0d1fbda312fa4c90efa25066","bins":{"mail-cli":"mail-cli.exe"}}}}}}

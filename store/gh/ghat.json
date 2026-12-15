@@ -1,0 +1,1 @@
+{"releases":{"0.9.0":{"repository":"jprochazk/ghat","targets":{"x86_64-pc-windows-gnu":{"url":"https://github.com/jprochazk/ghat/releases/download/v0.9.0/ghat-x86_64-pc-windows-gnu.zip","sha256":"7ad7977af7d263796a937d96e035ada9841e0d9510fcbe36b7279919ccfadd0d","bins":{"ghat":"ghat.exe"}}}}}}

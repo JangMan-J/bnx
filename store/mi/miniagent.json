@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"Latias94/miniagent","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Latias94/miniagent/releases/download/v0.1.0/miniagent-x86_64-pc-windows-msvc.zip","sha256":"b25115624e3d26a88b43516e5d7643195271df070717a80cf712c917f37fe372","bins":{"miniagent":"miniagent.exe"}}}}}}

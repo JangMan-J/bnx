@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"AnthonyMichaelTDM/mecomp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AnthonyMichaelTDM/mecomp/releases/download/v0.8.1/mecomp-tui-x86_64-pc-windows-msvc.zip","sha256":"7291f3209a48156df7dd093bf93299c7cc52adeabc3f60a824129bf2c1a4c85c","bins":{"mecomp-tui":"mecomp-tui.exe"}}}}}}

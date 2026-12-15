@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"julio-romero/cursor-session-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/julio-romero/cursor-session-rs/releases/download/v0.4.0/cursor-session-x86_64-pc-windows-msvc.zip","sha256":"cc371e53d61454263ef88ae7f5f3a98239aff3ccefcde3a99dd9c7117d8199ce","bins":{"cursor-session":"cursor-session.exe"}}}}}}

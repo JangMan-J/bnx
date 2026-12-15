@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"engi2nee/No-Agents-Allowed","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/engi2nee/No-Agents-Allowed/releases/download/v0.1.1/noagents-x86_64-pc-windows-msvc.zip","sha256":"5ff1461e5a3ac32be8de45e50d73fbb1b77d6969e0927f3b111998357590fc41","bins":{"noagents":"noagents.exe"}}}}}}

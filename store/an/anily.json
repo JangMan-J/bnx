@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"dummy3ye/anily","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dummy3ye/anily/releases/download/v0.1.3/anily-x86_64-pc-windows-msvc.zip","sha256":"15accbb64449c1c4ab5d22f02ccc66ceaaf43dfd12a4df45d1b78ae600646738","bins":{"anily":"anily.exe"}}}}}}

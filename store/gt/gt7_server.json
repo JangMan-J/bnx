@@ -1,0 +1,1 @@
+{"releases":{"1.1.1":{"repository":"Souldiv/gt7-telemetry-server","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Souldiv/gt7-telemetry-server/releases/download/v1.1.1/gt7_server-x86_64-pc-windows-msvc.zip","sha256":"186ff193156a0706ac9543d537b5055871642500cfbe46373af9b758e5b69b2e","bins":{"gt7_server":"gt7_server.exe"}}}}}}

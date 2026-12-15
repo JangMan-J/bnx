@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"Memewtoo/solcompat","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Memewtoo/solcompat/releases/download/v0.1.1/solcompat-v0.1.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"33893260331630699106c9e54f5eb134fdef569f299fa83e6383b60dee4674c5","bins":{"solcompat":"solcompat-v0.1.1-x86_64-unknown-linux-gnu/solcompat"}}}}}}

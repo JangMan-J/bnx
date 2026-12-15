@@ -1,0 +1,1 @@
+{"releases":{"1.4.1":{"repository":"dgtlrift/cddlc","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/dgtlrift/cddlc/releases/download/v1.4.1/cddlc-v1.4.1-x86_64-unknown-linux-musl.tar.gz","sha256":"24b3aa6c9857edaa734574b4bb88d72509f05b2e053b08ce615a13b9292d0cf4","bins":{"cddlc":"cddlc-v1.4.1-x86_64-unknown-linux-musl/cddlc"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"excelano/waddle","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/waddle/releases/download/v0.7.0/waddle-x86_64-pc-windows-msvc.zip","sha256":"efa793042b1c30eb27762741380b91f4c26c131601798fa695584ff407e4ac7e","bins":{"waddle":"waddle.exe"}}}}}}

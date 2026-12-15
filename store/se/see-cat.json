@@ -1,0 +1,1 @@
+{"releases":{"0.10.1":{"repository":"guilhermeprokisch/see","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/guilhermeprokisch/see/releases/download/v0.10.1/see-cat-x86_64-pc-windows-msvc.zip","sha256":"ac1a341084f58f36cfd423776722db1f1afa93a33bed2a7de09bcdaa310b788c","bins":{"see":"see.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"ShortArrow/ssh-copy-id","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ShortArrow/ssh-copy-id/releases/download/v0.1.3/ssh-copy-id-x86_64-pc-windows-msvc.zip","sha256":"d1104a9b99f40a44b5099ad3650a42d99834273b54866ed5d7e640117f51f7f6","bins":{"ssh-copy-id":"ssh-copy-id.exe"}}}}}}

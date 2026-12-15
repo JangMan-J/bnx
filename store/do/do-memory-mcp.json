@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"d-o-hub/rust-self-learning-memory","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/d-o-hub/rust-self-learning-memory/releases/download/v0.2.0/do-memory-mcp-x86_64-pc-windows-msvc.zip","sha256":"3f94ad2a4c4ae2f04d1d875180c08caaf7a66a64f0a4c48bb1c7455b857f207d","bins":{"do-memory-mcp-server":"do-memory-mcp-server.exe"}}}}}}

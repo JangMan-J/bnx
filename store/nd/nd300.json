@@ -1,0 +1,1 @@
+{"releases":{"4.2.2":{"repository":"QubeTX/qube-network-diagnostics","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/QubeTX/qube-network-diagnostics/releases/download/v4.2.2/nd300-x86_64-pc-windows-msvc.zip","sha256":"4e7770dd85d0e8d5073e362ce7b460dabf44ffa88364bba1873e9535743084c4","bins":{"nd300":"nd300.exe","speedqx":"speedqx.exe"}}}}}}

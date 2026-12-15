@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"jstilwell/dotprot","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jstilwell/dotprot/releases/download/v0.5.1/dotprot-x86_64-pc-windows-msvc.zip","sha256":"cd976ad5fd03edbc28bba1b642ef114af299ffafe5d76f6df3a66ba40655ab99","bins":{"dotprot":"dotprot.exe"}}}}}}

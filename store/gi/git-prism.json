@@ -1,0 +1,1 @@
+{"releases":{"0.11.1":{"repository":"mikelane/git-prism","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mikelane/git-prism/releases/download/v0.11.1/git-prism-x86_64-pc-windows-msvc.zip","sha256":"94d4a4728cd1a23ffc2f32e56bc6ef79bc19fcf0dcfd2ef8961454ed9347bb30","bins":{"git-prism":"git-prism.exe"}}}}}}

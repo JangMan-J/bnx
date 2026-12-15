@@ -1,0 +1,1 @@
+{"releases":{"2.8.1":{"repository":"reflex-search/reflex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/reflex-search/reflex/releases/download/v2.8.1/reflex-search-x86_64-pc-windows-msvc.zip","sha256":"63f773f5b1d32791a8ffe58be16fd1f92898e74dbbcfd1446be4ab7ffc1f6fc4","bins":{"rfx":"rfx.exe"}}}}}}

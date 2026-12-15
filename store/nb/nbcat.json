@@ -1,0 +1,1 @@
+{"releases":{"0.2.7":{"repository":"moisutsu/nbcat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/moisutsu/nbcat/releases/download/v0.2.7/nbcat-x86_64-pc-windows-msvc.zip","sha256":"a6102a13a34344e8db0c032f38fc353ac389bbc0434621a5b42181c6ab67f7b0","bins":{"nbcat":"nbcat.exe"}}}}}}

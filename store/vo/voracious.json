@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"xoolive/desperado","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/xoolive/desperado/releases/download/v0.6.0/voracious-x86_64-pc-windows-msvc.zip","sha256":"d92e6121e88650594024de827e5baee34e2644521d254238b311a472f1a5a65b","bins":{"voracious":"voracious.exe"}}}}}}

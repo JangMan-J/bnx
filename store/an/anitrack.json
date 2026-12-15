@@ -1,0 +1,1 @@
+{"releases":{"0.1.11":{"repository":"MiguelRegueiro/anitrack-cli","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/MiguelRegueiro/anitrack-cli/releases/download/v0.1.11/anitrack-v0.1.11-x86_64-unknown-linux-gnu.tar.gz","sha256":"b0eef9a2eb0e8c190ad20c3ec50d7e6f9af3407ca86041e76604976151a76367","bins":{"anitrack":"anitrack"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"Epistates/gravityfile","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Epistates/gravityfile/releases/download/v0.4.2/gravityfile-x86_64-pc-windows-msvc.zip","sha256":"72d5c409841edbcc54fb1a7b799c90a49c60f8b0782773fde0d3a7491a025af7","bins":{"grav":"grav.exe"}}}}}}

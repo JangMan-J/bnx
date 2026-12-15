@@ -1,0 +1,1 @@
+{"releases":{"0.15.2":{"repository":"stackhands/eb-stack","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/stackhands/eb-stack/releases/download/v0.15.2/eb_stack-x86_64-pc-windows-msvc.zip","sha256":"83c5c24ef75aaec9a99d3531c313c3ba6ab2716a8da4c709a038667f6add9b56","bins":{"eb-stack":"eb-stack.exe"}}}}}}

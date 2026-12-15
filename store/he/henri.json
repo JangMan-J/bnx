@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"jasonish/henri","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/jasonish/henri/releases/download/0.6.0/henri-x86_64-unknown-linux-musl.tar.gz","sha256":"aed8cb4cf9e7d3f88ca6df101ccb939854a9e8a44013bfc58d397fe26343b4ac","bins":{"henri":"henri"}}}}}}

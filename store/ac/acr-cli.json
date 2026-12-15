@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"t-seki/acr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/t-seki/acr/releases/download/v0.7.1/acr-cli-x86_64-pc-windows-msvc.zip","sha256":"3f238d70cc3bfa284b6ac937b44443690f10818ab0f209e22c2eeae733b1efa8","bins":{"acr":"acr.exe"}}}}}}

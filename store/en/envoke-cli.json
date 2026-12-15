@@ -1,0 +1,1 @@
+{"releases":{"2.1.6":{"repository":"glennib/envoke","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/glennib/envoke/releases/download/v2.1.6/envoke-cli-x86_64-pc-windows-msvc.zip","sha256":"0363e6ffd20447cd339b9ec7020c7c0c0bfcebec818157da8162641fe96e8cfb","bins":{"envoke":"envoke.exe"}}}}}}

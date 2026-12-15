@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"nguyentan510/agengo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nguyentan510/agengo/releases/download/v0.7.1/agengo-x86_64-pc-windows-msvc.zip","sha256":"1867f496e0cb5cd70a7d56f0394f642fe99d601c43fe2accf33b2c66c1289bcd","bins":{"agengo":"agengo.exe"}}}}}}

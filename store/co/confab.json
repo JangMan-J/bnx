@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"jwodder/confab","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jwodder/confab/releases/download/v0.4.0/confab-x86_64-pc-windows-msvc.zip","sha256":"20fd9f3eac268799cd1e0d372585b5b60efc73f6fde25bb6f8a589aebf65584d","bins":{"confab":"confab.exe"}}}}}}

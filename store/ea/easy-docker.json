@@ -1,0 +1,1 @@
+{"releases":{"0.1.9":{"repository":"Brunopaun/easy-docker","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Brunopaun/easy-docker/releases/download/v0.1.9/easy-docker-x86_64-pc-windows-msvc.zip","sha256":"825ed7349de65e52d4fb7e433919b00b4f35a06ed1fb40ad46fbe0aa8bb570d6","bins":{"easy-docker":"easy-docker.exe"}}}}}}

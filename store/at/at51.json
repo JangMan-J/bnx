@@ -1,0 +1,1 @@
+{"releases":{"1.1.1":{"repository":"8051Enthusiast/at51","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/8051Enthusiast/at51/releases/download/1.1.1/at51-x86_64-pc-windows-msvc.zip","sha256":"f10fbf50b9525d887a2bec4bc3d8fb52e13ff98b0f1cfc2b3f99154d9063ac29","bins":{"at51":"at51.exe"}}}}}}

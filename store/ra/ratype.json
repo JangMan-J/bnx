@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"dirgaydtm/ratype","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dirgaydtm/ratype/releases/download/v0.1.0/ratype-x86_64-pc-windows-msvc.zip","sha256":"89681336cf20d055c00da3f4d2cf833b2e1380299f87a7b11853610985b3568c","bins":{"ratype":"ratype.exe"}}}}}}

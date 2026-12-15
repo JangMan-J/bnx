@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"your-tools/ruplacer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/your-tools/ruplacer/releases/download/v0.10.0/ruplacer-x86_64-pc-windows-msvc.zip","sha256":"87fe8c5eb15f34161623e9f96354d2e0da92ad927b8340ce97462e2852ee62ec","bins":{"ruplacer":"ruplacer.exe"}}}}}}

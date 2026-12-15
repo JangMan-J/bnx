@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"hashbangcore/scaffold","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/hashbangcore/scaffold/releases/download/v0.3.0/scaffold-v0.3.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"e155e161df0a8610b03d07cf5836396238c28e8f435212e7ef4f4240e401a201","bins":{"scaffold":"scaffold"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"cosminrentea/mdnav","targets":{"aarch64-apple-darwin":{"url":"https://github.com/cosminrentea/mdnav/releases/download/v0.4.0/mdnav-0.4.0-aarch64-apple-darwin.tar.gz","sha256":"c25e12bdf074f9b72a5afe6a9507783da3244c22202ef9e498bde20d76c0aad4","bins":{"mdnav":"mdnav"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"jackTabsCode/jest-companion","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jackTabsCode/jest-companion/releases/download/v0.2.1/jest-companion-x86_64-pc-windows-msvc.zip","sha256":"1d816367aa93f9d75cfc4c89b32d32b9f099fc4465b67de6c44d732a2e1200c8","bins":{"jest-companion":"jest-companion.exe"}}}}}}

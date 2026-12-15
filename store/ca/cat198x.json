@@ -1,0 +1,1 @@
+{"releases":{"0.5.7":{"repository":"cat198x/cat198x","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cat198x/cat198x/releases/download/v0.5.7/cat198x-x86_64-pc-windows-msvc.zip","sha256":"05f725e3a942275c89da2d2c35562d475d7f8928247901a35e013813d0961eb5","bins":{"cat198x":"cat198x.exe"}}}}}}

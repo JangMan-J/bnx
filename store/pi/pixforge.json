@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"GitAashishG/pixforge","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/GitAashishG/pixforge/releases/download/v0.3.1/pixforge-x86_64-pc-windows-msvc.zip","sha256":"10030661f447e46bc417004a1d705654f463587d0139276e40555b413255b4e9","bins":{"pixforge":"pixforge.exe"}}}}}}

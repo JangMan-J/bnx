@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"OscarAspelin95/fasta_rs","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/OscarAspelin95/fasta_rs/releases/download/v0.0.2/fasta_rs-v0.0.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"efc5001cb896312d2aa5b514f17bedcf9f1d3a7b8cbdaf771cb32451ab83f1d0","bins":{"fasta_rs":"fasta_rs"}}}}}}

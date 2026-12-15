@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"samehaisaa/xpeek","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/samehaisaa/xpeek/releases/download/v0.3.0/xpeek-x86_64-pc-windows-msvc.zip","sha256":"09de822eeaa993a07c6cd1cd981c97aeddc64cd97a48ef2760b5cd38ac015019","bins":{"xpeek":"xpeek.exe"}}}}}}

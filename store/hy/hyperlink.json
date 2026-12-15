@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"untitaker/hyperlink","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/untitaker/hyperlink/releases/download/0.3.2/hyperlink-x86_64-pc-windows-msvc.zip","sha256":"37cf5a4aa0fcad86d2fec7d6c288a0963691fe060517d30ebf332884f185436f","bins":{"hyperlink":"hyperlink.exe"}}}}}}

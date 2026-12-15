@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"twilight-flower/rib","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/twilight-flower/rib/releases/download/v0.1.4/rib-x86_64-pc-windows-msvc.zip","sha256":"fa2eb464315da929fdce043b1240f7ca2611beb5512fa6dd3c5b4528274904fd","bins":{"rib":"rib.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.13.2":{"repository":"excelano/xled","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/xled/releases/download/v0.13.2/xled-x86_64-pc-windows-msvc.zip","sha256":"b68691750376f53a4d4ed5817a473f1f1f707b472c264953f67dfea0870adab5","bins":{"xled":"xled.exe"}}}}}}

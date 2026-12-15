@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"Kosthi/ipatool-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Kosthi/ipatool-rs/releases/download/v0.3.1/ipatool-rs-x86_64-pc-windows-msvc.zip","sha256":"47c74c049ced629a51fcfe663db4af9d996c3014697ecf8edbf9ef81c7ced7eb","bins":{"ipatool":"ipatool.exe"}}}}}}

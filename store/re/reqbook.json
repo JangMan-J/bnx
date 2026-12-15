@@ -1,0 +1,1 @@
+{"releases":{"0.2.6":{"repository":"ngoclinh93qt/ReqBook","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ngoclinh93qt/ReqBook/releases/download/v0.2.6/rqb-x86_64-pc-windows-msvc.zip","sha256":"3c16c9ab6e0fffbedc8b738ab3689c50f251fa92d692ceecce73ebac5f097e93","bins":{"rqb":"rqb.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-argocd-x86_64-pc-windows-msvc.zip","sha256":"abea6a4f9b4756caff5863b4d025f32e30f1bfca6e9c73b2bc9621c5ff58bab7","bins":{"seikika-connector-argocd":"seikika-connector-argocd.exe"}}}}}}

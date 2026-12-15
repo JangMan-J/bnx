@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"SimonBure/staze","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SimonBure/staze/releases/download/v0.5.0/staze-x86_64-pc-windows-msvc.zip","sha256":"d435464063fbd18bb81f50c2fd4c3248004905873ba6a5ccb0dd56ceff1352f3","bins":{"staze":"staze.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-singer-x86_64-pc-windows-msvc.zip","sha256":"fe73d683d4be0f114ca99a5231a9dd7c0e6965b6788f1e46b14792273411b5d7","bins":{"seikika-connector-singer":"seikika-connector-singer.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.9.10":{"repository":"codeinred/untree","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/codeinred/untree/releases/download/v0.9.10/untree-x86_64-pc-windows-msvc.zip","sha256":"cf30c1c364daec7a2f9a77a130ad3edd766c2543aceead09050c61b384d57eb5","bins":{"untree":"untree.exe"}}}}}}

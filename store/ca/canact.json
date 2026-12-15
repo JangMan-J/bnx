@@ -1,0 +1,1 @@
+{"releases":{"0.12.13":{"repository":"canact/canact","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/canact/canact/releases/download/v0.12.13/canact-x86_64-pc-windows-msvc.zip","sha256":"81c1eaee2db5d42f2e2f86c5d9261a38b3df481951c48eb66c59b1af9c0c6c04","bins":{"canact":"canact.exe"}}}}}}

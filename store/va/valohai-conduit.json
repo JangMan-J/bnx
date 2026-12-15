@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"valohai/conduit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/valohai/conduit/releases/download/v0.3.0/valohai-conduit-x86_64-pc-windows-msvc.zip","sha256":"de3c70941eb8d05c0d8942198f7f66c8c17e56053a05d0ac5878b3a8446d994f","bins":{"conduit":"conduit.exe"}}}}}}

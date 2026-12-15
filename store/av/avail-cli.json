@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"knu/avail","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/knu/avail/releases/download/v0.2.0/avail-cli-x86_64-pc-windows-msvc.zip","sha256":"bebd3f1f7d1a4b550cd47a4027d6e676692e13012fea95cdf011873795e5b676","bins":{"avail":"avail.exe"}}}}}}

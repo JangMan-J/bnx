@@ -1,0 +1,1 @@
+{"releases":{"0.4.5":{"repository":"endoze/valheim-mod-manager","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/endoze/valheim-mod-manager/releases/download/v0.4.5/valheim-mod-manager-x86_64-pc-windows-msvc.zip","sha256":"0276dbb4bb20e609143fa4cf10a178a0503818621dabd1743f3c5f5bce57b2da","bins":{"vmm":"vmm.exe"}}}}}}

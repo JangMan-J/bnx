@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-surface-x86_64-pc-windows-msvc.zip","sha256":"28d8ec19423be5d9f7396b5d52ff479232db03a1f5d11d9474f75a3a20f5f80f","bins":{"seikika-surface-echo":"seikika-surface-echo.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"YoannDev90/android-tools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/netprof-x86_64-pc-windows-msvc.zip","sha256":"7e3404171adfe461604a78ab5b33e2e862fa0f95d86540ed4a4bb1e13bdd32d9","bins":{"netprof":"netprof.exe"}}}}}}

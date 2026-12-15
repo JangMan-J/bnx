@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"doprz/UT_Grade_Parser","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/doprz/UT_Grade_Parser/releases/download/v0.3.0/ut_grade_parser-x86_64-pc-windows-msvc.zip","sha256":"a5de1ba3aed2e073e6cfc4e16865114b6265f4dc4baeaf5703cca54936a20822","bins":{"ut_grade_parser":"ut_grade_parser.exe"}}}}}}

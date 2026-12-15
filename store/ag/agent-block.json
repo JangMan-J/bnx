@@ -1,0 +1,1 @@
+{"releases":{"0.43.0":{"repository":"ynishi/agent-block","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/agent-block/releases/download/v0.43.0/agent-block-x86_64-pc-windows-msvc.zip","sha256":"01e2447f98194c7c9a5707decb8227a8d605f595b1e0fb21c75c9df25e1408cd","bins":{"agent-block":"agent-block.exe"}}}}}}

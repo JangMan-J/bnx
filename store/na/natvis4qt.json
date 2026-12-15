@@ -1,0 +1,1 @@
+{"releases":{"0.12.0":{"repository":"narnaud/natvis4qt","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/narnaud/natvis4qt/releases/download/v0.12.0/natvis4qt-x86_64-pc-windows-msvc.zip","sha256":"9fb878f18ab4bb7b62b3f146e07464df5dcc2823887e6c6b6d3ec99617747341","bins":{"natvis4qt":"natvis4qt.exe"}}}}}}

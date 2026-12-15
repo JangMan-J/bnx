@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"saward/spawn","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/saward/spawn/releases/download/v0.4.0/spawn-db-x86_64-pc-windows-msvc.zip","sha256":"dae699a42054d73db76dadbf270874aeaf13d4259f092facc1ff2d8eb2f4bd2a","bins":{"spawn":"spawn.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.6.0":{"repository":"noahares/raxtax","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/noahares/raxtax/releases/download/v1.6.0/raxtax-x86_64-pc-windows-msvc.zip","sha256":"f04b1bae4daf09a81def47dcffd980afdf8e9305596298105cd73645f025625e","bins":{"raxtax":"raxtax.exe"}}}}}}

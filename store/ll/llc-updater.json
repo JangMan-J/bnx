@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"s0me0neee/LLC-update-tool","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/s0me0neee/LLC-update-tool/releases/download/v0.1.4/llc-updater-x86_64-pc-windows-msvc.zip","sha256":"261322e5835fa1492df9642cb15bb96bcebc325bf833de6d67e64e70328b9281","bins":{"llc":"llc.exe"}}}}}}

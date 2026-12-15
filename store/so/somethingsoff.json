@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"aarmanroy/somethingsoff","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aarmanroy/somethingsoff/releases/download/v0.5.0/somethingsoff-x86_64-pc-windows-msvc.zip","sha256":"2749dec4eac16936ea4097856750405402b9c2e0c67e59109f39e1e3bb722434","bins":{"somethingsoff":"somethingsoff.exe"}}}}}}

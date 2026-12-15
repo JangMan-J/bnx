@@ -1,0 +1,1 @@
+{"releases":{"1.6.0":{"repository":"Kostassoid/avrox","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Kostassoid/avrox/releases/download/v1.6.0/avrox-cli-x86_64-pc-windows-msvc.zip","sha256":"8eb21840fb91b206c7381b8f584ffbf9ccbc6b764388217cd9548af99d93f820","bins":{"avrox-cli":"avrox-cli.exe"}}}}}}

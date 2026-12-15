@@ -1,0 +1,1 @@
+{"releases":{"0.11.0":{"repository":"maltesander/nifi-lens","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/maltesander/nifi-lens/releases/download/v0.11.0/nifi-lens-x86_64-pc-windows-msvc.zip","sha256":"95fbc734822bd66a9d437f8d7bd2be9940ee819ceac8e4f539e92e71a3c1fa86","bins":{"nifilens":"nifilens.exe"}}}}}}

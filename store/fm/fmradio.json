@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"xoolive/desperado","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/xoolive/desperado/releases/download/v0.6.0/fmradio-x86_64-pc-windows-msvc.zip","sha256":"90de29970a556b9a292374e40ef8a1a24109f4aebb7ec9f1a44866cf1c4c58db","bins":{"fmradio":"fmradio.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.34":{"repository":"linux-china/dotenvx-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/linux-china/dotenvx-rs/releases/download/v0.4.34/dotenvx-rs-x86_64-pc-windows-msvc.zip","sha256":"7a2ca44268af3061bede67e0f6a6727ff39da2060a4e389f1b5c6ee00ea44473","bins":{"dotenvx":"dotenvx.exe","mkey":"mkey.exe"}}}}}}

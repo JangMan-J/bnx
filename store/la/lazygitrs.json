@@ -1,0 +1,1 @@
+{"releases":{"0.0.39":{"repository":"Blankeos/lazygitrs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Blankeos/lazygitrs/releases/download/v0.0.39/lazygitrs-x86_64-pc-windows-msvc.zip","sha256":"35314ca738ca66c6aa34a53fa7225a2699ff59df41226cfd2438ce3203c4a874","bins":{"lazygitrs":"lazygitrs.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.15.0":{"repository":"gtema/openstack","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gtema/openstack/releases/download/v0.15.0/openstack_tui-x86_64-pc-windows-msvc.zip","sha256":"9e8d1a7a3fdc4f2d7bafe7ef2d3bffcfadec3256c1090890c5b3947406aee4bb","bins":{"ostui":"ostui.exe"}}}}}}

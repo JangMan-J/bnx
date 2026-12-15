@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"AbdeldjalilChougui/anchor-sec-lint","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AbdeldjalilChougui/anchor-sec-lint/releases/download/v0.1.0/anchor-sec-lint-x86_64-pc-windows-msvc.zip","sha256":"bb4c6aa3f6b5e7c41c53e516a49b543d203bf3de9a168b21b367982fd5209da0","bins":{"anchor-sec-lint":"anchor-sec-lint.exe"}}}}}}

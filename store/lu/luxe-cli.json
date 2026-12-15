@@ -1,0 +1,1 @@
+{"releases":{"0.1.12":{"repository":"evanwhittaker/luxe","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/evanwhittaker/luxe/releases/download/v0.1.12/luxe-cli-x86_64-pc-windows-msvc.zip","sha256":"7d3334c7512d63f553b562fc67b126c4d38785381ed3e6873e19c65645fe070d","bins":{"luxe":"luxe.exe"}}}}}}

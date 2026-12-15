@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"Xloka/xloka-flow","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Xloka/xloka-flow/releases/download/v0.2.2/xloka-flow-x86_64-pc-windows-msvc.zip","sha256":"159fe10c70ecafcb437877d38a2a6c5acc4723ca88ce021c3cb6f084a6639221","bins":{"xloka-flow":"xloka-flow.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"regol-gis/regol","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/regol-gis/regol/releases/download/v0.5.0/regol-0.5.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"34cb2218040f25d35759bb43e4fcd6d9210b686e1254991d663745932013d44e","bins":{"regol":"regol-0.5.0-x86_64-unknown-linux-gnu/regol"}}}}}}

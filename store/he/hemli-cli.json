@@ -1,0 +1,1 @@
+{"releases":{"0.1.6":{"repository":"glennib/hemli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/glennib/hemli/releases/download/v0.1.6/hemli-cli-x86_64-pc-windows-msvc.zip","sha256":"2d82d3c6a7d23113053ef80cff35762376201a7edd4a51db079d29c6e7823a4b","bins":{"hemli":"hemli.exe"}}}}}}

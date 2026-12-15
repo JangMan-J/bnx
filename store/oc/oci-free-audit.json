@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"deeplabua/oci-free-audit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/deeplabua/oci-free-audit/releases/download/v0.5.0/oci-free-audit-x86_64-pc-windows-msvc.zip","sha256":"5c31c97e38f66d126b8e21779983c63953686c16fe976a5e8a43dfd82809e267","bins":{"oci-free-audit":"oci-free-audit.exe"}}}}}}

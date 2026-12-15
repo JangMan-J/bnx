@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"donbignose/on-a-roll","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/donbignose/on-a-roll/releases/download/v0.1.0/on-a-roll-x86_64-pc-windows-msvc.zip","sha256":"d143cc0d060529fbacd4204e21337e56fe43e9aa8575d54330e72a14fabfdf78","bins":{"on-a-roll":"on-a-roll.exe","roll":"roll.exe"}}}}}}

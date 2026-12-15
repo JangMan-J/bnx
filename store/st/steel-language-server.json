@@ -1,0 +1,1 @@
+{"releases":{"0.8.2":{"repository":"mattwparas/steel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mattwparas/steel/releases/download/v0.8.2/steel-language-server-x86_64-pc-windows-msvc.zip","sha256":"7a5452f22a7147eaf94510a4e5b1fdae44f79b251fb97551a8ef3e5d6f3d9ff7","bins":{"steel-language-server":"steel-language-server.exe"}}}}}}

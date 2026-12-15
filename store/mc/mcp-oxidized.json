@@ -1,0 +1,1 @@
+{"releases":{"1.2.0":{"repository":"fxthiry/mcp-oxidized","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fxthiry/mcp-oxidized/releases/download/v1.2.0/mcp-oxidized-x86_64-pc-windows-msvc.zip","sha256":"0bde8356f4304dbc9f1f145df6c55bdc932ef6f508c8bfd1406aa27137ef506b","bins":{"mcp-oxidized":"mcp-oxidized.exe"}}}}}}

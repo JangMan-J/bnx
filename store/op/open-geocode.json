@@ -1,0 +1,1 @@
+{"releases":{"1.1.1":{"repository":"open-geocode-rs/open-geocode","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/open-geocode-rs/open-geocode/releases/download/v1.1.1/open-geocode-x86_64-pc-windows-msvc.zip","sha256":"f8bcf1a8a545e206bf6ab5045b1bf15d176dc6edabc0fdad015c3b532d3b2140","bins":{"og":"og.exe","open-geocode":"open-geocode.exe"}}}}}}

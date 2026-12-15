@@ -1,0 +1,1 @@
+{"releases":{"1.21.0":{"repository":"HelgeSverre/sql-splitter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/HelgeSverre/sql-splitter/releases/download/v1.21.0/sql-splitter-x86_64-pc-windows-msvc.zip","sha256":"09d1b9041c140afaab95ef7ccc1f0bdd06ca927cf2850c2365e1cb58c248eef9","bins":{"sql-splitter":"sql-splitter.exe"}}}}}}

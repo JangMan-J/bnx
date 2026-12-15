@@ -1,0 +1,1 @@
+{"releases":{"0.2.4":{"repository":"srmccray/tacks","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/srmccray/tacks/releases/download/v0.2.4/tacks-x86_64-pc-windows-msvc.zip","sha256":"c205bb016ae8bf2af1dd029e7693a470f29db55507976214228568be43c7b2e8","bins":{"tk":"tk.exe"}}}}}}

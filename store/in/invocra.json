@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"dsszs3333/invocra","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/dsszs3333/invocra/releases/download/v0.3.0/invocra-v0.3.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"e9315d2b3497b6af9846fdf9a143a81ed3cc011bbd3e390b98dc91be298f78bc","bins":{"invocra":"invocra"}}}}}}

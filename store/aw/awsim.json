@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"QaidVoid/awsim","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/QaidVoid/awsim/releases/download/0.8.0/awsim-x86_64-pc-windows-msvc.zip","sha256":"0120748ef68ce3f79d37ce5fc48280d70350c6039d91405d66b9e5d0bf7b30cd","bins":{"awsim":"awsim.exe"}}}}}}

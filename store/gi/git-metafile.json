@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"jirutka/git-metafile","targets":{"x86_64-apple-darwin":{"url":"https://github.com/jirutka/git-metafile/releases/download/v0.2.3/git-metafile-0.2.3-x86_64-apple-darwin.tar.gz","sha256":"169dc103e629f6c7252f3ebb3520f4661f0dac9164b1d8a7faa97c24f1bc985e","bins":{"git-metafile":"git-metafile-0.2.3-x86_64-apple-darwin/git-metafile"}}}}}}

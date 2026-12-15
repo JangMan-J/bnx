@@ -1,0 +1,1 @@
+{"releases":{"0.79.0":{"repository":"panproto/panproto","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/panproto/panproto/releases/download/v0.79.0/panproto-cli-x86_64-pc-windows-msvc.zip","sha256":"02342c1f817aa4d1ddd76affd56abb3d3ca687b4a9c95ab4f113eea65c26152c","bins":{"schema":"schema.exe"}}}}}}

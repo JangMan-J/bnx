@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"lanegrid/agtrace","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lanegrid/agtrace/releases/download/v0.8.0/agtrace-x86_64-pc-windows-msvc.zip","sha256":"59dd9666bd8ab2c99a1c236ba76f7d2e7486c955850f0e27c95e9e609f63eb25","bins":{"agtrace":"agtrace.exe"}}}}}}

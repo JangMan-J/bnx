@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"reuben-ssg/reuben","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/reuben-ssg/reuben/releases/download/v0.6.0/reuben-x86_64-pc-windows-msvc.zip","sha256":"6bcf491b0ca6bee440594966b4412b1d99df23fb5d3cc1e59865b0c3725fd2bd","bins":{"reuben":"reuben.exe"}}}}}}

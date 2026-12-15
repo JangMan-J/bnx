@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-assessments-x86_64-pc-windows-msvc.zip","sha256":"b7ac30ed20f191418bd904515d76ac2b26751d1411646134bc2febdc0216deba","bins":{"seikika-connector-assessments":"seikika-connector-assessments.exe"}}}}}}

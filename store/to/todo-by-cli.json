@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"alies-dev/todo-by","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/alies-dev/todo-by/releases/download/v0.5.0/todo-by-cli-x86_64-pc-windows-msvc.zip","sha256":"c00a8ba65aa128ae2d9c919dbf4749f118b1f87d8c2010ba82cc74d76fce5790","bins":{"todo-by":"todo-by.exe"}}}}}}

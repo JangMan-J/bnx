@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"MiguelRegueiro/spek","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/MiguelRegueiro/spek/releases/download/v1.0.0/spek-1.0.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"c45dddf65e32461649c9a4588401b9033f94f18db0d5a4edcf5ce87e0ea22d43","bins":{"spek":"spek-1.0.0-x86_64-unknown-linux-gnu/spek"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.12":{"repository":"ewhauser/shuck","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ewhauser/shuck/releases/download/v0.2.12/shuck-cli-x86_64-pc-windows-msvc.zip","sha256":"bb47cba856dfb57e6ea0387932290b7e4da44af1b736dd1249b38d3c2fcd2f11","bins":{"shuck":"shuck.exe"}}}}}}

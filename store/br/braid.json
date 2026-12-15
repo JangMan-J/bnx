@@ -1,0 +1,1 @@
+{"releases":{"0.9.0":{"repository":"alextes/braid","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/alextes/braid/releases/download/v0.9.0/braid-x86_64-pc-windows-msvc.zip","sha256":"35a0a36343ae543cd5a3050a6e5da36fbe1617a53bc00ffb136e869e321ff715","bins":{"brd":"brd.exe"}}}}}}

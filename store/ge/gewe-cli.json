@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"Wangnov/gewe-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Wangnov/gewe-rs/releases/download/v0.1.4/gewe-cli-x86_64-pc-windows-msvc.zip","sha256":"11ac524a72453f520ff1efbed868db6078b594efe980e9d57864c4754ec82f6a","bins":{"gewe-cli":"gewe-cli.exe"}}}}}}

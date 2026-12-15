@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"aronjohanns/ecsterm","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aronjohanns/ecsterm/releases/download/v0.2.0/ecsterm-x86_64-pc-windows-msvc.zip","sha256":"df5876ca5af13ecdf6909dd75fa529e80465ceaf902ac30457a478fda8b73e5e","bins":{"ecsterm":"ecsterm.exe"}}}}}}

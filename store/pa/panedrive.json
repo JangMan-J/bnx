@@ -1,0 +1,1 @@
+{"releases":{"0.1.7":{"repository":"0xheartcode/panekit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/0xheartcode/panekit/releases/download/v0.1.7/panedrive-x86_64-pc-windows-msvc.zip","sha256":"a67436ece491c287ce10f920798adf5dfd062807a007d85b4163ebe980047b58","bins":{"panedrive":"panedrive.exe"}}}}}}

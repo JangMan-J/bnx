@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"automate-org/gbhub-stress","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/automate-org/gbhub-stress/releases/download/v0.1.2/gbhub-stress-x86_64-pc-windows-msvc.zip","sha256":"7d145b1751d1b35ff7f63e70f32258aac2061197b1d882c0ff4d5bc02eb77de0","bins":{"gbhub-stress":"gbhub-stress.exe"}}}}}}

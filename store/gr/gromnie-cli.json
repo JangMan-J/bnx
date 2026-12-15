@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"amoeba/gromnie","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/amoeba/gromnie/releases/download/v0.3.0/gromnie-cli-x86_64-pc-windows-msvc.zip","sha256":"8cbe4a244b7dedbcc1c39c12c90a6ac24280f7ad3c015c4042552e26d5467a3d","bins":{"discord-bot":"discord-bot.exe","load-tester":"load-tester.exe"}}}}}}

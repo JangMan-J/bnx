@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"davidB/todoapp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/davidB/todoapp/releases/download/0.7.2/todoapp-cli-x86_64-pc-windows-msvc.zip","sha256":"67a0434ff6ec08d40f2fc8192f41037c8340736f3662b8b95520eca0c6b4592e","bins":{"tda":"tda.exe"}}}}}}

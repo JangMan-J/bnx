@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"rust-mcp-stack/mcp-discovery","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rust-mcp-stack/mcp-discovery/releases/download/v0.3.2/mcp-discovery-x86_64-pc-windows-msvc.zip","sha256":"56aa46dcc5bd601453bca3d5375443f0913f013734c5d752c0b14faf680d0e82","bins":{"mcp-discovery":"mcp-discovery.exe"}}}}}}

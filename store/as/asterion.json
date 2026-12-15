@@ -1,0 +1,1 @@
+{"releases":{"0.3.5":{"repository":"ricott1/asterion","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/ricott1/asterion/releases/download/v0.3.5/asterion-v0.3.5-x86_64-unknown-linux-gnu.tar.gz","sha256":"03770b8d3052a1ec45cb6a751cf23a1c173a1a0140eb6d2f3a7c598f272e885a","bins":{"asterion":"asterion-v0.3.5-x86_64-unknown-linux-gnu/asterion"}}}}}}

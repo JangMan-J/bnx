@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"clroot/slimg","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/clroot/slimg/releases/download/v0.6.1/slimg-x86_64-pc-windows-msvc.zip","sha256":"d8fd7bb89f806f3f730e114fe88b4bac73a889b907806d36f70c6f9ea62d91b6","bins":{"slimg":"slimg.exe"}}}}}}

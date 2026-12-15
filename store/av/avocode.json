@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"smartcrabai/avocode","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/smartcrabai/avocode/releases/download/v0.1.1/avocode-x86_64-pc-windows-msvc.zip","sha256":"3c1f6927bba0684f210c467f3585e3727a15cbe60a9c5df40a5fde564e521c70","bins":{"avocode":"avocode.exe"}}}}}}

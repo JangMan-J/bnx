@@ -1,0 +1,1 @@
+{"releases":{"0.7.7":{"repository":"cadmpeg/cadmpeg","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cadmpeg/cadmpeg/releases/download/v0.7.7/cadmpeg-x86_64-pc-windows-msvc.zip","sha256":"1ba22fc427a1e27d3d7d5101586172011f5d40a66c7d954b1cfa2b29fe1b845a","bins":{"cadmpeg":"cadmpeg.exe"}}}}}}

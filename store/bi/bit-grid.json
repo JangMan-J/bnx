@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"RandyMcMillan/bit-grid","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/RandyMcMillan/bit-grid/releases/download/v0.0.2/bit-grid-x86_64-pc-windows-msvc.zip","sha256":"7911eed21198bf1a758f7bb2881d061ec0332a4d5754b15811f6669e14ca9755","bins":{"bit-grid":"bit-grid.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"pederbe/esdieff","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/pederbe/esdieff/releases/download/v0.6.0/esdieff-x86_64-pc-windows-msvc.zip","sha256":"30554e3f81bc3c649dd0ca2eb10171c6113703af2a5fb5ac75382a6b35a32c80","bins":{"esdieff":"esdieff.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"jiayanzeng/vibescan","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jiayanzeng/vibescan/releases/download/v0.2.0/vibescan-cli-x86_64-pc-windows-msvc.zip","sha256":"3f5ded88a5349304e9079cbdc009343f8f834427e4118657d34fe3b79f2f824b","bins":{"vibescan":"vibescan.exe"}}}}}}

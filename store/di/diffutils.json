@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"uutils/diffutils","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/uutils/diffutils/releases/download/v0.6.0/diffutils-x86_64-pc-windows-msvc.zip","sha256":"69063ab317b737314ac509a1db0edee4be0b75892ac098969104103d9748e413","bins":{"diffutils":"diffutils.exe"}}}}}}

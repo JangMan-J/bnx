@@ -1,0 +1,1 @@
+{"releases":{"0.10.2":{"repository":"frostime/agent-squire","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/frostime/agent-squire/releases/download/v0.10.2/agent-squire-x86_64-pc-windows-msvc.zip","sha256":"f126841835d927639abcc7344189e04e6d37271cae268e6d4c337b69cf6f8a3c","bins":{"agent-squire":"agent-squire.exe","asq":"asq.exe","squire":"squire.exe"}}}}}}

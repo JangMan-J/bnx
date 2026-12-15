@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"gitehr/gitehr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gitehr/gitehr/releases/download/v0.6.0/gitehr-x86_64-pc-windows-msvc.zip","sha256":"bd31ba07e1e831b1102c1b08b0850dc11cf7155e16c04292e42a653c61cd4cad","bins":{"gitehr":"gitehr.exe"}}}}}}

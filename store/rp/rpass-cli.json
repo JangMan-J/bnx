@@ -1,0 +1,1 @@
+{"releases":{"0.1.19":{"repository":"rxtsel/rpass-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rxtsel/rpass-cli/releases/download/v0.1.19/rpass-cli-x86_64-pc-windows-msvc.zip","sha256":"907ff87f1e2dbd439767dcf49bb6075b16f2d1f2a4f6cec11901325349fa8aad","bins":{"rpass":"rpass.exe"}}}}}}

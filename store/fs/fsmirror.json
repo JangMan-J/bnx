@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"Spectra010s/fsmirror","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Spectra010s/fsmirror/releases/download/v0.1.1/fsmirror-x86_64-pc-windows-msvc.zip","sha256":"f78d66fcf92cfe169f6bce1cd163e50a0a6f7b88789aa97ff2762822165fc579","bins":{"fsmirror":"fsmirror.exe"}}}}}}

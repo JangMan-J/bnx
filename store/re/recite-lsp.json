@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"plethu/recite","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/plethu/recite/releases/download/v0.3.0/recite-lsp-x86_64-pc-windows-msvc.zip","sha256":"d573f7a7fe8f150bc3c54c957d89b96236ca53cd9c44638d46ad60cd900b3b53","bins":{"recite-lsp":"recite-lsp.exe"}}}}}}

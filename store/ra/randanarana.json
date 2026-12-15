@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"berthosefin/randanarana","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/berthosefin/randanarana/releases/download/v0.1.1/randanarana-x86_64-pc-windows-msvc.zip","sha256":"7b19adab3cdbf9ad907e3efd908b07044bb0821f874acac77ed9df30f04c142f","bins":{"randanarana":"randanarana.exe"}}}}}}

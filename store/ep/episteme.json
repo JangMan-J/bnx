@@ -1,0 +1,1 @@
+{"releases":{"0.3.16":{"repository":"epicsagas/Episteme","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epicsagas/Episteme/releases/download/v0.3.16/episteme-x86_64-pc-windows-msvc.zip","sha256":"d19dd653d4550abeae09eeee33c0d3654f7895b6049a7d7ecffa23a5fd92af47","bins":{"epis":"epis.exe","episteme":"episteme.exe"}}}}}}

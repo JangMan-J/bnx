@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"Nanielito/sonvik","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Nanielito/sonvik/releases/download/v0.1.0/sonvik-x86_64-pc-windows-msvc.zip","sha256":"2efd051dbcb513555cf435571a6e41bb918490eedb0fb17dedceaa0bcd1c1641","bins":{"sonvik":"sonvik.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"2.13.0":{"repository":"subtitle-rs/subtitler","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/subtitle-rs/subtitler/releases/download/v2.13.0/subtitler-x86_64-pc-windows-msvc.zip","sha256":"45734d36c2fbd4f2c57ebcaff8e9dbf1a7de94b82f63920b3f46171e79b7a203","bins":{"subtitler":"subtitler.exe"}}}}}}

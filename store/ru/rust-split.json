@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"owebeeone/rust-split","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/owebeeone/rust-split/releases/download/v0.2.2/rust-split-x86_64-pc-windows-msvc.zip","sha256":"e9eddf3c319339433a95cd9665b7297d064caef4f53278ed067ff5478fe0985d","bins":{"rust-split":"rust-split.exe"}}}}}}

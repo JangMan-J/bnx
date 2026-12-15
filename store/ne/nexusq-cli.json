@@ -1,0 +1,1 @@
+{"releases":{"4.2.0":{"repository":"lecodev-26/nexus-q","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/lecodev-26/nexus-q/releases/download/v4.2.0/nexusq-v4.2.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"c3f25e1d9e9f6f23700a10d7bbf804ca525941301829f3753fd18eef74b4953e","bins":{"nexusq":"nexusq-v4.2.0-x86_64-unknown-linux-gnu/bin/nexusq"}}}}}}

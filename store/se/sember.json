@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"nickvigilante/sember","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nickvigilante/sember/releases/download/v0.1.3/sember-x86_64-pc-windows-msvc.zip","sha256":"697b5268496546846d67a31a93447f00676e05403b79e4dff6411becc9d9b3a0","bins":{"sember":"sember.exe"}}}}}}

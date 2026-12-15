@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"jonhoo/dings","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jonhoo/dings/releases/download/v0.1.3/dings-x86_64-pc-windows-msvc.zip","sha256":"769551856cf28c9647915d987411c0dc9a3bff85a05370f7c0de643a2f92a37d","bins":{"dings":"dings.exe"}}}}}}

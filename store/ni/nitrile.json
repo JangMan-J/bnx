@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"cooper-schoone/nitrile","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cooper-schoone/nitrile/releases/download/v0.2.0/nitrile-x86_64-pc-windows-msvc.zip","sha256":"2dbfe437246cfadf7fbbdec5ebf93134a2c59737a0af96d8205870af4acbd533","bins":{"nitrile":"nitrile.exe"}}}}}}

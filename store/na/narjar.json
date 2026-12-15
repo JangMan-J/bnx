@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"mjc/narjar","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mjc/narjar/releases/download/v0.2.0/narjar-v0.2.0-x86_64-pc-windows-msvc.zip","sha256":"7baab77d7b8143e8519f275e67ef91daba9d5f322923248bf24385875f9a5c48","bins":{"narjar":"narjar-v0.2.0-x86_64-pc-windows-msvc/narjar.exe"}}}}}}

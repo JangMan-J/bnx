@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"infinitybricks/shrug-ai","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/infinitybricks/shrug-ai/releases/download/v0.1.0/shrug-ai-x86_64-pc-windows-msvc.zip","sha256":"bc2c5c0b228bd4afcec86fee69504036e05fae19f9f0c438ef6b3c2b1a93c711","bins":{"shrug":"shrug.exe"}}}}}}

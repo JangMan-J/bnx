@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"mglasder/normen","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mglasder/normen/releases/download/v0.3.0/normen-x86_64-pc-windows-msvc.zip","sha256":"28c446bc95cfb2c4dcbfe78eb7b39c3d8459f6b8d7edb3560bcc2055e5e2a17b","bins":{"normen":"normen.exe"}}}}}}

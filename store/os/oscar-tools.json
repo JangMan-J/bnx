@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"oscar-project/oscar-tools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/oscar-project/oscar-tools/releases/download/v0.4.0/oscar-tools-x86_64-pc-windows-msvc.zip","sha256":"b108c89a78bb3bbd83ec530c939345b6860fa7451cd6a76e335ffb92afdb54bd","bins":{"oscar-tools":"oscar-tools.exe"}}}}}}

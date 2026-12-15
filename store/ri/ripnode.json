@@ -1,0 +1,1 @@
+{"releases":{"1.1.11":{"repository":"JorgeMayoral/ripnode","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/JorgeMayoral/ripnode/releases/download/v1.1.11/ripnode-x86_64-pc-windows-msvc.zip","sha256":"b6fa50449fd58855020ce503ddc98053ef31bdb4d7ee639536016254512644b0","bins":{"ripnode":"ripnode.exe"}}}}}}

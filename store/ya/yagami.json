@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"gedex/yagami","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gedex/yagami/releases/download/0.1.0/yagami-x86_64-pc-windows-msvc.zip","sha256":"8a334aac32ded91adc0095993c9fe2826e66bd3b198d453960c5675e2f69d181","bins":{"yagami":"yagami.exe"}}}}}}

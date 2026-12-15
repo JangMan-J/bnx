@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"azamaulanaaa/blu","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/azamaulanaaa/blu/releases/download/v0.12.1/blulib-x86_64-pc-windows-msvc.zip","sha256":"644b04e4d469cf0daa68ff2daccf33fdf77dd9bbc5068c4540779a0afec4ddfe","bins":{"blu":"blu.exe"}}}}}}

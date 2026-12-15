@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"casablanque-code/gai","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/casablanque-code/gai/releases/download/v0.5.1/gai-x86_64-unknown-linux-musl.tar.gz","sha256":"38f768783d237bea3604427a48df882853ce1a3bdecd02a875d93d7da5df0048","bins":{"gai":"gai"}}}}}}

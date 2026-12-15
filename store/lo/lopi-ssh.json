@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"hmrnsp/lopi","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hmrnsp/lopi/releases/download/v0.6.0/lopi-ssh-x86_64-pc-windows-msvc.zip","sha256":"13a0218dffdf0bf5bb697aa5acaf0b94373926d010922856288b510eddfc0e51","bins":{"lopi":"lopi.exe"}}}}}}

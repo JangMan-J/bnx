@@ -1,0 +1,1 @@
+{"releases":{"0.1.9":{"repository":"ahaoboy/rserve","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ahaoboy/rserve/releases/download/v0.1.9/rserve-x86_64-pc-windows-msvc.zip","sha256":"17aa905bfef349cb9200770da5823c311747097a9bcea60ea1325645c6b444d9","bins":{"rserve":"rserve.exe"}}}}}}

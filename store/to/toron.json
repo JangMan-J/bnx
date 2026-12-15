@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"Eratoon/toron-releases","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Eratoon/toron-releases/releases/download/v0.1.0/toron-x86_64-pc-windows-msvc.zip","sha256":"b62b8dbd9910a919846896f10b272ff2078ce4744787111394d18c9bef3d02c6","bins":{"toron":"toron.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"maxmindlin/scout-lang","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/maxmindlin/scout-lang/releases/download/v0.7.2/scout-worker-x86_64-pc-windows-msvc.zip","sha256":"bcfccf06f1ffc35d5b937953f3161b82ef716a8fac58f2a3a939a97b7d05fdfc","bins":{"scout-worker":"scout-worker.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"mii-nipah/mii-sound","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/mii-nipah/mii-sound/releases/download/v0.5.0/mii-sound-0.5.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"8de43822054a1dea0972a4c1c54f1a6195e1d4a382371fe9f03b3845a29e5f46","bins":{"mii-sound":"mii-sound-0.5.0-x86_64-unknown-linux-gnu/mii-sound"}}}}}}

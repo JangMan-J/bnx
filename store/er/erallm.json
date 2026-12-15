@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"erallm/erallm","targets":{"aarch64-apple-darwin":{"url":"https://github.com/erallm/erallm/releases/download/v0.1.4/erallm-v0.1.4-aarch64-apple-darwin.tar.gz","sha256":"b6ea2fde41f12b756359217f36ee84cf2df996584b2f48a6d301bf1cc7d373c5","bins":{"erallm":"erallm-v0.1.4-aarch64-apple-darwin/erallm"}}}}}}

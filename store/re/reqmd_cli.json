@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"benfalk/req_md","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/benfalk/req_md/releases/download/v0.2.1/reqmd_cli-x86_64-pc-windows-msvc.zip","sha256":"abe7104bb4cd362babdb3e0548283a8cd54cf9ab00dee75754e1eb421a0f2b8e","bins":{"reqmd":"reqmd.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.6":{"repository":"KayleeBeyene/EnvelopeCLI","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/KayleeBeyene/EnvelopeCLI/releases/download/v0.2.6/envelope-cli-x86_64-pc-windows-msvc.zip","sha256":"022f48390c977a078d676f0908a793e9243aa14705c8581429377e67a2924bec","bins":{"envelope":"envelope.exe"}}}}}}

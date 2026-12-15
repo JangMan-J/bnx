@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"raultov/media-transcriber-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/raultov/media-transcriber-mcp/releases/download/v0.12.1/media-transcriber-mcp-x86_64-pc-windows-msvc.zip","sha256":"f73aaea4be00b729f8cc76693cf09a9b79edb9e23b7ec635616a506eff41b4ff","bins":{"media-transcriber-mcp":"media-transcriber-mcp.exe"}}}}}}

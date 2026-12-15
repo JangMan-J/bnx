@@ -1,0 +1,1 @@
+{"releases":{"0.4.4":{"repository":"xcheljd/picamatl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/xcheljd/picamatl/releases/download/v0.4.4/picamatl-x86_64-pc-windows-msvc.zip","sha256":"cc04361040f0d3518ee34d88f914e34e80ac2b17831e8ae872025727e705b48a","bins":{"picamatl":"picamatl.exe"}}}}}}

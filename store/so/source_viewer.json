@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"nevakrien/SourceViewer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nevakrien/SourceViewer/releases/download/v0.4.2/source_viewer-x86_64-pc-windows-msvc.zip","sha256":"88f45aaaaccf1965167e69d8732150e4a97e899f9da58ce0bd4490e7e482f206","bins":{"SourceViewer":"SourceViewer.exe"}}}}}}

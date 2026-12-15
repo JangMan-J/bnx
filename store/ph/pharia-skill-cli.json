@@ -1,0 +1,1 @@
+{"releases":{"0.4.9":{"repository":"Aleph-Alpha/pharia-skill-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Aleph-Alpha/pharia-skill-cli/releases/download/v0.4.9/pharia-skill-cli-x86_64-pc-windows-msvc.zip","sha256":"4fca1cd7e5664fe5c29127ba92dbf8add4a67e9861a5f5fa4e9c6014af704b9c","bins":{"pharia-skill-cli":"pharia-skill-cli.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"denfren/devops-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/denfren/devops-cli/releases/download/v0.2.1/devops-cli-x86_64-pc-windows-msvc.zip","sha256":"169c3ac141790207ae5f8144ac680bb3f08d973a240d2c643edafe81b900242e","bins":{"dssh":"dssh.exe","dvpn":"dvpn.exe"}}}}}}

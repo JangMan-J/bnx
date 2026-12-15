@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"SecurityRonin/usnjrnl-forensic","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SecurityRonin/usnjrnl-forensic/releases/download/v0.6.0/usnjrnl-forensic-v0.6.0-x86_64-pc-windows-msvc.zip","sha256":"72ba46056f724c0070c1c85c2265b620a087311bb5e45f7d757825573b5b8595","bins":{"usnjrnl-forensic":"usnjrnl-forensic.exe"}}}}}}

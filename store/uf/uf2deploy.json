@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"nazo6/uf2deploy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nazo6/uf2deploy/releases/download/v0.2.2/uf2deploy-x86_64-pc-windows-msvc.zip","sha256":"cf3753a1a534a60ea9f8407c6435f338ce4d5929d336969f2229aaef5da735fd","bins":{"uf2deploy":"uf2deploy.exe"}}}}}}

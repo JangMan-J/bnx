@@ -1,0 +1,1 @@
+{"releases":{"0.9.5":{"repository":"epicsagas/claudy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epicsagas/claudy/releases/download/v0.9.5/claudy-x86_64-pc-windows-msvc.zip","sha256":"f68ab1ed90ce8da92e1a388d7b2e8ea9c9ec9e197ddd6f53ad8e4c1ce290a24b","bins":{"claudy":"claudy.exe"}}}}}}

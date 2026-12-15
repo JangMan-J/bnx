@@ -1,0 +1,1 @@
+{"releases":{"0.27.0":{"repository":"koloki-co/dsc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/koloki-co/dsc/releases/download/v0.27.0/dsc-rs-x86_64-pc-windows-msvc.zip","sha256":"d68e85cddef3f06dd0545d4724e3b1f3bb44bde019584b343932cb1aff34ec64","bins":{"dsc":"dsc.exe"}}}}}}

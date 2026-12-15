@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"Trivernis/silo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Trivernis/silo/releases/download/v0.6.0/dot-silo-x86_64-pc-windows-msvc.zip","sha256":"7810bf057ec4a89927219a71b89b8db9b9ee421132fb21ff2503fc389b738ef3","bins":{"silo":"silo.exe"}}}}}}

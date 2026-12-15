@@ -1,0 +1,1 @@
+{"releases":{"0.8.2":{"repository":"mattwparas/steel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mattwparas/steel/releases/download/v0.8.2/steel-interpreter-x86_64-pc-windows-msvc.zip","sha256":"f090e0f3995eb559e018f0072e34eaeff01d7d96e8adc559618a752220fcce2a","bins":{"steel":"steel.exe"}}}}}}

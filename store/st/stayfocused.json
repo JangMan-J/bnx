@@ -1,0 +1,1 @@
+{"releases":{"0.3.13":{"repository":"duckinator/STAYFOCUSED","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/duckinator/STAYFOCUSED/releases/download/v0.3.13/stayfocused-x86_64-pc-windows-msvc.zip","sha256":"eacc1284af05eaa4c542200ae757d625820337607f5df4e27b2b13e4e2019cbd","bins":{"stayfocused":"stayfocused.exe"}}}}}}

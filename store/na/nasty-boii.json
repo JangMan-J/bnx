@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"felixhummel/nasty-boii","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/felixhummel/nasty-boii/releases/download/v0.2.0/nasty-boii-x86_64-pc-windows-msvc.zip","sha256":"45cec93fc44d6487831a22d82ce105d27ffd541d1265669fc7557109ad56747f","bins":{"nasty-boii":"nasty-boii.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"matusf/z-base-32","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/matusf/z-base-32/releases/download/0.1.5/z-base-32-x86_64-pc-windows-msvc.zip","sha256":"56af0a218d76350a5a23c27ba4db5d53e5dd958a317bb9dbf604ecee51c8d589","bins":{"zbase32":"zbase32.exe"}}}}}}

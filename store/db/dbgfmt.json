@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"poi2/dbgfmt","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/poi2/dbgfmt/releases/download/v0.3.0/dbgfmt-x86_64-pc-windows-msvc.zip","sha256":"0edd6aeb7ee0cb1247cedfd586823e2698f75947b21d2732c80aa1e7f7b715c6","bins":{"dbgfmt":"dbgfmt.exe"}}}}}}

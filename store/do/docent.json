@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"apanoush/docent","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/apanoush/docent/releases/download/v0.2.0/docent-x86_64-pc-windows-msvc.zip","sha256":"719f8226fdc178675b6e3a18dbbd5b3ace0416564569e3d8bd98ce88a84df14e","bins":{"docent":"docent.exe","docent-native-host":"docent-native-host.exe"}}}}}}

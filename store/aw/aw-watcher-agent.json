@@ -1,0 +1,1 @@
+{"releases":{"0.1.7":{"repository":"wind-mask/aw-watcher-agent","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/wind-mask/aw-watcher-agent/releases/download/v0.1.7/aw-watcher-agent-0.1.7-x86_64-unknown-linux-gnu.tar.gz","sha256":"f0e2a1b8abe2cc5ed2b78c25c02e29c999f01906d5fab7aa6d680051519f361c","bins":{"aw-watcher-agent":"aw-watcher-agent"}}}}}}

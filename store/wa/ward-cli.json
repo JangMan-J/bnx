@@ -1,0 +1,1 @@
+{"releases":{"0.6.2":{"repository":"OriginalMHV/Ward","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/OriginalMHV/Ward/releases/download/v0.6.2/ward-cli-x86_64-pc-windows-msvc.zip","sha256":"a3db575312ab9b3f68f28335f06ad24eb52e3ce49a80ec8967f89ebb91fc8f0a","bins":{"ward":"ward.exe"}}}}}}

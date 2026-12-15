@@ -1,0 +1,1 @@
+{"releases":{"1.5.1":{"repository":"paninfracon/stormchaser","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/paninfracon/stormchaser/releases/download/v1.5.1/stormchaser-runner-k8s-x86_64-unknown-linux-gnu.tar.gz","sha256":"a4da56a4051cadac497358317b186ac18996aeb6f16b2a729cb5b7364e336eba","bins":{"stormchaser-runner-k8s":"stormchaser-runner-k8s"}}}}}}

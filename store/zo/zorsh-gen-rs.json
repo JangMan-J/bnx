@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"r-near/zorsh-gen-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/r-near/zorsh-gen-rs/releases/download/v0.1.4/zorsh-gen-rs-x86_64-pc-windows-msvc.zip","sha256":"5479b8fd875d4831a19b38eb1d637fa2c82d94c7c76e4d85d53aceda35beaa9e","bins":{"zorsh-gen-rs":"zorsh-gen-rs.exe"}}}}}}

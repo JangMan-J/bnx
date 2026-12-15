@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"ALAWIII/omama_cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ALAWIII/omama_cli/releases/download/v0.1.1/omama_cli-x86_64-pc-windows-msvc.zip","sha256":"d0905202ca2dbfb9d9927127062e3a8a4f35db80f01adc355b958cb2a4e6d2bf","bins":{"omama_cli":"omama_cli.exe"}}}}}}

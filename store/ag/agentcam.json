@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"chauhanswapnil/agentcam","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/chauhanswapnil/agentcam/releases/download/v0.2.1/agentcam-x86_64-pc-windows-msvc.zip","sha256":"3102d29c7e79d308752f4c92115050d68cebf8fba19e99f833a7ecdbbe0e1a84","bins":{"agentcam":"agentcam.exe"}}}}}}

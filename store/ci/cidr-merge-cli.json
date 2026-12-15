@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"typed-sigterm/cidr-merge","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/typed-sigterm/cidr-merge/releases/download/v1.0.0/cidr-merge-cli-x86_64-pc-windows-msvc.zip","sha256":"2f0730561171902585f859c870a31fa7a18ed2180cd8c131941ed2098b25b146","bins":{"cidr-merge":"cidr-merge.exe"}}}}}}

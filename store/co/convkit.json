@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"shdwfruit/convkit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shdwfruit/convkit/releases/download/v0.7.2/convkit-x86_64-pc-windows-msvc.zip","sha256":"85f418d11f027bbede3cfdb214979dc208e4205b71964545d064bc4a87bbe3b3","bins":{"conv":"conv.exe"}}}}}}

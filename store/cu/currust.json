@@ -1,0 +1,1 @@
+{"releases":{"2.1.2":{"repository":"hachispin/currust","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hachispin/currust/releases/download/v2.1.2/currust-x86_64-pc-windows-msvc.zip","sha256":"654f8763cd09313e8cff24fecface60a0fd0b2f40e497aeb58d18217ea68f1f0","bins":{"currust":"currust.exe"}}}}}}

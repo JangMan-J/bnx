@@ -1,0 +1,1 @@
+{"releases":{"7.3.0":{"repository":"fast/hawkeye","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fast/hawkeye/releases/download/v7.3.0/hawkeye-x86_64-pc-windows-msvc.zip","sha256":"0e156132ea2ff972545608ea7c5c9b4471d63b05c28936ff2becc58cfa4ec629","bins":{"hawkeye":"hawkeye.exe"}}}}}}

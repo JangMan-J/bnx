@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"dantehemerson/difftonic","targets":{"universal-apple-darwin":{"url":"https://github.com/dantehemerson/difftonic/releases/download/v0.2.1/difftonic-v0.2.1-universal-apple-darwin.tar.gz","sha256":"8637c7e5cd7155dea92b0972c2456c0bf8b31211ddaf3b33b7f0962ef55cadd7","bins":{"difftonic":"difftonic"}}}}}}

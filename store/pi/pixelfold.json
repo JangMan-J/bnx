@@ -1,0 +1,1 @@
+{"releases":{"6.0.0":{"repository":"fuyu-myk/pixelfold","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fuyu-myk/pixelfold/releases/download/v6.0.0/pixelfold-x86_64-pc-windows-msvc.zip","sha256":"0c617863bc31222a53bba0fbc01dffd320d6725dce146b4583dc10d28c5c033b","bins":{"pixelfold":"pixelfold.exe"}}}}}}

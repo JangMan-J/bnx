@@ -1,0 +1,1 @@
+{"releases":{"0.6.11":{"repository":"EOSC-Data-Commons/datahugger-ng","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-x86_64-pc-windows-msvc.zip","sha256":"5ea224c6f2429392367f7be7594d5b37b86d6ba1ea985dca378567350a639624","bins":{"datahugger":"datahugger.exe"}}}}}}

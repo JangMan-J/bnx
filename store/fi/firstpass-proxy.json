@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"dshakes/firstpass","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dshakes/firstpass/releases/download/v0.10.0/firstpass-proxy-x86_64-pc-windows-msvc.zip","sha256":"85c51e4a29ae3da58ec01b5869b744fd0961abafeec0be9117562c8b23fe4d20","bins":{"firstpass":"firstpass.exe","firstpass-proxy":"firstpass-proxy.exe"}}}}}}

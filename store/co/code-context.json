@@ -1,0 +1,1 @@
+{"releases":{"0.28.1":{"repository":"Eagle-Logic/context","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Eagle-Logic/context/releases/download/v0.28.1/code-context-x86_64-pc-windows-msvc.zip","sha256":"109772a794d0ba2f93322f60b05ec488171220032e28842a32b03ca268e32ede","bins":{"ctx":"ctx.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"Wangnov/rust-silk","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Wangnov/rust-silk/releases/download/v0.1.4/rust-silk-x86_64-pc-windows-msvc.zip","sha256":"22271ceed5a9bc56c5e927447d8e5b8e81103f6940e4634dadb8a0ffd9b05e5e","bins":{"rust-silk":"rust-silk.exe"}}}}}}

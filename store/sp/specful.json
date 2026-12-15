@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"unkos-dev/specful","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/unkos-dev/specful/releases/download/v0.6.1/specful-x86_64-pc-windows-msvc.zip","sha256":"3f556bf838e15394013713e5d49d6a85b20d67185a3dabdc765ac94d0bf709c2","bins":{"specful":"specful.exe"}}}}}}

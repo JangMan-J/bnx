@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"torabit/vanadis","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/torabit/vanadis/releases/download/v0.4.0/vanadis-x86_64-pc-windows-msvc.zip","sha256":"30ae3962216c650534a65e6ebf539d0a328f1f5fb110b7751cbe5c0bf26fe53a","bins":{"vanadis":"vanadis.exe"}}}}}}

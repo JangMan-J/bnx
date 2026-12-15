@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"pravin/Ukulele-Tuner","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/pravin/Ukulele-Tuner/releases/download/v0.2.0/uketuner-x86_64-pc-windows-msvc.zip","sha256":"be10bc769c876d337822219e7b77cb6933e1598ec643678d1f00c61f325e2f61","bins":{"uketuner":"uketuner.exe"}}}}}}

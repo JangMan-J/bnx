@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"but212/codefeed","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/but212/codefeed/releases/download/v0.10.0/codefeed-v0.10.0-x86_64-pc-windows-msvc.zip","sha256":"ee2a83af17aedee59f90b876b0d61cee138d4289f1fb509409a1096b826dbec0","bins":{"codefeed":"codefeed.exe"}}}}}}

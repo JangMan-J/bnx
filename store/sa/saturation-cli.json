@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"Saturation-IO/saturation-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Saturation-IO/saturation-cli/releases/download/v0.2.1/saturation-cli-x86_64-pc-windows-msvc.zip","sha256":"2fa8a6fc7b770ead77d402fcee44c8a5b5b2ede37ef9f68165cc8ff409cbebe3","bins":{"saturation":"saturation.exe"}}}}}}

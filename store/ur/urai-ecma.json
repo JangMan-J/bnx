@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"sanjaiyan-dev/urai-ecma","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sanjaiyan-dev/urai-ecma/releases/download/v0.1.1/urai-ecma-x86_64-pc-windows-msvc.zip","sha256":"8e92254a216033bf560d969dc8fc2a91db989c6b2564634b6644633d04e1c117","bins":{"urai-ecma":"urai-ecma.exe"}}}}}}

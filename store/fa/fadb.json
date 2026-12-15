@@ -1,0 +1,1 @@
+{"releases":{"0.8.20":{"repository":"yeqing17/fadb","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yeqing17/fadb/releases/download/v0.8.20/fadb-v0.8.20-x86_64-pc-windows-msvc.zip","sha256":"e4cd6af5ecf72076d3c94d00decb7a14bd59397434e30907c4a6b28e4dbc1f55","bins":{"fadb":"fadb-v0.8.20-x86_64-pc-windows-msvc/fadb.exe"}}}}}}

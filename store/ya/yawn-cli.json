@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"yawn-rs/yawn","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yawn-rs/yawn/releases/download/v0.2.0/yawn-cli-x86_64-pc-windows-msvc.zip","sha256":"d71f735b9d69f0cb9bfb442784bb8516563c8cbd045d66a287ea17c69b798ec8","bins":{"yawn":"yawn.exe"}}}}}}

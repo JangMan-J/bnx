@@ -1,0 +1,1 @@
+{"releases":{"4.0.0":{"repository":"TritonVM/triton-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TritonVM/triton-cli/releases/download/v4.0.0/triton-cli-x86_64-pc-windows-msvc.zip","sha256":"e94fb1b840600dcd278304af9d20c81bafb28703c987f7ef38ef964e38a581e9","bins":{"triton-cli":"triton-cli.exe"}}}}}}

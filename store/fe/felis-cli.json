@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"felis-terminal/felis","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/felis-terminal/felis/releases/download/v0.5.1/felis-x86_64-pc-windows-msvc.zip","sha256":"7f836d169d44e0ab1aff3da6e09f922ff88e1bfb9c9485e08298ee9810681e4f","bins":{"felis":"felis.exe"}}}}}}

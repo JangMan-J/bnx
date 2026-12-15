@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"JaimeJunr/context-engine","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/JaimeJunr/context-engine/releases/download/v0.2.0/ctx-engine-x86_64-pc-windows-msvc.zip","sha256":"0855a90bbae8b8baa6d3c828b4a3ac2beb2180b21255928ff8f47e769a81e313","bins":{"ctx":"ctx.exe"}}}}}}

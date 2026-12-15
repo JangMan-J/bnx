@@ -1,0 +1,1 @@
+{"releases":{"0.11.2":{"repository":"berdandy/gw2search","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/berdandy/gw2search/releases/download/v0.11.2/gw2search-x86_64-pc-windows-msvc.zip","sha256":"9a4628af907472be1f88742c0f5d0dbd0c5de65d1a4b6c14ef5723fe86fbdeff","bins":{"gw2search":"gw2search.exe"}}}}}}

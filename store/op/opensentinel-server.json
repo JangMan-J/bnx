@@ -1,0 +1,1 @@
+{"releases":{"1.1.2":{"repository":"Azanian-Eagle/OpenSentinel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Azanian-Eagle/OpenSentinel/releases/download/1.1.2/opensentinel-server-x86_64-pc-windows-msvc.zip","sha256":"ff111dea3461703ca3aeb07a32f750ed518cd3ec354608b9b16a6a581bc83cc6","bins":{"opensentinel-server":"opensentinel-server.exe"}}}}}}

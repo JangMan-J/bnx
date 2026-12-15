@@ -1,0 +1,1 @@
+{"releases":{"1.2.1":{"repository":"Blankeos/iconmate","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Blankeos/iconmate/releases/download/v1.2.1/iconmate-x86_64-pc-windows-msvc.zip","sha256":"724cebcdd0e574f995ec7f915dcd38a959386d0d906bad983d0ef12046e8a9ee","bins":{"iconmate":"iconmate.exe"}}}}}}

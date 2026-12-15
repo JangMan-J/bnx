@@ -1,0 +1,1 @@
+{"releases":{"0.2.7":{"repository":"jameslaydigital/appd","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/jameslaydigital/appd/releases/download/v0.2.7/appd-0.2.7-x86_64-unknown-linux-musl.tar.gz","sha256":"0bc36f5bfcd8908202ed2b0f4e4761c37690ebdd4b52f89421a2a152e3b96a81","bins":{"appd":"appd-0.2.7-x86_64-unknown-linux-musl/appd"}}}}}}

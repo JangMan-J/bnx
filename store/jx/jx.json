@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"sqwxl/jx","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sqwxl/jx/releases/download/v0.8.1/jx-x86_64-pc-windows-msvc.zip","sha256":"95eebb88f0fa3799eb9a11153eb71ebdc23cf0f7dc2e08c3e021967f305719cf","bins":{"jx":"jx.exe"}}}}}}

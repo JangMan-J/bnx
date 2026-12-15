@@ -1,0 +1,1 @@
+{"releases":{"0.2.5":{"repository":"tuan3w/muta","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tuan3w/muta/releases/download/v0.2.5/muta_cli-x86_64-pc-windows-msvc.zip","sha256":"045943a2b99136bc1852c72ecbd25f0272e2613bfb9fe32dd38a5e273002bd58","bins":{"muta":"muta.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.3":{"repository":"yoshihirosuzuki/mdya","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yoshihirosuzuki/mdya/releases/download/v0.4.3/mdya-x86_64-pc-windows-msvc.zip","sha256":"5a4837368d77e4dd10b2c4736d62e226b512f35a9051e16db9a988617c88d6b9","bins":{"mdya":"mdya.exe"}}}}}}

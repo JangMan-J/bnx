@@ -1,0 +1,1 @@
+{"releases":{"0.13.2":{"repository":"kanban-rs/kanban","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kanban-rs/kanban/releases/download/v0.13.2/kanban-v0.13.2-x86_64-pc-windows-msvc.zip","sha256":"d44de26d9c9e1a6b87101b99c2f46ca89c4754f080c48c7963e3235bd3b53367","bins":{"kanban":"kanban.exe"}}}}}}

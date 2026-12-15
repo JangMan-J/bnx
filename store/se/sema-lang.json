@@ -1,0 +1,1 @@
+{"releases":{"2.0.2":{"repository":"sema-lisp/sema","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sema-lisp/sema/releases/download/v2.0.2/sema-lang-x86_64-pc-windows-msvc.zip","sha256":"e049a8a5f3c94e0c5d8a1bc505db8a5d46cc2245e2443dc9429bc4b55220b893","bins":{"sema":"sema.exe"}}}}}}

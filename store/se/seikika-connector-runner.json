@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-runner-x86_64-pc-windows-msvc.zip","sha256":"1c49b3bccc8e5597f5390d84f87e0ec909cb33ec6fbdbf637d7a962bae5039d5","bins":{"seikika-connector-runner":"seikika-connector-runner.exe"}}}}}}

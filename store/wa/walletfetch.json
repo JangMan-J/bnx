@@ -1,0 +1,1 @@
+{"releases":{"0.0.14":{"repository":"stevedylandev/walletfetch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/stevedylandev/walletfetch/releases/download/v0.0.14/walletfetch-x86_64-pc-windows-msvc.zip","sha256":"fc66d5dd202008e8ec7b9a5ebb77750cfe0bfc310997b3f7bf22a21e56a02647","bins":{"walletfetch":"walletfetch.exe"}}}}}}

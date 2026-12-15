@@ -1,0 +1,1 @@
+{"releases":{"1.7.0":{"repository":"carvalhosauro/open-loops","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/carvalhosauro/open-loops/releases/download/v1.7.0/open-loops-x86_64-pc-windows-msvc.zip","sha256":"8730827d4d201210182a89df5bc9bc566a0589b11b424f5b3d020737c9858a0c","bins":{"loops":"loops.exe"}}}}}}

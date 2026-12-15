@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"deeplabua/deepdoc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/deeplabua/deepdoc/releases/download/v0.3.0/deepdoc-x86_64-pc-windows-msvc.zip","sha256":"de2c312beee7d3b495c28a51d6e9a74c9a7bcba84b17696f4bc76d4e060ed21e","bins":{"deepdoc":"deepdoc.exe"}}}}}}

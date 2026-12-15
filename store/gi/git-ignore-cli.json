@@ -1,0 +1,1 @@
+{"releases":{"2.0.0":{"repository":"uRadical/git-ignore-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/uRadical/git-ignore-cli/releases/download/v2.0.0/git-ignore-cli-x86_64-pc-windows-msvc.zip","sha256":"97c9ec17e8994aa27a1571ba39f57ecf065f82283c42695266675b160bd83158","bins":{"git-ignore":"git-ignore.exe"}}}}}}

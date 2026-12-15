@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"elliotxx/claude-list","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/elliotxx/claude-list/releases/download/v0.1.5/claude-list-x86_64-pc-windows-msvc.zip","sha256":"14a7b0113826f35d4000aad4f68194ca977a063434aafb03f07cbd52d27d284a","bins":{"claude-list":"claude-list.exe"}}}}}}

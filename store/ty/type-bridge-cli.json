@@ -1,0 +1,1 @@
+{"releases":{"2.3.4":{"repository":"ds1sqe/type-bridge","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/ds1sqe/type-bridge/releases/download/v2.3.4/type-bridge-cli-2.3.4-x86_64-unknown-linux-gnu.tar.gz","sha256":"05996ff88c97ddab14a5258e1817047505799909cc68098d34f9000c675179b2","bins":{"type-bridge":"bin/type-bridge"}}}}}}

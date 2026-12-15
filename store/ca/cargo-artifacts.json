@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"sagikazarmark/cargo-artifacts","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sagikazarmark/cargo-artifacts/releases/download/v0.4.0/cargo-artifacts-x86_64-pc-windows-msvc.zip","sha256":"26ffc0e60f8e3feec5272d9e1cbb6c0db4fa1ece46df5acf9edd251909bde5a3","bins":{"cargo-artifacts":"cargo-artifacts.exe"}}}}}}

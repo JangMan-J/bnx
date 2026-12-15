@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"jordond/dfdu","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jordond/dfdu/releases/download/v0.6.1/dfdu-x86_64-pc-windows-msvc.zip","sha256":"87d8805277006081165537ded100f8cd007a39a7cf342bf46a44aef5fa7c70dd","bins":{"dfdu":"dfdu.exe"}}}}}}

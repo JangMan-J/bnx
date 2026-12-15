@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"josep-audenis/garmin-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/josep-audenis/garmin-cli/releases/download/v0.2.0/garmincli-x86_64-pc-windows-msvc.zip","sha256":"4b90ce797a29d45a00209c908745d7a1fe507371b2763273d8775beabaae3e85","bins":{"garmin":"garmin.exe"}}}}}}

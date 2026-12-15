@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"johnnybravo-xyz/agd","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/johnnybravo-xyz/agd/releases/download/v0.3.0/agd-x86_64-pc-windows-msvc.zip","sha256":"2abc1bac204f24d4c766ac7176bbedcd9a86061faf5549526ca9e295db5e2c2c","bins":{"agd":"agd.exe"}}}}}}

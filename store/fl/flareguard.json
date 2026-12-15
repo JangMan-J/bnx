@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"bhubbard/flareguard","targets":{"aarch64-apple-darwin":{"url":"https://github.com/bhubbard/flareguard/releases/download/v0.1.0/flareguard-aarch64-apple-darwin.tar.gz","sha256":"3c772d2247b215a493813679d928cc3f8425dfd62aa5066d8e348d290be31087","bins":{"flareguard":"flareguard"}}}}}}

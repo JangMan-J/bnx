@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"julymetodiev/Veles","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/julymetodiev/Veles/releases/download/v0.6.0/veles-cli-x86_64-pc-windows-msvc.zip","sha256":"fd0c61f5bc7050920a71356dbce9f116ad0be058f3f92a1d3f197ada947e109b","bins":{"veles":"veles.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.10":{"repository":"dotneB/duckdb-sqllogictest-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dotneB/duckdb-sqllogictest-rs/releases/download/v0.1.10/duckdb-slt-x86_64-pc-windows-msvc.zip","sha256":"4ad68f86eedb44fdbc49018103bde0fc4c50abbd7f62f5875bf9b01839db732c","bins":{"duckdb-slt":"duckdb-slt.exe"}}}}}}

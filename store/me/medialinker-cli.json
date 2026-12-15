@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"marxnoe/MediaLinker-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/marxnoe/MediaLinker-cli/releases/download/v0.10.0/medialinker-cli-x86_64-pc-windows-msvc.zip","sha256":"9bb3c17050a14be701958a85e00df450898e10af88f8da624050868b92082200","bins":{"ml":"ml.exe"}}}}}}

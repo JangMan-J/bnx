@@ -1,0 +1,1 @@
+{"releases":{"3.0.0":{"repository":"rs-videos/siwi-download","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rs-videos/siwi-download/releases/download/v3.0.0/siwi-download-x86_64-pc-windows-msvc.zip","sha256":"5c544763ca553ad91e21daecf25ac0f5f98e852df920b129566ac98c5b88732e","bins":{"siwi-download":"siwi-download.exe"}}}}}}

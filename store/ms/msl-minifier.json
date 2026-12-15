@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"eimink/msl-minifier","targets":{"aarch64-apple-darwin":{"url":"https://github.com/eimink/msl-minifier/releases/download/v0.1.2/msl-minifier-v0.1.2-aarch64-apple-darwin.tar.gz","sha256":"e3415a52198d039cc9de669cf9f829f3aef08fe7ac2c628816e370de80cb6747","bins":{"msl-minifier":"msl-minifier-v0.1.2-aarch64-apple-darwin/msl-minifier"}}}}}}

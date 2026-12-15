@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"chip-davis/rovee","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/chip-davis/rovee/releases/download/v0.1.0/rovee-x86_64-pc-windows-msvc.zip","sha256":"bbd4f9b10f6fc50f3d6bc85b88f3140f00f497318505506ebf11c1273c62f344","bins":{"rovee":"rovee.exe"}}}}}}

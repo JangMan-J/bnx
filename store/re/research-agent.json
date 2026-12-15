@@ -1,0 +1,1 @@
+{"releases":{"0.2.7":{"repository":"epicsagas/research-agent","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epicsagas/research-agent/releases/download/v0.2.7/research-agent-x86_64-pc-windows-msvc.zip","sha256":"97f79bf44f4f32f6977c3aa2bea9d516e35a465155a63e45a64eb714376a9645","bins":{"research":"research.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"linux-china/duckman","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/linux-china/duckman/releases/download/v0.2.0/duckman-x86_64-pc-windows-msvc.zip","sha256":"2074a67895acd480ce70c79feceeee17d8e0c3b982f3c37d1542a1dd43ab6c3d","bins":{"duckman":"duckman.exe","duckman_shim":"duckman_shim.exe"}}}}}}

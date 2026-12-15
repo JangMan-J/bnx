@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"yamamoto7/mobicat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yamamoto7/mobicat/releases/download/v0.4.0/mobicat-x86_64-pc-windows-msvc.zip","sha256":"6f337805876c8a4211f8a15e7345418e8fa5991be84885067065d40291e3b8c7","bins":{"mobicat":"mobicat.exe"}}}}}}

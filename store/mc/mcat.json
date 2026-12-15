@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"Skardyy/mcat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Skardyy/mcat/releases/download/v0.7.0/mcat-v0.7.0-x86_64-pc-windows-msvc.zip","sha256":"32a40e1ad5c54bc8f0fba9e131f77a1d204ae861916f79c516438ad1db88f4fc","bins":{"mcat":"mcat-v0.7.0-x86_64-pc-windows-msvc/mcat.exe"}}}}}}

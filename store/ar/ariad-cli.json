@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"bavanchun/AriadShift","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bavanchun/AriadShift/releases/download/v0.7.0/ariad-cli-x86_64-pc-windows-msvc.zip","sha256":"9a5ffb1124832056dbcc82bb8b7981ae6b5ce375dd06e479b50a08e22118078d","bins":{"ashift":"ashift.exe"}}}}}}

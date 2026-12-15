@@ -1,0 +1,1 @@
+{"releases":{"0.35.7":{"repository":"linux-china/task-keeper","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/linux-china/task-keeper/releases/download/v0.35.7/task-keeper-x86_64-pc-windows-msvc.zip","sha256":"39ba479c20461c24646f345aaf545dcfc7cd1411a667839b2b45cc4ac3185dc2","bins":{"sq":"sq.exe","tk":"tk.exe"}}}}}}

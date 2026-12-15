@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"BreezeWhite/calc_pi","targets":{"x86_64-pc-windows-gnu":{"url":"https://github.com/BreezeWhite/calc_pi/releases/download/v0.1.0/calc_pi-x86_64-pc-windows-gnu.zip","sha256":"0d0c2dce9240d859b76f8db16690c02485f3f676c8a9095fedf4f57e02652ef8","bins":{"calc_pi":"calc_pi.exe"}}}}}}

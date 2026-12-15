@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"carlosferreyra/profilectl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/carlosferreyra/profilectl/releases/download/v0.1.5/profilectl-x86_64-pc-windows-msvc.zip","sha256":"b62e69298833347ce7d501b8148e6337e3174a14b96b6edece98210c99dade5e","bins":{"profilectl":"profilectl.exe"}}}}}}

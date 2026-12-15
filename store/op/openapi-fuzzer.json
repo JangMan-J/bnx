@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"matusf/openapi-fuzzer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/matusf/openapi-fuzzer/releases/download/v0.2.0/openapi-fuzzer-x86_64-pc-windows-msvc.zip","sha256":"fc8a59c5370a8c63dd165c6c895325941f5fed191860a9b85bbcf88b07e3d143","bins":{"openapi-fuzzer":"openapi-fuzzer.exe"}}}}}}

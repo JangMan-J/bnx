@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"rvcas/noway","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rvcas/noway/releases/download/v0.1.4/noway-x86_64-pc-windows-msvc.zip","sha256":"1b067472cb00170c817cb64787c3aab4160de5a0222bc96ccd478c4959ed5d2c","bins":{"noway":"noway.exe"}}}}}}

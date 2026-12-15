@@ -1,0 +1,1 @@
+{"releases":{"0.47.0":{"repository":"shenjingnan/zapmyco","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shenjingnan/zapmyco/releases/download/v0.47.0/zapmyco-x86_64-pc-windows-msvc.zip","sha256":"c3667c6bac322cfea4fd84efccc519ab9605ceeda7fbae55894fea2931357ba0","bins":{"zapmyco":"zapmyco.exe"}}}}}}

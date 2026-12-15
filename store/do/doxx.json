@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"bgreenwell/doxx","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bgreenwell/doxx/releases/download/v0.1.4/doxx-x86_64-pc-windows-msvc.zip","sha256":"664e6b5138e3c63d67464c5af59b09d6575ed98c984097c43db924d17f898833","bins":{"doxx":"doxx.exe"}}}}}}

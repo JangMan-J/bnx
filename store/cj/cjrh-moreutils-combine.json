@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"cjrh/moreutils-rs","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/cjrh/moreutils-rs/releases/download/0.1.4/combine-0.1.4-x86_64-unknown-linux-musl.tar.gz","sha256":"b9b9e464adeccc57bbc8bb2573cb86221238698ab8d6bb9de2785c1d8af325a3","bins":{"combine":"combine-0.1.4-x86_64-unknown-linux-musl/combine"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.28":{"repository":"wasix-org/cargo-wasix","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/wasix-org/cargo-wasix/releases/download/v0.1.28/cargo-wasix-x86_64-pc-windows-msvc.zip","sha256":"5a978e9d2b5764009322086d929bceb4287b034d8400bc3b43ca4bbafa5659e4","bins":{"cargo-wasix":"cargo-wasix.exe"}}}}}}

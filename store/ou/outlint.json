@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"shangaslammi/outlint","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shangaslammi/outlint/releases/download/v0.2.0/outlint-x86_64-pc-windows-msvc.zip","sha256":"2d3918267d6e09c20797533ead5da50491cc79fa220ff63ef512e9d534038bca","bins":{"outlint":"outlint.exe"}}}}}}

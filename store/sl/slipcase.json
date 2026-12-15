@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"excelano/slpc-rust","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/slpc-rust/releases/download/v0.8.0/slipcase-x86_64-pc-windows-msvc.zip","sha256":"10392989b5eca6e501afc90491312562ed8e175366604bb7ece383885f15ab54","bins":{"slipcase":"slipcase.exe"}}}}}}

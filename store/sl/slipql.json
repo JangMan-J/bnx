@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"excelano/slipql","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/slipql/releases/download/v0.4.1/slipql-x86_64-pc-windows-msvc.zip","sha256":"59be7ed2bb0b24cc5d470d72fc3aa1216f5b5e1bb1632bd438ea8daf13323991","bins":{"slipql":"slipql.exe"}}}}}}

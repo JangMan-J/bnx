@@ -1,0 +1,1 @@
+{"releases":{"0.1.14":{"repository":"dataspace-rs/edc-connector-tui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dataspace-rs/edc-connector-tui/releases/download/v0.1.14/edc-connector-tui-x86_64-pc-windows-msvc.zip","sha256":"121d01aa899fa9f74e09abce9eda1bdcadcbd73cb438eb42730fac037296d698","bins":{"edc-connector-tui":"edc-connector-tui.exe"}}}}}}

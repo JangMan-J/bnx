@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"yousufmohi/meiose","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yousufmohi/meiose/releases/download/v0.3.0/meiose-x86_64-pc-windows-msvc.zip","sha256":"8ce24363b286ee547d932a72046b982b467be3d4a7f8c71070af5b40f25965b2","bins":{"meiose":"meiose.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"2.1.0":{"repository":"bcyran/timewall","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/bcyran/timewall/releases/download/2.1.0/timewall-2.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"b3ef6acaa6e35048a429d52a50d2703130a30010f23f6b43b2028b490e3350a3","bins":{"timewall":"timewall"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.4.1":{"repository":"nixpt/pheobe","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/nixpt/pheobe/releases/download/v1.4.1/pheobe-1.4.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"189ef49fd7358a93727ee93be7ca73e34acee0a6a33c69312f0597f2b352bac3","bins":{"pheobe":"pheobe-1.4.1-x86_64-unknown-linux-gnu/pheobe"}}}}}}

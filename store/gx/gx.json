@@ -1,0 +1,1 @@
+{"releases":{"0.8.5":{"repository":"gmeligio/gx","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gmeligio/gx/releases/download/v0.8.5/gx-x86_64-pc-windows-msvc.zip","sha256":"1a8945c773420a2a7263234b040e21695c172a3b210189b8b5fc5bd8194b23ed","bins":{"gx":"gx.exe"}}}}}}

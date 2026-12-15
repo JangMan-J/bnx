@@ -1,0 +1,1 @@
+{"releases":{"2.7.4":{"repository":"chojs23/concord","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/chojs23/concord/releases/download/v2.7.4/concord-x86_64-pc-windows-msvc.zip","sha256":"a67a0f711161afb46c8051bd443a9761846af216fe2a3052a16bab9f84c0fc9d","bins":{"concord":"concord.exe"}}}}}}

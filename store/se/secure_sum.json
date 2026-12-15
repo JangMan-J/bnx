@@ -1,0 +1,1 @@
+{"releases":{"1.4.1":{"repository":"aunovis/secure_sum","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aunovis/secure_sum/releases/download/v1.4.1/secure_sum-x86_64-pc-windows-msvc.zip","sha256":"4ead1904e5b8b0588e22d079ff27888f5920713d88e531368ba66b32a0f7fc28","bins":{"secure_sum":"secure_sum.exe"}}}}}}

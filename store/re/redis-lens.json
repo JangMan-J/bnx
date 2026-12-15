@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"magna-nz/redis-lens","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/magna-nz/redis-lens/releases/download/v1.0.0/redis-lens-x86_64-pc-windows-msvc.zip","sha256":"1e150ad1dcc6d94d30a56b0931a2a48fc199db26989e313ceaeea7ae58d7bee0","bins":{"redis-lens":"redis-lens.exe"}}}}}}

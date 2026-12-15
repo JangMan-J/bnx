@@ -1,0 +1,1 @@
+{"releases":{"0.61.0":{"repository":"korpling/annatto","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/korpling/annatto/releases/download/v0.61.0/annatto-x86_64-pc-windows-msvc.zip","sha256":"e626ccf164f04a1bed0e8e8fc6f4943071f3c0560b043e5d8d3897599b1af417","bins":{"annatto":"annatto.exe"}}}}}}

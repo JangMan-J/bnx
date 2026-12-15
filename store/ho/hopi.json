@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"UrbanIndigo/hopi","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/UrbanIndigo/hopi/releases/download/v0.1.1/hopi-x86_64-pc-windows-msvc.zip","sha256":"e81b924758915d83d2e3cb934a743d0b4c7e731ae92f0c5600ae387ff9b2af1e","bins":{"hopi":"hopi.exe"}}}}}}

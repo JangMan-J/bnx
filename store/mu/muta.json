@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"jost-s/macos-usb-tether-android","targets":{"universal-apple-darwin":{"url":"https://github.com/jost-s/macos-usb-tether-android/releases/download/v0.1.5/muta-universal-apple-darwin.tar.gz","sha256":"95ce372b09542e575f371202904182bb6ebeb083a0158241170756411c61d2fa","bins":{"muta":"muta"}}}}}}

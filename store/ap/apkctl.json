@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"YoannDev90/android-tools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/apkctl-x86_64-pc-windows-msvc.zip","sha256":"1a54a2847ee299b358c9a9e730005559b9c1fadae302c49332daefde405f3b86","bins":{"apkctl":"apkctl.exe"}}}}}}

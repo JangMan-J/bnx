@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"arsyadcc/peraz","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/arsyadcc/peraz/releases/download/v0.8.0/peraz-x86_64-pc-windows-msvc.zip","sha256":"e0039a804ea93b5b844b81b717849feabae62421d94ce37f2928bc5646877108","bins":{"peraz":"peraz.exe"}}}}}}

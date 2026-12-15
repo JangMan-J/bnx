@@ -1,0 +1,1 @@
+{"releases":{"0.5.2":{"repository":"PMassicotte/duckfetch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/PMassicotte/duckfetch/releases/download/v0.5.2/duckfetch-x86_64-pc-windows-msvc.zip","sha256":"168707405d12a5a624f9b5ddb7793621ca7b62c4c291c6d094f98e01cea24cfc","bins":{"duckfetch":"duckfetch.exe"}}}}}}

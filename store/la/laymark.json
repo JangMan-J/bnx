@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"erratumxyz/laymark","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/erratumxyz/laymark/releases/download/v0.1.5/laymark-x86_64-pc-windows-msvc.zip","sha256":"a0b012ffd659330d2ffca6058e95b4f7143a83d52d94e50bcbe1afa4eb1af2ba","bins":{"laymark":"laymark.exe"}}}}}}

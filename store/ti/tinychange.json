@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"juh9870/tinychange","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/juh9870/tinychange/releases/download/v0.3.2/tinychange-x86_64-pc-windows-msvc.zip","sha256":"a5f964f1cff3631e38b7ae5a611fedc7abc5f90635d2cb86e167f1cac77ec780","bins":{"tinychange":"tinychange.exe"}}}}}}

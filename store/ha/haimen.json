@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"shenjingnan/haimen","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shenjingnan/haimen/releases/download/v0.12.1/haimen-x86_64-pc-windows-msvc.zip","sha256":"34c16a53f6b5138a91ff62742c390d2c9d4f70a347dc934c3859bd64ace91baa","bins":{"haimen":"haimen.exe"}}}}}}

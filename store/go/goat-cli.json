@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"genomehubs/goat-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/genomehubs/goat-cli/releases/download/v0.3.1/goat-cli-x86_64-pc-windows-msvc.zip","sha256":"e422355959e0442b982ef2c82f1a5b7aeb83aa92030cba92bc3ab0b03f24952e","bins":{"goat-cli":"goat-cli.exe"}}}}}}

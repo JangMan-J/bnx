@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"c0b23092db/neiro","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/c0b23092db/neiro/releases/download/0.2.1/sap-v0.2.1-x86_64-pc-windows-msvc.zip","sha256":"ae547192b93577d32d1a0abf40a330ea53038604c431ec421e8739c76be7ee97","bins":{"sap":"sap.exe"}}}}}}

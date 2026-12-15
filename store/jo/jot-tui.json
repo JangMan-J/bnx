@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"s-desh/jot","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/s-desh/jot/releases/download/v0.1.0/jot-tui-x86_64-pc-windows-msvc.zip","sha256":"212a939ce4ec633c2258c0d8e7ac213df0242583eb98bba474d121c280e89e88","bins":{"jot":"jot.exe"}}}}}}

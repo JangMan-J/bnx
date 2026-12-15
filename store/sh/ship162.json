@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"xoolive/ship162","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/xoolive/ship162/releases/download/v0.3.0/ship162-x86_64-pc-windows-msvc.zip","sha256":"0c1323fd33d6bc8e67ddd1fa632d58173badb5b41af64dec496fe068f25118e0","bins":{"ship162":"ship162.exe"}}}}}}

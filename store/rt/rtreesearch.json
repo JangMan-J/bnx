@@ -1,0 +1,1 @@
+{"releases":{"1.1.2":{"repository":"DDGRCF/TreeSearch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/DDGRCF/TreeSearch/releases/download/v1.1.2/rtreesearch-x86_64-pc-windows-msvc.zip","sha256":"e247da75fdbfebb2e35b9d7743eeb2f5ef3c3ad2583f1e5875c5ce81af00f520","bins":{"ts":"ts.exe"}}}}}}

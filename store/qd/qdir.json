@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"k3ii/qdir","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/k3ii/qdir/releases/download/v0.1.2/qdir-x86_64-pc-windows-msvc.zip","sha256":"7e50ade92eb6d7480240bac466398baa2b25d20e3035fb8db3d6cf4a9829b0b8","bins":{"qdir":"qdir.exe"}}}}}}

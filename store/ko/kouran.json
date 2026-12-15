@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"k3ii/kouran","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/k3ii/kouran/releases/download/v0.1.3/kouran-x86_64-pc-windows-msvc.zip","sha256":"e32aead018a451295c9f6214d708d3691259099775ede7d14f8d8d33a39cd6de","bins":{"kouran":"kouran.exe"}}}}}}

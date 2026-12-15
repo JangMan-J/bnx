@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"poglesbyg/capscan-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/poglesbyg/capscan-mcp/releases/download/v0.2.0/capscan-mcp-x86_64-pc-windows-msvc.zip","sha256":"ecb8706b3d7d16b811e153024802657f7e3acaf89206f5b63bc7e273c08a0af2","bins":{"capscan-mcp":"capscan-mcp.exe"}}}}}}

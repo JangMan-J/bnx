@@ -1,0 +1,1 @@
+{"releases":{"0.3.17":{"repository":"websmasher/prosesmasher","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/websmasher/prosesmasher/releases/download/v0.3.17/prosesmasher-x86_64-pc-windows-msvc.zip","sha256":"2bd144f61b33a2542ec1c39a08092da9e2ad1d00c7acd47f9be26af44174bded","bins":{"prosesmasher":"prosesmasher.exe"}}}}}}

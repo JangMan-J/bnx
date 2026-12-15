@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"roushou/omega","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/roushou/omega/releases/download/v0.5.1/omega-v0.5.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"7aa6bc8b4cadbbf10e4bebe57a2cb9f5451695334fc58f0ceb587cadccf3b5cf","bins":{"omega":"omega-v0.5.1-x86_64-unknown-linux-gnu/omega"}}}}}}

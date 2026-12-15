@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"zkz098/loredex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zkz098/loredex/releases/download/v0.2.1/loredex-cli-x86_64-pc-windows-msvc.zip","sha256":"c5b07a49bedd227e1f3cbc0626ecf27452bd3e69bc5ab86eae071768e6388f23","bins":{"loredex":"loredex.exe"}}}}}}

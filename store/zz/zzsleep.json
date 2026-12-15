@@ -1,0 +1,1 @@
+{"releases":{"0.0.9":{"repository":"smartcrabai/zz","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/smartcrabai/zz/releases/download/v0.0.9/zzsleep-x86_64-pc-windows-msvc.zip","sha256":"e1eaf1ad1c6e662e5c24922cdd4cf8227c8b429cf21906aa1ec2bfaf31752b87","bins":{"zz":"zz.exe"}}}}}}

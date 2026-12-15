@@ -1,0 +1,1 @@
+{"releases":{"0.8.2":{"repository":"jysf/crustyimg","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jysf/crustyimg/releases/download/v0.8.2/crustyimg-x86_64-pc-windows-msvc.zip","sha256":"ac6c91443ceaa0506ef001dd02508ca0ea01e57c35716afbf8e1ec2c09c52b71","bins":{"crustyimg":"crustyimg.exe"}}}}}}

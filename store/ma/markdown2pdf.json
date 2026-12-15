@@ -1,0 +1,1 @@
+{"releases":{"1.6.3":{"repository":"theiskaa/markdown2pdf","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.3/markdown2pdf-x86_64-pc-windows-msvc.zip","sha256":"196b7349ccc34afbcebc7aa546d41be577c38984527dc9293a62a2eba6026f52","bins":{"markdown2pdf":"markdown2pdf.exe"}}}}}}

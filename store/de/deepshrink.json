@@ -1,0 +1,1 @@
+{"releases":{"0.3.16":{"repository":"deeplabua/deepshrink","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/deeplabua/deepshrink/releases/download/v0.3.16/deepshrink-x86_64-pc-windows-msvc.zip","sha256":"2794a645b697aaaf58a3a4a4f58446ff580c0e887967890ee1012c6e14332d9c","bins":{"deepshrink":"deepshrink.exe"}}}}}}

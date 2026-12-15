@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"ToroVtn/claude-panel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ToroVtn/claude-panel/releases/download/v0.1.2/claude-panel-x86_64-pc-windows-msvc.zip","sha256":"29de8644958f57d3b165321e2ed08bb773116b7464a5b0f3074ad83f6c523d2b","bins":{"claude-panel":"claude-panel.exe"}}}}}}

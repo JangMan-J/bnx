@@ -1,0 +1,1 @@
+{"releases":{"0.11.4":{"repository":"mokevnin/easement","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mokevnin/easement/releases/download/v0.11.4/easement-x86_64-pc-windows-msvc.zip","sha256":"a8db378a4604c4f66228936ca974fd40c88bbcaa48f42dfb091fba7d49abee34","bins":{"easement":"easement.exe"}}}}}}

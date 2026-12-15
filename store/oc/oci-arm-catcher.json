@@ -1,0 +1,1 @@
+{"releases":{"0.1.11":{"repository":"deeplabua/oci-arm-catcher","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/deeplabua/oci-arm-catcher/releases/download/v0.1.11/oci-arm-catcher-x86_64-pc-windows-msvc.zip","sha256":"407224115483de29c760d447693264ebbab4f47f4fca3f80f64ebad13f7034f5","bins":{"oci-arm-catcher":"oci-arm-catcher.exe"}}}}}}

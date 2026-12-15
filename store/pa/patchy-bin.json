@@ -1,0 +1,1 @@
+{"releases":{"1.3.0":{"repository":"nik-rev/patchy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nik-rev/patchy/releases/download/v1.3.0/patchy-bin-x86_64-pc-windows-msvc.zip","sha256":"ec33add81fa604bc4110077cb9e19fe1ed50009ac70ba0fad2a793446c67ae8e","bins":{"patchy":"patchy.exe"}}}}}}

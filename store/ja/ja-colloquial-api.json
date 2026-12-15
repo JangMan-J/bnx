@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"metastable-void/ja-colloquial-api","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/metastable-void/ja-colloquial-api/releases/download/v0.1.0/ja-colloquial-api-x86_64-unknown-linux-musl.tar.gz","sha256":"322c8794867675d037799f1f44834011eedd17632296d8c5a3878eebc520519b","bins":{"ja-colloquial-api":"ja-colloquial-api"}}}}}}

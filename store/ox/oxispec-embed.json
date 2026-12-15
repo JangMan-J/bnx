@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"alexrgb/oxispec","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/alexrgb/oxispec/releases/download/v0.3.0/oxispec-embed-x86_64-pc-windows-msvc.zip","sha256":"83721c96671024b3f41d6a47cd72df50746e6cd51ccd31434e23127a7661cb13","bins":{"oxispec-embed":"oxispec-embed.exe"}}}}}}

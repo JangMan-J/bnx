@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"shellrow/nifa","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shellrow/nifa/releases/download/v0.5.0/nifa-x86_64-pc-windows-msvc.zip","sha256":"8dbef731a32fe8f58df9eb1f8d9e2828b17e38100693bb6e7542e53de47dc330","bins":{"nifa":"nifa.exe"}}}}}}

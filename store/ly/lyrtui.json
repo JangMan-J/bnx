@@ -1,0 +1,1 @@
+{"releases":{"0.2.12":{"repository":"hjelev/lyrtui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hjelev/lyrtui/releases/download/0.2.12/lyrtui-x86_64-pc-windows-msvc.zip","sha256":"56c57d5244ca3660a85828510b2d1e3a4cf90fb576bd724e17a43bbb8296d6d7","bins":{"lyrtui":"lyrtui.exe"}}}}}}

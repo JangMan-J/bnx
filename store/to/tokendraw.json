@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"Agency-Games/tokendraw","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Agency-Games/tokendraw/releases/download/v0.4.1/tokendraw-x86_64-pc-windows-msvc.zip","sha256":"937fe36604e58bd0728092406d9c1928de9adc5e814d9354e97e6c77bcf04f81","bins":{"tokendraw":"tokendraw.exe"}}}}}}

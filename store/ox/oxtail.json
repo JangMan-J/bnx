@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"babinchak/oxtail","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/babinchak/oxtail/releases/download/v0.1.1/oxtail-x86_64-pc-windows-msvc.zip","sha256":"65f1cb4ce2c6cd44a1b4adb344f1d9c17207fffa96fb7bc60da1068f64f624b5","bins":{"oxtail":"oxtail.exe"}}}}}}

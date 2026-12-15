@@ -1,0 +1,1 @@
+{"releases":{"0.0.5":{"repository":"evantaur/nap","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/evantaur/nap/releases/download/v0.0.5/nap-x86_64-pc-windows-msvc.zip","sha256":"18736c5c731b7c644e317993ee8a4ca27e767cf2a252d1541e6feebed6dcde66","bins":{"nap":"nap.exe"}}}}}}

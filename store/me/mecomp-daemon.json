@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"AnthonyMichaelTDM/mecomp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AnthonyMichaelTDM/mecomp/releases/download/v0.8.1/mecomp-daemon-x86_64-pc-windows-msvc.zip","sha256":"3fc80931730253a1eb25d8e1949f4795e0793eb341043dfed86214f54e60dfd5","bins":{"mecomp-daemon":"mecomp-daemon.exe"}}}}}}

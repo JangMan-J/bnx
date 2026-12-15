@@ -1,0 +1,1 @@
+{"releases":{"0.1.6":{"repository":"ironsp4rk/casc-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ironsp4rk/casc-cli/releases/download/v0.1.6/casc-x86_64-pc-windows-msvc.zip","sha256":"cf25904a46e9b52a3371922db4cfeb7c5af6adf85ee1e8154154bd49de8fd377","bins":{"casc":"casc.exe"}}}}}}

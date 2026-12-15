@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"major/volumeleaders-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/major/volumeleaders-rs/releases/download/v0.8.0/rusty-volumeleaders-x86_64-pc-windows-msvc.zip","sha256":"ae42f99438a62184b3f268accf8a291b332d6f49eb5aba4d07ce561bb59649ca","bins":{"volumeleaders-agent":"volumeleaders-agent.exe"}}}}}}

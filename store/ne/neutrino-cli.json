@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"lightconelabs/neutrino","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lightconelabs/neutrino/releases/download/v0.1.5/neutrino-cli-x86_64-pc-windows-msvc.zip","sha256":"2b62a9c7fb6be1ca88b0c90567602f1e6e6e094847b5d734eba9ee03e6a732ed","bins":{"neutrino":"neutrino.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"bojanrajkovic/crapify","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bojanrajkovic/crapify/releases/download/v0.4.0/crapify-x86_64-pc-windows-msvc.zip","sha256":"81cb0d78fbd0eb12d7cb67b4447cadae770ec0022619ebfb0d2a03ca7b0f0caf","bins":{"crapify":"crapify.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"techarm/pixa","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/techarm/pixa/releases/download/v0.2.0/pixa-x86_64-pc-windows-msvc.zip","sha256":"035f17613a9b6b1f0d53c62222d716d12fbeefcb1249c85272a38f060022d7a4","bins":{"pixa":"pixa.exe"}}}}}}

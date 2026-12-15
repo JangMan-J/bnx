@@ -1,0 +1,1 @@
+{"releases":{"0.10.1":{"repository":"ilaborie/html2pdf","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ilaborie/html2pdf/releases/download/v0.10.1/html2pdf-x86_64-pc-windows-msvc.zip","sha256":"fbbb32478034c9a05e186071160e1ac4b91f6d2b47bccca221bd73ae044bfcb4","bins":{"html2pdf":"html2pdf.exe"}}}}}}

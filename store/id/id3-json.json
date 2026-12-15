@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"AndrewRadev/id3-json","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AndrewRadev/id3-json/releases/download/v0.3.2/id3-json-x86_64-pc-windows-msvc.zip","sha256":"28d3a94ee19d436571c6c004d36c0ba34253611802e45e340d5fb610858e2edc","bins":{"id3-json":"id3-json.exe"}}}}}}

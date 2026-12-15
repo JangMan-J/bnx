@@ -1,0 +1,1 @@
+{"releases":{"0.11.0":{"repository":"ynishi/notelet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/notelet/releases/download/v0.11.0/notelet-mcp-x86_64-pc-windows-msvc.zip","sha256":"8c2271ffb5d26e209929a5109189940dfa2306e6169aa1fc4f91aa95ae77a80c","bins":{"notelet-mcp":"notelet-mcp.exe"}}}}}}

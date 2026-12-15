@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"treygoff24/receipts","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/treygoff24/receipts/releases/download/v0.3.1/receipts-x86_64-pc-windows-msvc.zip","sha256":"d401306ae7c34cc669ea57999a27e9361c9ebb9a676dfc535049a6a8de63f216","bins":{"receipts":"receipts.exe"}}}}}}

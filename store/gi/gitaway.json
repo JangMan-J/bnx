@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"nikkel/gitaway","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nikkel/gitaway/releases/download/v0.2.0/gitaway-x86_64-pc-windows-msvc.zip","sha256":"e6529bb0686cf5e3c6181dfc05aed0227d57adfd145d7453fd8fb36e96e9aaa7","bins":{"git-away":"git-away.exe","gitaway":"gitaway.exe"}}}}}}

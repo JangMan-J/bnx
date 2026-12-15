@@ -1,0 +1,1 @@
+{"releases":{"0.17.0":{"repository":"sumbad/kley","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sumbad/kley/releases/download/0.17.0/kley-x86_64-pc-windows-msvc.zip","sha256":"a146be19429eda11efdd4383dcafd4ac05cb9fa2745612adc428a4708d88ca3a","bins":{"kley":"kley.exe"}}}}}}

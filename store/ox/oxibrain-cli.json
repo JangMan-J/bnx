@@ -1,0 +1,1 @@
+{"releases":{"0.22.1":{"repository":"a7garden/oxibrain","targets":{"aarch64-apple-darwin":{"url":"https://github.com/a7garden/oxibrain/releases/download/v0.22.1/oxibrain-aarch64-apple-darwin.tar.gz","sha256":"be430ea06e855f936f1ec843dd165d1bb4e5f1e8aa70db42fe66dc4f8a44c0a7","bins":{"oxibrain":"oxibrain"}}}}}}

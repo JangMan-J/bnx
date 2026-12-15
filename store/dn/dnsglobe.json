@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"514-labs/dnsglobe","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/514-labs/dnsglobe/releases/download/v0.5.1/dnsglobe-x86_64-pc-windows-msvc.zip","sha256":"692b7aac269a62f95ea914507058e738c8c631c31d3047345c3dea9d8c59d7c4","bins":{"dnsglobe":"dnsglobe.exe"}}}}}}

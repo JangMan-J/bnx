@@ -1,0 +1,1 @@
+{"releases":{"2.1.0":{"repository":"nautilus-env/nautilus","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nautilus-env/nautilus/releases/download/v2.1.0/nautilus-orm-lsp-x86_64-pc-windows-msvc.zip","sha256":"58b7527e1839334486f8771fbfad70446395c6bdc94a5fc4fef8d815b42f943b","bins":{"nautilus-lsp":"nautilus-lsp.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.6.0":{"repository":"nassih-yassine/Dep-Vet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.6.0/dep-vet-x86_64-pc-windows-msvc.zip","sha256":"5d6aa788812e54bf5775126937955e7254dbc684270fd3658a69c9d47127a425","bins":{"dep-vet":"dep-vet.exe"}}}}}}

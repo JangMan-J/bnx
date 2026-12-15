@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"AdriiiPRodri/envroll","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AdriiiPRodri/envroll/releases/download/v0.3.2/envroll-x86_64-pc-windows-msvc.zip","sha256":"d4c485ddc04657203525f5f4584c7feb5caf3f18a298deb550a60ff2434fd6f2","bins":{"envroll":"envroll.exe"}}}}}}

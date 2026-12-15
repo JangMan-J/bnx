@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"BHznJNs/prebuilt-down","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/BHznJNs/prebuilt-down/releases/download/v0.3.1/prebuilt-down-x86_64-pc-windows-msvc.zip","sha256":"9cbd2ca28cb2e4597364f4c8ba7990ff53cc3418406882575c2490812eff7273","bins":{"prebuilt-down":"prebuilt-down.exe"}}}}}}

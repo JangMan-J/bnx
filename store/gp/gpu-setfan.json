@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"lueckem/gpu-setfan","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lueckem/gpu-setfan/releases/download/v0.2.1/gpu-setfan-x86_64-pc-windows-msvc.zip","sha256":"68377f23bb73e82500d26af5261e8a9a41d508552e4c2922c7a8a9b7c5969f6c","bins":{"gpu-setfan":"gpu-setfan.exe"}}}}}}

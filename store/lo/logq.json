@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"MnO2/logq","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/MnO2/logq/releases/download/v0.3.0/logq-x86_64-pc-windows-msvc.zip","sha256":"4affe6f45cd139bd6adfc670c5196af2187e307140463b16908f653c0a429bea","bins":{"logq":"logq.exe"}}}}}}

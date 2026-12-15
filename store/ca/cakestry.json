@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"VioletsOleander/cakestry","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/VioletsOleander/cakestry/releases/download/v0.3.0/cakestry-x86_64-pc-windows-msvc.zip","sha256":"2e5eeb6dbaf380f85e4db5984148c8ec6315d53652cffcb91da5b341057b3aad","bins":{"cakestry":"cakestry.exe"}}}}}}

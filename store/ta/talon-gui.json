@@ -1,0 +1,1 @@
+{"releases":{"2.0.0":{"repository":"TheRustyPickle/Talon","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TheRustyPickle/Talon/releases/download/v2.0.0/talon-gui-x86_64-pc-windows-msvc.zip","sha256":"bb1ab28deb5820dbfbc23a398d0a52df13939058a8dee59265597f1d00fdf71d","bins":{"talon":"talon.exe"}}}}}}

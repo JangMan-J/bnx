@@ -1,0 +1,1 @@
+{"releases":{"0.6.4":{"repository":"TiaoFeng/tokrs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TiaoFeng/tokrs/releases/download/v0.6.4/tokrs-x86_64-pc-windows-msvc.zip","sha256":"2fb4c36e79b02c4a8ddd88a243ad71a97f7559ed8edfcec257733781b208f79b","bins":{"tokrs":"tokrs.exe"}}}}}}

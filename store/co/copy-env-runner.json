@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"BLumia/copy-env-runner","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/BLumia/copy-env-runner/releases/download/0.2.1/copy-env-runner-x86_64-unknown-linux-gnu.zip","sha256":"297c6ee32f6921160fad7d48066e73bc888e2940d72afd0459144d3bd2313bff","bins":{"cer":"cer"}}}}}}

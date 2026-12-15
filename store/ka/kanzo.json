@@ -1,0 +1,1 @@
+{"releases":{"0.4.3":{"repository":"emanuele-em/kanzo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/emanuele-em/kanzo/releases/download/v0.4.3/kanzo-x86_64-pc-windows-msvc.zip","sha256":"a3c7af0e2dba00787d14d3c9b367e308a899ac80cf67c3e903901421f457fe69","bins":{"kanzo":"kanzo.exe"}}}}}}

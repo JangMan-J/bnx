@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"craftty-org/aoc-tui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/craftty-org/aoc-tui/releases/download/v0.7.0/aoc-tui-x86_64-pc-windows-msvc.zip","sha256":"88f4305d28ed2498f521950d576e0dae45e66b3d15eedcfc7708b96d172da9a0","bins":{"aoc-tui":"aoc-tui.exe"}}}}}}

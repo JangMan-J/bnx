@@ -1,0 +1,1 @@
+{"releases":{"1.8.0":{"repository":"dchuk/jarkdown-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dchuk/jarkdown-rs/releases/download/v1.8.0/jarkdown-x86_64-pc-windows-msvc.zip","sha256":"5e3a51eb4e08fb0f38fd1718d14da80f2166380d4a3f7cee0a31f181021a052a","bins":{"jarkdown-rs":"jarkdown-rs.exe"}}}}}}

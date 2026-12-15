@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"ahdinosaur/rimu","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ahdinosaur/rimu/releases/download/v0.2.0/rimu-repl-x86_64-pc-windows-msvc.zip","sha256":"2a48df7cc451dbf26d05e23466c4fd6a8c79c8e5dfa6634095cf6ba9641d1a9e","bins":{"rimu-repl":"rimu-repl.exe"}}}}}}

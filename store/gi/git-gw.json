@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"JiLiZART/gw","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/JiLiZART/gw/releases/download/v0.6.0/git-gw-x86_64-pc-windows-msvc.zip","sha256":"21436f94137a96b83245e88a7051746dea5f7e0c95b1825da9d8d555fc0c415b","bins":{"gw":"gw.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"Nerven/dev-idp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Nerven/dev-idp/releases/download/v0.0.2/dev-idp-x86_64-pc-windows-msvc.zip","sha256":"31b9b723e9f29f1dad83c9755d808c96d3a42803a2c335f6bf74c093cde305a2","bins":{"dev-idp":"dev-idp.exe"}}}}}}

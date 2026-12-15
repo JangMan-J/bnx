@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"aronjohanns/baosign","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aronjohanns/baosign/releases/download/v0.3.0/baosign-x86_64-pc-windows-msvc.zip","sha256":"de24f54911b0f00a550bfba7a1f8be3c59d97216d3df9c54802d45b095f88ba1","bins":{"baosign":"baosign.exe"}}}}}}

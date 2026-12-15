@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"vekariaayush04/mdread","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vekariaayush04/mdread/releases/download/v0.2.2/mdread-x86_64-pc-windows-msvc.zip","sha256":"a8484a6e25c83e3eb08ef9fc038437ffbe754067ab08db1cde751efa2c8eb8ba","bins":{"mdread":"mdread.exe"}}}}}}

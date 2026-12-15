@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"ktreharrison/zinsser","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ktreharrison/zinsser/releases/download/v0.2.1/zinsser-x86_64-pc-windows-msvc.zip","sha256":"eeed2b2fabbc3b63029e94338d8d84216459df1be039613e007182c4091d7f9f","bins":{"zinsser":"zinsser.exe"}}}}}}

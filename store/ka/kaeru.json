@@ -1,0 +1,1 @@
+{"releases":{"0.1.15":{"repository":"gloomydumber/kaeru","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gloomydumber/kaeru/releases/download/v0.1.15/kaeru-x86_64-pc-windows-msvc.zip","sha256":"bc48eade4209e82f1904a84c7ba60fba47b1f1de6015380382effb27ca3a66f2","bins":{"kaeru":"kaeru.exe"}}}}}}

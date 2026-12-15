@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"srdtrk/natlint","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/srdtrk/natlint/releases/download/v0.1.0/natlint-x86_64-pc-windows-msvc.zip","sha256":"0b6d97518ae218e691fb8b7a5edb533aef9dddbb01a67fbc94e4ebda629d8923","bins":{"natlint":"natlint.exe"}}}}}}

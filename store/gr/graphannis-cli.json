@@ -1,0 +1,1 @@
+{"releases":{"4.3.0":{"repository":"korpling/graphANNIS","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/korpling/graphANNIS/releases/download/v4.3.0/graphannis-cli-x86_64-pc-windows-msvc.zip","sha256":"6cb0d223fec0b1022446f2668df1fcc80131d1fdb59cb56d50aecbcce0a2b123","bins":{"annis":"annis.exe","annis_bench_queries":"annis_bench_queries.exe"}}}}}}

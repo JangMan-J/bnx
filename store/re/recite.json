@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"plethu/recite","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/plethu/recite/releases/download/v0.3.0/recite-x86_64-pc-windows-msvc.zip","sha256":"1a176214d3ae22e84be162696659d90d071e78194d1687be0d20558d4740c63d","bins":{"recite":"recite.exe"}}}}}}

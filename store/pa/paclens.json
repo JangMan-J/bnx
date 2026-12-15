@@ -1,0 +1,1 @@
+{"releases":{"0.6.2":{"repository":"plasmaDestroyer/paclens","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/plasmaDestroyer/paclens/releases/download/v0.6.2/paclens-x86_64-unknown-linux-gnu.tar.gz","sha256":"41a67121cb07b5a202e61f32db50517c83964fecfcc6c16a470cf7557784020a","bins":{"paclens":"./paclens"}}}}}}

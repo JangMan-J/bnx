@@ -1,0 +1,1 @@
+{"releases":{"0.3.4":{"repository":"cxreiff/ttysvr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cxreiff/ttysvr/releases/download/v0.3.4/ttysvr-x86_64-pc-windows-msvc.zip","sha256":"3c55ee819c97d2fec957ab791feefe772e22bdf41f02f417dc055c6507e6ed23","bins":{"ttysvr":"ttysvr.exe"}}}}}}

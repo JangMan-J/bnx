@@ -1,0 +1,1 @@
+{"releases":{"0.9.0":{"repository":"mirkobozzetto/bunflared","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mirkobozzetto/bunflared/releases/download/v0.9.0/bunflared-x86_64-pc-windows-msvc.zip","sha256":"02d6992707a73908e5740816a19169ee9dc927d2892736acc8c20033ca6fcb97","bins":{"bunflared":"bunflared.exe"}}}}}}

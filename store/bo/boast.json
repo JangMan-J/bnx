@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"mbhall88/boast","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mbhall88/boast/releases/download/0.6.0/boast-x86_64-pc-windows-msvc.zip","sha256":"5b54bc6f75962c5aa9711012a7e9de30300ac5027b4db04b8609b412ef6325ed","bins":{"boast":"boast.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-meta-signals-x86_64-pc-windows-msvc.zip","sha256":"903845bf3a176b84c6c07fe4f55f81ad8745b305cfb1cdd63eccc194c442d174","bins":{"seikika-meta-signals":"seikika-meta-signals.exe"}}}}}}

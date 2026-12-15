@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-backstage-x86_64-pc-windows-msvc.zip","sha256":"4770f3e6106cd2cb99af66cc1341dfb291167c96188ec474449024b77466ccdf","bins":{"seikika-connector-backstage":"seikika-connector-backstage.exe"}}}}}}

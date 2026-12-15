@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"procoperr/janice","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/procoperr/janice/releases/download/v0.3.0/janice-x86_64-pc-windows-msvc.zip","sha256":"261903feaf7e69752d4f1c360d51180a5b0c9af710885899a9d9ea855b4d12d3","bins":{"jan":"jan.exe"}}}}}}

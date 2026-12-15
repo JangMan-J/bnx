@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"Frazzer951/futils","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Frazzer951/futils/releases/download/v0.3.2/frazzers-utils-x86_64-pc-windows-msvc.zip","sha256":"6e7b84bf86096ed346846ba0f56f72bcb4549f854816404391bef5b5cc733b61","bins":{"futils":"futils.exe"}}}}}}

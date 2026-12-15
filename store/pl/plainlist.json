@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"lueckem/plainlist","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lueckem/plainlist/releases/download/v0.2.0/plainlist-x86_64-pc-windows-msvc.zip","sha256":"3c34fa0d5c07c3ebc40d4fd41f18c5505ff4c813bbc40469ba7cef5c5a9c43fc","bins":{"plainlist":"plainlist.exe"}}}}}}

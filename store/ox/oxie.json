@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"oxie-lang/oxie","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/oxie-lang/oxie/releases/download/v0.6.0/oxie-x86_64-pc-windows-msvc.zip","sha256":"eb54c9359be45f6f3e96d64f32f246c9ef31054b9aecb31a6dea64329e0df625","bins":{"oxie":"oxie.exe"}}}}}}

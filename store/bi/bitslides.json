@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"debuti/bitslides","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/debuti/bitslides/releases/download/v0.1.2/bitslides-x86_64-pc-windows-msvc.zip","sha256":"7b9282584e91b911de76090c390aedb108a4cfd57a7eb3689962ef373051b5b7","bins":{"bitslides":"bitslides.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"steph-crown/ase","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/steph-crown/ase/releases/download/v0.2.3/ase-shell-x86_64-pc-windows-msvc.zip","sha256":"4f9f209ddc3aa02886ab82da59ac8d0d4e4d1ae41fd622c7f194732082241efc","bins":{"ase":"ase.exe"}}}}}}

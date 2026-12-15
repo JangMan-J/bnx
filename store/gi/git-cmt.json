@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"ADernild/Comet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ADernild/Comet/releases/download/v0.1.2/git-cmt-x86_64-pc-windows-msvc.zip","sha256":"2bbc563c295351f16a1d520b1ab1337c232c9d9b53a9ca9247ee0a48c0e4db44","bins":{"git-cmt":"git-cmt.exe"}}}}}}

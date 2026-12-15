@@ -1,0 +1,1 @@
+{"releases":{"0.4.4":{"repository":"RandomStudio/tether-midi-mediator","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/RandomStudio/tether-midi-mediator/releases/download/v0.4.4/tether-midi-mediator-x86_64-pc-windows-msvc.zip","sha256":"14f4d1b8b1803a0f4cabc5571a53d2daa1ac38f3f72ba005824ec0cd986c9765","bins":{"tether-midi":"tether-midi.exe"}}}}}}

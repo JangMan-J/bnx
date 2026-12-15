@@ -1,0 +1,1 @@
+{"releases":{"0.2.11":{"repository":"trulsma/intelligit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/trulsma/intelligit/releases/download/v0.2.11/intelligit-x86_64-pc-windows-msvc.zip","sha256":"9488861ed3d38fcc8fc1cf8b3e556e0a23818317be40139af743d6457a64a53f","bins":{"intelligit":"intelligit.exe"}}}}}}

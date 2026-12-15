@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"strikegroup/maonline_cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/strikegroup/maonline_cli/releases/download/v0.1.0/maonline_cli-x86_64-pc-windows-msvc.zip","sha256":"60eb345f59c5724b270927d5140c83c1d2b58a3fbd9994a2db901a62fbadae44","bins":{"maonline":"maonline.exe"}}}}}}

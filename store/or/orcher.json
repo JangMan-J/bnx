@@ -1,0 +1,1 @@
+{"releases":{"0.1.7":{"repository":"orcher-io/cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/orcher-io/cli/releases/download/v0.1.7/orcher-x86_64-pc-windows-msvc.zip","sha256":"ad9efd1ec5e1eea35a5764a4f43e7bc235805e16c321d7a62a0da66be92db88a","bins":{"orcher":"orcher.exe"}}}}}}

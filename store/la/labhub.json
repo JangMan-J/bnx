@@ -1,0 +1,1 @@
+{"releases":{"0.1.10":{"repository":"brndnmtthws/labhub","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/brndnmtthws/labhub/releases/download/v0.1.10/labhub-v0.1.10-x86_64-unknown-linux-gnu.tar.gz","sha256":"affea3c169f2481885204c3add7c0aea3ba7e71a88e58d7b7e7678e73b2c632c","bins":{"labhub":"labhub-v0.1.10-x86_64-unknown-linux-gnu/labhub"}}}}}}

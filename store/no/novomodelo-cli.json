@@ -1,0 +1,1 @@
+{"releases":{"0.23.2":{"repository":"ons-ccee-epe/novomodelo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ons-ccee-epe/novomodelo/releases/download/v0.23.2/novomodelo-cli-x86_64-pc-windows-msvc.zip","sha256":"3c459d9f2d23dc0923207a14c62409ae3638cad4eb6af8f3f3aae48ef7699ae1","bins":{"novomodelo":"novomodelo.exe"}}}}}}

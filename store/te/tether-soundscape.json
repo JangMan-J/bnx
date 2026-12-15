@@ -1,0 +1,1 @@
+{"releases":{"0.5.5":{"repository":"RandomStudio/tether-soundscape-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/RandomStudio/tether-soundscape-rs/releases/download/v0.5.5/tether-soundscape-x86_64-pc-windows-msvc.zip","sha256":"c08e1f39a08ebbb36acf1d9c992cf18005d21d3cc2d9fbdb860eef40b16d94d7","bins":{"tether-soundscape":"tether-soundscape.exe"}}}}}}

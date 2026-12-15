@@ -1,0 +1,1 @@
+{"releases":{"0.5.6":{"repository":"hoffresearch/urna","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hoffresearch/urna/releases/download/v0.5.6/urna-x86_64-pc-windows-msvc.zip","sha256":"66988194dc36136b64c7abdfc16a8c5cc5cb22836a14bc6987fa49856708c3e6","bins":{"urna":"urna.exe"}}}}}}

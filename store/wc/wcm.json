@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"ahaoboy/windows-contextmenu-manager","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ahaoboy/windows-contextmenu-manager/releases/download/0.1.0/wcm-x86_64-pc-windows-msvc.zip","sha256":"da16c17e05df95a2c5c5ddf51c967e86b144171fc3abd3e5000814fabd2ee728","bins":{"wcm":"wcm.exe"}}}}}}

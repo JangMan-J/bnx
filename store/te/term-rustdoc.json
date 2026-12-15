@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"zjp-CN/term-rustdoc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zjp-CN/term-rustdoc/releases/download/v0.2.0/term-rustdoc-x86_64-pc-windows-msvc.zip","sha256":"7a7abbbf2182a744d742b012ab1b9f6fdcbb4a3a86d5c6164f5c339db969d0ad","bins":{"term-rustdoc":"term-rustdoc.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.14.8":{"repository":"s2-streamstore/tailsurf","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/s2-streamstore/tailsurf/releases/download/v0.14.8/tailsurf-cli-x86_64-pc-windows-msvc.zip","sha256":"ac0f7f9b4b35e7f077d32036ec09fecd48a08b7661a5816b3218457733f4d102","bins":{"tsf":"tsf.exe"}}}}}}

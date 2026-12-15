@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"sxwedo/muse","targets":{"aarch64-apple-darwin":{"url":"https://github.com/sxwedo/muse/releases/download/v0.1.0/muse-v0.1.0-aarch64-apple-darwin.tar.gz","sha256":"709fbbf56fdaae4210e1be7a0ba3c54bae7eeafdcadc13c6de1debb77dd03f2e","bins":{"muse":"muse"}}}}}}

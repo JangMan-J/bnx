@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"iamrajjoshi/pretty-please","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/iamrajjoshi/pretty-please/releases/download/v0.1.0/pretty-please-x86_64-pc-windows-msvc.zip","sha256":"2166006da3a206bc9c0d4c4aa84e1195fa9ea16e429f0ea01f210dfb0cc6b780","bins":{"pls":"pls.exe"}}}}}}

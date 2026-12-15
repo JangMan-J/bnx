@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"Latias94/rebecca","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Latias94/rebecca/releases/download/v0.3.0/rebecca-x86_64-pc-windows-msvc.zip","sha256":"12eeb95da3781efdfadcdee89fdef634cafb6815ae5aea6467f7c39799f25c7d","bins":{"rebecca":"rebecca.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"taherakolawala/canter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/taherakolawala/canter/releases/download/v0.2.0/canter-x86_64-pc-windows-msvc.zip","sha256":"237eb27141e79007e4525cdd69fd67621e39bc53ef82100b8ac0645f47b226d5","bins":{"canter":"canter.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"ARU-life-sciences/mmft","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ARU-life-sciences/mmft/releases/download/v0.7.1/mmft-x86_64-pc-windows-msvc.zip","sha256":"8f074611ebce6cb050c16533df0a347a9efc593bf4e490827663ab5c0f3a5f9b","bins":{"mmft":"mmft.exe"}}}}}}

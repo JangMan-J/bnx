@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"by-all-means/spectralint","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/by-all-means/spectralint/releases/download/v0.7.2/spectralint-x86_64-pc-windows-msvc.zip","sha256":"b23fddadc3c8671ef0f1b62e9898e9da44844750cb1f49f36f2ee62ee3978e65","bins":{"spectralint":"spectralint.exe"}}}}}}

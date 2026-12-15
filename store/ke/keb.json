@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"frycz/keb","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/frycz/keb/releases/download/v0.4.1/keb-x86_64-pc-windows-msvc.zip","sha256":"ac850ca85b5250036b8352d0d6b7ba779f87846b8978e5b17e097640e1a6716a","bins":{"keb":"keb.exe"}}}}}}

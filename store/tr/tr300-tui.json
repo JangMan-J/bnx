@@ -1,0 +1,1 @@
+{"releases":{"4.2.1":{"repository":"QubeTX/qube-system-diagnostics","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/QubeTX/qube-system-diagnostics/releases/download/v4.2.1/tr300-tui-x86_64-pc-windows-msvc.zip","sha256":"01dccf2ea97e56919eb0c684e086cc897ecc341e7d8a8f7f6c553720bad71148","bins":{"sd300":"sd300.exe"}}}}}}

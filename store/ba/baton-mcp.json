@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"Kaseban/baton","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Kaseban/baton/releases/download/v0.4.1/baton-mcp-x86_64-pc-windows-msvc.zip","sha256":"43af889844e46aef0dc5063c43ceac1d62a4ed177d4fe7a1dd8a4dea81c20b5d","bins":{"baton":"baton.exe"}}}}}}

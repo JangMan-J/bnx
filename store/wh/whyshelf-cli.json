@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"ynishi/whyshelf","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/whyshelf/releases/download/v0.5.0/whyshelf-cli-x86_64-pc-windows-msvc.zip","sha256":"a62f43f12600437546533b0119fd85de5e6661ec313392ae66f784df5960b7d4","bins":{"whyshelf":"whyshelf.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"TheRustyPickle/Rex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TheRustyPickle/Rex/releases/download/v0.4.0/rex-tui-x86_64-pc-windows-msvc.zip","sha256":"cfe9432bab16e0e4a76b51f6f4137cfd5986ffe8d375bbcbe8d74456195a4e4f","bins":{"rex":"rex.exe"}}}}}}

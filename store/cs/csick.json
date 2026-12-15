@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"joelebutler/csick","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/joelebutler/csick/releases/download/v1.0.0/csick-x86_64-pc-windows-msvc.zip","sha256":"c24b1498799b9357fa455bee661e50d8efea860905e9768af88ed5cf5d620cc4","bins":{"csick":"csick.exe"}}}}}}

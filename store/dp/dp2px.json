@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"YoannDev90/android-tools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/dp2px-x86_64-pc-windows-msvc.zip","sha256":"53e6660ac9587082470c640bb1ee2bebf4f1e201e450506fe8b1b45b3b9d3998","bins":{"dp2px":"dp2px.exe"}}}}}}

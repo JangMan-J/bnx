@@ -1,0 +1,1 @@
+{"releases":{"0.11.2":{"repository":"h8rt3rmin8r/fragcap","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/h8rt3rmin8r/fragcap/releases/download/v0.11.2/fragcap-0.11.2-x86_64-pc-windows-msvc.zip","sha256":"d90bb749cb74d3fce0d64f4d0127347c59e8f5c1ee5d1e3fb605d730e63ff477","bins":{"fragcap":"fragcap.exe"}}}}}}

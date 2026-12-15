@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"ahaoboy/chokidar","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ahaoboy/chokidar/releases/download/v0.1.2/chokidar-x86_64-pc-windows-msvc.zip","sha256":"24c392e64bf55500bba642603846d17d0d4e389a2a569e4f22ae9d6fedfb268b","bins":{"chokidar":"chokidar.exe"}}}}}}

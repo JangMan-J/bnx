@@ -1,0 +1,1 @@
+{"releases":{"1.0.17":{"repository":"frisoft/ateam","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/frisoft/ateam/releases/download/v1.0.17/ateam-x86_64-pc-windows-msvc.zip","sha256":"f9307eead3a3cc4d4806d27a88b961e39f9ce3b01761bf363c582db417cd78a9","bins":{"ateam":"ateam.exe"}}}}}}

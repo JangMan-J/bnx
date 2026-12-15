@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"dbtlr/skald","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dbtlr/skald/releases/download/v0.5.0/skald-cli-x86_64-pc-windows-msvc.zip","sha256":"7f64b6dc961064643763bee3e535e482e4a153167f4f936ccdf2fbcf7873b75d","bins":{"sk":"sk.exe"}}}}}}

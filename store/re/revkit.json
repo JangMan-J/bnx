@@ -1,0 +1,1 @@
+{"releases":{"0.5.3":{"repository":"Mathews-Tom/revkit","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Mathews-Tom/revkit/releases/download/v0.5.3/revkit-0.5.3-x86_64-unknown-linux-gnu.tar.gz","sha256":"dafbed487506e74b7984597ab9864162b8ddcb19b3542c9064d06567133afacc","bins":{"revkit":"revkit"}}}}}}

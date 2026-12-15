@@ -1,0 +1,1 @@
+{"releases":{"0.32.1":{"repository":"ynishi/mlua-swarm","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/mlua-swarm/releases/download/v0.32.1/mlua-swarm-cli-x86_64-pc-windows-msvc.zip","sha256":"d205fcfc6cb86706736f8da1cabd6bb2a1d46d7f2cb781226e52bd28d04ed556","bins":{"mse":"mse.exe"}}}}}}

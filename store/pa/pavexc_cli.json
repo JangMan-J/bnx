@@ -1,0 +1,1 @@
+{"releases":{"0.2.10":{"repository":"LukeMathWalker/pavex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LukeMathWalker/pavex/releases/download/0.2.10/pavexc_cli-x86_64-pc-windows-msvc.zip","sha256":"dacf7b3c753d9a083d20a6b43c00bb07ec4e1ea7469bff8a4f0cc573dedb209f","bins":{"pavexc":"pavexc.exe"}}}}}}

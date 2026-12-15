@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"rmk-rs/rmkit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rmk-rs/rmkit/releases/download/v0.1.1/rmkit-x86_64-pc-windows-msvc.zip","sha256":"45a0e7af8f77d94d71fcce07f470476dd914198566972e9d9b8ecb327e39d151","bins":{"rmkit":"rmkit.exe"}}}}}}

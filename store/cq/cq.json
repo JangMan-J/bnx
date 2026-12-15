@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"karkigrishmin/cq","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/karkigrishmin/cq/releases/download/v0.3.0/cq-x86_64-pc-windows-msvc.zip","sha256":"cde3d3554b315023f331b9a8abdf44d98012568fde9a1f09aacd59c515c87ffe","bins":{"cq":"cq.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.13.0":{"repository":"NeoTamia/NTNook","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/NeoTamia/NTNook/releases/download/v0.13.0/nook-x86_64-pc-windows-msvc.zip","sha256":"42796421c54f28a42f7c2cfe4b4195afe192379f1d54e37aea11c1dfe7b3ed12","bins":{"nook":"nook.exe"}}}}}}

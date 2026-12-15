@@ -1,0 +1,1 @@
+{"releases":{"0.0.13":{"repository":"aram-devdocs/plumb","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aram-devdocs/plumb/releases/download/v0.0.13/plumb-cli-x86_64-pc-windows-msvc.zip","sha256":"13bdb83d52991f4d3a69a62a7f5c5adefcee376570cfa12a1a2eb7bacdf9008d","bins":{"plumb":"plumb.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"canack/mcpmap","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/canack/mcpmap/releases/download/v0.1.1/mcpmap-x86_64-pc-windows-msvc.zip","sha256":"f34aa121b0338773db40c073def4eaded2ec2bfa6c3bc16921fb4a52ae0efdf6","bins":{"mcpmap":"mcpmap.exe"}}}}}}

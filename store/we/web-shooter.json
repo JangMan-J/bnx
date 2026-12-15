@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"heyyviv/web-shooter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/heyyviv/web-shooter/releases/download/v0.2.0/web-shooter-x86_64-pc-windows-msvc.zip","sha256":"ee1958a4277ddb50555b62dfa740a5bd9bdf452fe1273117ef3c5fcbbeecdd26","bins":{"web-shooter":"web-shooter.exe"}}}}}}

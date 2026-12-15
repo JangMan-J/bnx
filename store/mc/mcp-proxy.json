@@ -1,0 +1,1 @@
+{"releases":{"0.10.1":{"repository":"joshrotenberg/mcp-proxy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/joshrotenberg/mcp-proxy/releases/download/v0.10.1/mcp-proxy-x86_64-pc-windows-msvc.zip","sha256":"b2748a29586dc3fe49ed2f0ad67f4e64f3fd1782196b03ec7c493359d16ba4d0","bins":{"mcp-proxy":"mcp-proxy.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.4.1":{"repository":"Multigriffes-org/myke","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Multigriffes-org/myke/releases/download/v1.4.1/myke-x86_64-pc-windows-msvc.zip","sha256":"852ead65e535d18903de1025d4eede752acc1813321e1288a9c89066483a9a53","bins":{"myke":"myke.exe"}}}}}}

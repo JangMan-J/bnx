@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"Wangnov/codex-asr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Wangnov/codex-asr/releases/download/v0.1.2/codex-asr-x86_64-pc-windows-msvc.zip","sha256":"de82913c7498343b1d587286e577831a676eeaf99f44290cc5f05cffbeff4276","bins":{"codex-asr":"codex-asr.exe"}}}}}}

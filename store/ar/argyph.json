@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"ezzy1630/Argyph","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ezzy1630/Argyph/releases/download/v1.0.4/argyph-x86_64-pc-windows-msvc.zip","sha256":"1c506bbfe028f8586727ebd90912862f8ff70bb0005a12dbf31c8bf5a79b9d30","bins":{"argyph":"argyph-x86_64-pc-windows-msvc/argyph.exe"}}}}}}

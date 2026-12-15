@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"Systemscape/sermonizer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Systemscape/sermonizer/releases/download/v0.3.1/sermonizer-x86_64-pc-windows-msvc.zip","sha256":"3d9b1abbff38f737d00491968b6976d4b4ef8bdad1e5ac072c40259aef27da67","bins":{"sermonizer":"sermonizer.exe"}}}}}}

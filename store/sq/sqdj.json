@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"dhth/squidge","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dhth/squidge/releases/download/v0.2.3/sqdj-x86_64-pc-windows-msvc.zip","sha256":"6ae514c86890c27f64101a05dd350b2a34c4b868c8060ae12455bf319a5e7be9","bins":{"sqdj":"sqdj.exe"}}}}}}

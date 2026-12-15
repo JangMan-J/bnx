@@ -1,0 +1,1 @@
+{"releases":{"2.3.4":{"repository":"major7apps/tiingo-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/major7apps/tiingo-mcp/releases/download/v2.3.4/tiingo-mcp-x86_64-pc-windows-msvc.zip","sha256":"d75d7178ef312e50ffe6e5de6e701044061f92be2e14ac51d8587f3707d0c748","bins":{"tiingo-mcp":"tiingo-mcp.exe"}}}}}}

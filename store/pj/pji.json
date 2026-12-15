@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"zhanba/pji","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zhanba/pji/releases/download/v0.4.1/pji-x86_64-pc-windows-msvc.zip","sha256":"c493f0c8a1c71f8289f4c4cb7923bcfcb5a821eacaf9a0b91e66a9797e9b58ca","bins":{"pji":"pji.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.13":{"repository":"kelexine/moltbook-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kelexine/moltbook-cli/releases/download/v0.7.13/moltbook-cli-x86_64-pc-windows-msvc.zip","sha256":"65424b3967f2d2a5f80f0109609e1c3831205034fb355460bc34dff18cce688d","bins":{"moltbook":"moltbook.exe","moltbook-cli":"moltbook-cli.exe"}}}}}}

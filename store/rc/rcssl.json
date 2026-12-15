@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"auser/rcssl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/auser/rcssl/releases/download/v0.2.0/rcssl-x86_64-pc-windows-msvc.zip","sha256":"470a0fc114c857863bdeb344524c433c90d66d79a06b99dd2aa36c93849e06f3","bins":{"rcssl":"rcssl.exe"}}}}}}

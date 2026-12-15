@@ -1,0 +1,1 @@
+{"releases":{"0.5.2":{"repository":"wcampbell0x2a/statusbar","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/wcampbell0x2a/statusbar/releases/download/v0.5.2/statusbar-x86_64-unknown-linux-musl.tar.gz","sha256":"5604f9701d71913d6062ae59594ceb7a732d8f460f810a36477ce12e16d76d6c","bins":{"statusbar":"statusbar"}}}}}}

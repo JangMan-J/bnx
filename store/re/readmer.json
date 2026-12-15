@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"artob/readmer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/artob/readmer/releases/download/0.1.0/readmer-x86_64-pc-windows-msvc.zip","sha256":"20abe9df2cc37d5789048813bf72dd1472481f58933c7cecbabfa19472ea36c4","bins":{"readmer":"readmer.exe"}}}}}}

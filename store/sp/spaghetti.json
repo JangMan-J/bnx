@@ -1,0 +1,1 @@
+{"releases":{"2.6.2":{"repository":"lvalverdeb/spaghetti-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lvalverdeb/spaghetti-rs/releases/download/v2.6.2/spaghetti-x86_64-pc-windows-msvc.zip","sha256":"183c6be889ac174190ee76a532619b42c31357f4b13788acd69883d5f6b3cfcb","bins":{"spaghetti":"spaghetti.exe"}}}}}}

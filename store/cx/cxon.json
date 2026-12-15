@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"CoraBlack/cxon","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/CoraBlack/cxon/releases/download/v0.2.1/cxon-x86_64-pc-windows-msvc.zip","sha256":"566ecb52a05cc2e4e8216d502ddf1e7ef6831c9a05c4cf4f0887bdf8a264ca03","bins":{"cxon":"cxon.exe"}}}}}}

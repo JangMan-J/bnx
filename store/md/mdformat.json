@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"huleiak47/mdformat","targets":{"x86_64-pc-windows-gnu":{"url":"https://github.com/huleiak47/mdformat/releases/download/v0.2.1/mdformat-x86_64-pc-windows-gnu.zip","sha256":"fd0293ae7ae2771ccc071a7620c9d3a21c8d84eeabae32cdfb994319c1a8ec59","bins":{"mdformat":"mdformat.exe"}}}}}}

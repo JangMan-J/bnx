@@ -1,0 +1,1 @@
+{"releases":{"0.2.4":{"repository":"lexoliu/llmstat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lexoliu/llmstat/releases/download/v0.2.4/llmstat-x86_64-pc-windows-msvc.zip","sha256":"74f56c8756e685faa07dbf0e1ca523862b7cf05aa7ceb6e77d5499bfe28aaa3a","bins":{"llmstat":"llmstat.exe"}}}}}}

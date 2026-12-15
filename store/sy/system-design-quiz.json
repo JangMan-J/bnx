@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"bsamarji/system-design-quiz","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bsamarji/system-design-quiz/releases/download/v0.1.1/system-design-quiz-x86_64-pc-windows-msvc.zip","sha256":"b5922cadbc32637fde1524b7ab12003d39099421294973cb80db494d9af54c97","bins":{"sdquiz":"sdquiz.exe"}}}}}}

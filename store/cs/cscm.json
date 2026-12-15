@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"tamakidevelop606/cscm","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tamakidevelop606/cscm/releases/download/v0.3.0/cscm-x86_64-pc-windows-msvc.zip","sha256":"227b6e43f4aa0867b261f2e467606cbb251a4193c8a642b316d4fba0c19af171","bins":{"cscm":"cscm.exe"}}}}}}

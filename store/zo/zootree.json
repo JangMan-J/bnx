@@ -1,0 +1,1 @@
+{"releases":{"0.2.8":{"repository":"weineel/zootree","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/weineel/zootree/releases/download/v0.2.8/zootree-x86_64-pc-windows-msvc.zip","sha256":"e0a4201093af00a4c923d950f56387d6290024edb141619805d3e8bcc76e44c2","bins":{"zootree":"zootree.exe"}}}}}}

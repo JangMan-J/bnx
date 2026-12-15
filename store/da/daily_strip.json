@@ -1,0 +1,1 @@
+{"releases":{"0.1.17":{"repository":"newfla/daily-strip","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/newfla/daily-strip/releases/download/v0.1.17/daily_strip-x86_64-pc-windows-msvc.zip","sha256":"da3988423d0d5530ac7fb63f277da56b2a83159ee178e400a5dfebcf58453577","bins":{"daily_strip":"daily_strip.exe"}}}}}}

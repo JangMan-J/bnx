@@ -1,0 +1,1 @@
+{"releases":{"0.4.5":{"repository":"rahadbhuiya/xdp-guard","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/rahadbhuiya/xdp-guard/releases/download/v0.4.5/xdp-guard-x86_64-unknown-linux-gnu.tar.gz","sha256":"d004b358396cf1ed70d07e0d84a44d71c95876095a81034ff759a4639a0d0d26","bins":{"xdp-guard":"xdp-guard"}}}}}}

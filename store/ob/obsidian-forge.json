@@ -1,0 +1,1 @@
+{"releases":{"0.5.2":{"repository":"epicsagas/obsidian-forge","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epicsagas/obsidian-forge/releases/download/v0.5.2/obsidian-forge-x86_64-pc-windows-msvc.zip","sha256":"e1cdc1e8291867dfef5556557fadbb61a173ea54a792a85cf7a64361a4e6fec4","bins":{"obsidian-forge":"obsidian-forge.exe","of":"of.exe"}}}}}}

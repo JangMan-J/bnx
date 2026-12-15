@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"madhavajay/woolies","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/madhavajay/woolies/releases/download/v0.2.0/woolies-x86_64-unknown-linux-gnu.tar.gz","sha256":"25165bd43ff8747714d3e1b611eac6a0cc6b022245ef62bb33f19bc4aeafb6c7","bins":{"woolies":"woolies"}}}}}}

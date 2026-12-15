@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"EloB/quickertype","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/EloB/quickertype/releases/download/v0.3.0/quickertype-x86_64-pc-windows-msvc.zip","sha256":"cac93428dad792a1139ad944a44bb5811af99ed91e03b4b0d6fca9a462948ca4","bins":{"quickertype":"quickertype.exe"}}}}}}

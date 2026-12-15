@@ -1,0 +1,1 @@
+{"releases":{"0.1.20":{"repository":"kierandrewett/pbox","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/kierandrewett/pbox/releases/download/v0.1.20/pbox-agent-0.1.20-x86_64-unknown-linux-musl.tar.gz","sha256":"604425a1a9e016d67234ffab6048d0baaa4fa07662d7446e0d8c3a57735a6a30","bins":{"pbox-agent":"pbox-agent"}}}}}}

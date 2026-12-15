@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"DakshBardoliwala/ALU-CLI","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/DakshBardoliwala/ALU-CLI/releases/download/v0.2.2/alu-x86_64-pc-windows-msvc.zip","sha256":"73d17cbe77427f47a7864b924c4e2585fece0835250cd7c5befb3335a7b32bc9","bins":{"alu":"alu.exe"}}}}}}

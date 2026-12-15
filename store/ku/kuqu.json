@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"ynqa/kuqu","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynqa/kuqu/releases/download/v0.1.1/kuqu-x86_64-pc-windows-msvc.zip","sha256":"26e19ed310e3c2a94077e445024874299363f85b23b97825dd49794881e39660","bins":{"kuqu":"kuqu.exe"}}}}}}

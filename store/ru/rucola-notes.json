@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"Linus-Mussmaecher/rucola","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Linus-Mussmaecher/rucola/releases/download/v0.10.0/rucola-notes-x86_64-pc-windows-msvc.zip","sha256":"4948a44846d8fc6dd6fc393482c0c7e468ee67c092d2d72e9e76eb2a41e1a941","bins":{"rucola":"rucola.exe"}}}}}}

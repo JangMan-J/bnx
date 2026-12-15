@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"Dione-b/sororewind","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Dione-b/sororewind/releases/download/v0.4.2/sororewind-x86_64-pc-windows-msvc.zip","sha256":"f72323217997ee1ed5c5c47ae4cb192b2b7a232c389e613c5e83f4406bc76809","bins":{"sororewind":"sororewind.exe"}}}}}}

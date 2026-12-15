@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"quicknode/cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/quicknode/cli/releases/download/v0.8.0/quicknode-cli-x86_64-pc-windows-msvc.zip","sha256":"660cc5ebf981ac470fdc1134b3a73f5e1a9bbe20b0932ae901818d51ef547217","bins":{"qn":"qn.exe"}}}}}}

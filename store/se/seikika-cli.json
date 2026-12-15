@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-cli-x86_64-pc-windows-msvc.zip","sha256":"0b9a5e530de59565464faa7d84b7b8643dc49d6a45089f6f5b3bea05b570563f","bins":{"seikika":"seikika.exe"}}}}}}

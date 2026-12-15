@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"junhsonjb/dotsec","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/junhsonjb/dotsec/releases/download/v0.1.0/ds-x86_64-unknown-linux-gnu.tar.gz","sha256":"22bd0cf6b35eab5bd04ea323f501a995be26878e83355ab52a4bde722bf439e4","bins":{"ds":"ds"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"monfa-red/wayland-mouse","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/monfa-red/wayland-mouse/releases/download/v0.8.1/wayland-mouse-x86_64-unknown-linux-musl.tar.gz","sha256":"3be57cf3b8bd10e5a69a006473b8c3b518a390f4a0c656a7cccf40616a530a74","bins":{"wayland-mouse":"wayland-mouse"}}}}}}

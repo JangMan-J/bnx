@@ -1,0 +1,1 @@
+{"releases":{"0.16.3":{"repository":"wcampbell0x2a/zerus","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/wcampbell0x2a/zerus/releases/download/v0.16.3/zerus-v0.16.3-x86_64-unknown-linux-musl.tar.gz","sha256":"9b15d21bb21fbf1f5718cd3a5aba4cec286787944c75ebb9529c8cfd88e940d2","bins":{"zerus":"zerus"}}}}}}

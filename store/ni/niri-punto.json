@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"qam1s/niri-punto","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/qam1s/niri-punto/releases/download/v0.4.2/niri-punto-v0.4.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"3b58af433741f2c4d138d2f6d1282ff23b81f32440df96e624e8d9182d94ff4b","bins":{"niri-punto":"niri-punto"}}}}}}

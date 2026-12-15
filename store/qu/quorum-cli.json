@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"accillion/quorum","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/accillion/quorum/releases/download/v0.5.1/quorum-cli-x86_64-pc-windows-msvc.zip","sha256":"dc55baaddbf05f4f1e736f4bad0a52f51df58a4fa73e0da6c40874e5496ec556","bins":{"quorum":"quorum.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"hougesen/opad","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hougesen/opad/releases/download/v0.1.1/opad-x86_64-pc-windows-msvc.zip","sha256":"affe974355f888b906ebdfa41815f663e9229f2840b0ecc533cf8602206d29bf","bins":{"opad":"opad.exe"}}}}}}

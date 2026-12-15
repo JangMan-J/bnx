@@ -1,0 +1,1 @@
+{"releases":{"0.2.5":{"repository":"rayclaw/rayclaw","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/rayclaw/rayclaw/releases/download/v0.2.5/rayclaw-v0.2.5-x86_64-unknown-linux-gnu.tar.gz","sha256":"664e37230828eb69ef283dfac938dba8e42a3842e5aae8311c4b56ac04cf59a3","bins":{"rayclaw":"rayclaw"}}}}}}

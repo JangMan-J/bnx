@@ -1,0 +1,1 @@
+{"releases":{"0.0.5":{"repository":"newfla/todotui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/newfla/todotui/releases/download/v0.0.5/todotui-x86_64-pc-windows-msvc.zip","sha256":"f93cc11f3a513f85fae71fc543fa52bfae295a96010dddae5cf7df8121fc5752","bins":{"todotui":"todotui.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.5.3":{"repository":"modiqo/waggle","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/modiqo/waggle/releases/download/v0.5.3/waggle-tmux-x86_64-pc-windows-msvc.zip","sha256":"8543f50287a189b01f4889a81daa62d3c27c6dec4cff07111c8068933ff50ee7","bins":{"waggle-tmux":"waggle-tmux.exe"}}}}}}

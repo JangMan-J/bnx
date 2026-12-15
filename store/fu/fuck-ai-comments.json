@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"IvanWng97/fuck-ai-comments","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/IvanWng97/fuck-ai-comments/releases/download/v0.3.1/fuck-ai-comments-x86_64-pc-windows-msvc.zip","sha256":"4d3c51ebd6551c3548ec0b3a6d38d5980da49e9c2e37e31da959a7b44e70c743","bins":{"fuck-ai-comments":"fuck-ai-comments.exe"}}}}}}

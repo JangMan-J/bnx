@@ -1,0 +1,1 @@
+{"releases":{"0.6.2":{"repository":"Desdaemon/odoo-lsp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Desdaemon/odoo-lsp/releases/download/v0.6.2/odoo-lsp-x86_64-pc-windows-msvc.zip","sha256":"dbd293c84be3cba0f91e9e03aa7cc12c56b2083fcb276fbb441458e81baeb2e2","bins":{"odoo-lsp":"odoo-lsp.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"fischeti/rdlfmt","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fischeti/rdlfmt/releases/download/v0.4.2/rdlfmt-x86_64-pc-windows-msvc.zip","sha256":"c8cf644dd72a81281a7c857978ddfeba56acfee57036aa70e228581a237172a2","bins":{"rdlfmt":"rdlfmt.exe"}}}}}}

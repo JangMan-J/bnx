@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"mattbaconz/jarsnitch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mattbaconz/jarsnitch/releases/download/v0.5.0/jarsnitch-x86_64-pc-windows-msvc.zip","sha256":"8e2e4897af2fa829242b6efdca15faffff00157a80a7a3d2fdad8ef116ba7b5e","bins":{"jarsnitch":"jarsnitch.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"TiaoFeng/ohmyXJTU","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TiaoFeng/ohmyXJTU/releases/download/v0.6.0/ohmyXJTU-x86_64-pc-windows-msvc.zip","sha256":"6c9cf17342cfa51f5764fa2610a2a0253e5dba0839eb9a41741ea656f6b31915","bins":{"ohmyXJTU":"ohmyXJTU.exe"}}}}}}

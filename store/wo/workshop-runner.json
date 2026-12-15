@@ -1,0 +1,1 @@
+{"releases":{"0.2.5":{"repository":"mainmatter/rust-workshop-runner","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mainmatter/rust-workshop-runner/releases/download/v0.2.5/workshop-runner-x86_64-pc-windows-msvc.zip","sha256":"c60cbbe717edb8c35a0a8fdc3f927fa4c78ae63f7d2179d042272500c7cfa22b","bins":{"wr":"wr.exe"}}}}}}

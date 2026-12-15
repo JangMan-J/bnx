@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"LucasAmion/wizlight-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LucasAmion/wizlight-rs/releases/download/v0.1.1/wizlight-x86_64-pc-windows-msvc.zip","sha256":"90f3adc62ff2200c7a714aff416f6a861a6c34fb1fc47a95283f16ab86dc3111","bins":{"wizlight":"wizlight.exe"}}}}}}

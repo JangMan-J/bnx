@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"Systemscape/argon2-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Systemscape/argon2-cli/releases/download/v0.2.1/argon2-cli-x86_64-pc-windows-msvc.zip","sha256":"5face87f9f595976caefe3211e6e827ba2d8017b0e3c06566ea6adeb6326f56d","bins":{"argon2-cli":"argon2-cli.exe"}}}}}}

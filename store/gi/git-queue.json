@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"freshtonic/git-queue","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/freshtonic/git-queue/releases/download/v0.1.3/git-queue-x86_64-pc-windows-msvc.zip","sha256":"c48692321afede87d99f3a1c95bc56e3482fca025bf85ea9ddcbf36b9ccde833","bins":{"git-queue":"git-queue.exe"}}}}}}

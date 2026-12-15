@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"fbiba/rustunes","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/fbiba/rustunes/releases/download/v0.4.0/rustunes-0.4.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"b6e4b4ea6c001dc750b3b0ea56d7163460209f58740377fe97a7c9b825d3859a","bins":{"rustunes":"rustunes-0.4.0-x86_64-unknown-linux-gnu/rustunes"}}}}}}

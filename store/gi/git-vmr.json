@@ -1,0 +1,1 @@
+{"releases":{"0.12.0":{"repository":"eugencowie/git-vmr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/eugencowie/git-vmr/releases/download/v0.12.0/git-vmr-x86_64-pc-windows-msvc.zip","sha256":"5a021a22be896eeb385696479314f31c99e7f79e8817189fe13365c0372661f9","bins":{"git-vmr":"git-vmr.exe"}}}}}}

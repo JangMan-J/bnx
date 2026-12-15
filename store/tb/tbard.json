@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"abelland-lgtm/tbard","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/abelland-lgtm/tbard/releases/download/v0.1.0/tbard-x86_64-pc-windows-msvc.zip","sha256":"3403ed5f8b886004b456ba4b89dd1fddc8dbd2327d1b569f8d62a8202e3d0c9b","bins":{"tbard":"tbard.exe"}}}}}}

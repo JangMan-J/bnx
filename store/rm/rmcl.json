@@ -1,0 +1,1 @@
+{"releases":{"0.6.4":{"repository":"objz/rmcl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/objz/rmcl/releases/download/v0.6.4/rmcl-x86_64-pc-windows-msvc.zip","sha256":"ffa0fee51eda5a227c175c97de4fe530daeac8fd4375955f30e09e1b9f9ccc12","bins":{"rmcl":"rmcl.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"unkcpz/rsdos","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/unkcpz/rsdos/releases/download/v0.2.0/rsdos-x86_64-pc-windows-msvc.zip","sha256":"ae62d751a762f8d7c225d87b8818b997e537423dde8a4de1a76c4fa2ce5477e7","bins":{"rsdos":"rsdos.exe"}}}}}}

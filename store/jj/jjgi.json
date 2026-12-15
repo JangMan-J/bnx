@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"shihanng/jjgi","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shihanng/jjgi/releases/download/v0.4.0/jjgi-x86_64-pc-windows-msvc.zip","sha256":"dd9507c7fdd7339f2d8c97e8b79ef661b07cdf76d1ce609c6dcf04e80add1ca3","bins":{"jjgi":"jjgi.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"paperfoot/elicit-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/paperfoot/elicit-cli/releases/download/v0.1.0/elicit-cli-x86_64-pc-windows-msvc.zip","sha256":"93d8beb92afec338b5da23c1efe463486a006453506da22e1003ead36ded5a70","bins":{"elicit":"elicit.exe"}}}}}}

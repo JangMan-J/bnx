@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"rikshot/rsdirstat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rikshot/rsdirstat/releases/download/v0.2.0/rsdirstat-x86_64-pc-windows-msvc.zip","sha256":"ed8a38e0ecdce3b6e0ca4bf688b59992b41b9713945eb4f8e0752d49028354df","bins":{"rsdirstat":"rsdirstat.exe","rsdirstat-cli":"rsdirstat-cli.exe"}}}}}}

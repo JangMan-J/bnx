@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"biteablepet/cargo-clicker","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/biteablepet/cargo-clicker/releases/download/v0.1.3/cargo-clicker-x86_64-pc-windows-msvc.zip","sha256":"25d4c2b350f65719d755548fe2f4e2973243b0cfa9b67ce6f8f6f813966ff8bf","bins":{"cargo-clicker":"cargo-clicker.exe"}}}}}}

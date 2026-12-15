@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"56quarters/nws_exporter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/56quarters/nws_exporter/releases/download/v0.5.1/nws_exporter-x86_64-pc-windows-msvc.zip","sha256":"8de294c38cf2f88f1c6c9bed2d07b844219310ccc601820991eeed151815c0fe","bins":{"nws_exporter":"nws_exporter.exe"}}}}}}

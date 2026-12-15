@@ -1,0 +1,1 @@
+{"releases":{"0.3.7":{"repository":"Wangnov/codex-threadripper","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Wangnov/codex-threadripper/releases/download/v0.3.7/codex-threadripper-x86_64-pc-windows-msvc.zip","sha256":"68e28ca7d8d889ed98a1e58e6c69a194b2c709873abc42f242c38485cdedd52b","bins":{"codex-threadripper":"codex-threadripper.exe"}}}}}}

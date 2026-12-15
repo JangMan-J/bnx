@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"astromechza/nuprompt","targets":{"aarch64-apple-darwin":{"url":"https://github.com/astromechza/nuprompt/releases/download/0.6.0/nuprompt-0.6.0-aarch64-apple-darwin.tar.gz","sha256":"0b4305a801ba5eef20d4a8b759221eda70a48f1d046caae84cb117137a1fbba8","bins":{"nuprompt":"nuprompt"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.8":{"repository":"undox-rs/undox","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/undox-rs/undox/releases/download/v0.1.8/undox-x86_64-pc-windows-msvc.zip","sha256":"7888d632d52b8ccdb5b909bc12d730b6f1fbdd651f1badd676846d75c1d24e98","bins":{"undox":"undox.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"rhemab/char","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rhemab/char/releases/download/v0.2.0/char-x86_64-pc-windows-msvc.zip","sha256":"26e43240f5f78f8f71d1f7b81088fbdc75844ffbdc98d5ffcd90457adc58691a","bins":{"char":"char.exe"}}}}}}

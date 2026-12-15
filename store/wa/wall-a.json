@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"declanvk/wall-a","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/declanvk/wall-a/releases/download/v0.1.2/wall-a-x86_64-pc-windows-msvc.zip","sha256":"0bbbedd1b62433ebf21fc26d39245af2e3bf02010964d6d44b69ceac20556e17","bins":{"wall-a":"wall-a.exe"}}}}}}

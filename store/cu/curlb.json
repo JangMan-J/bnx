@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"gabjauf/curlb","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gabjauf/curlb/releases/download/v0.1.0/curlb-x86_64-pc-windows-msvc.zip","sha256":"8006c622560dd3eebadb34e3c84b52e30210d743d0fdb44476f2cd06433cc1d7","bins":{"curlb":"curlb.exe"}}}}}}

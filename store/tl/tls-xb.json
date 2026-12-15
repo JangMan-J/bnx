@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"hey2022/tls-xb","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hey2022/tls-xb/releases/download/v0.4.1/tls-xb-x86_64-pc-windows-msvc.zip","sha256":"7dd27d23697db4c4bc9b095bf2d37f07b8fa4ee40b77fe5f9837d16a76bc753d","bins":{"tls-xb":"tls-xb.exe"}}}}}}

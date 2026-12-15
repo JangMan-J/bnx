@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"rcantore/typebar","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rcantore/typebar/releases/download/v0.4.2/typebar-x86_64-pc-windows-msvc.zip","sha256":"0fc5c6696591e7d7ed4e7f7e181dc6b705bd40ba9474876b1323b564af41e1f7","bins":{"typebar":"typebar.exe"}}}}}}

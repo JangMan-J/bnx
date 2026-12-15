@@ -1,0 +1,1 @@
+{"releases":{"0.1.33":{"repository":"withakay/ito","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/withakay/ito/releases/download/v0.1.33/ito-cli-x86_64-pc-windows-msvc.zip","sha256":"471b198cb9a413c1771b44663e0c3bafcda3a063805c1876f82c7a724851b6da","bins":{"ito":"ito.exe"}}}}}}

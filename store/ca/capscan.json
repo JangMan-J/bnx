@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"poglesbyg/capscan","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/poglesbyg/capscan/releases/download/v0.4.0/capscan-x86_64-pc-windows-msvc.zip","sha256":"62b429ff9e1c5e2876b30466f7957b250acbf9d0aee5a18cf0b31410a0df03af","bins":{"cargo-capscan":"cargo-capscan.exe"}}}}}}

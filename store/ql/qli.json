@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"QLangstaff/qli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/QLangstaff/qli/releases/download/v0.3.0/qli-x86_64-pc-windows-msvc.zip","sha256":"fef1a04c0e69ee94c41fb19bdb3499ec16e3946c6ee6c2cd586ccf8d57308501","bins":{"qli":"qli.exe"}}}}}}

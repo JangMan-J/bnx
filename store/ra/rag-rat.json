@@ -1,0 +1,1 @@
+{"releases":{"0.24.1":{"repository":"cq27-dev/rag-rat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cq27-dev/rag-rat/releases/download/v0.24.1/rag-rat-x86_64-pc-windows-msvc.zip","sha256":"5de862ace4768ecb500c5e652862fe02fa561a2d51144a3a51ce2960fa5b8fe0","bins":{"rag-rat":"rag-rat.exe"}}}}}}

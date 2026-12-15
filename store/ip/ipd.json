@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"z0horizon/ip-discovery","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/z0horizon/ip-discovery/releases/download/v0.5.1/ipd-x86_64-pc-windows-msvc.zip","sha256":"a8dc005f3b0ae3a6e2ee836b0af1b2e05dfb9a42c56326d773b393a2a355fcc5","bins":{"ipd":"ipd.exe"}}}}}}

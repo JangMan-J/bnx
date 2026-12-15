@@ -1,0 +1,1 @@
+{"releases":{"0.2.91":{"repository":"valeratrades/codestyle","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/valeratrades/codestyle/releases/download/v0.2.91/codestyle-x86_64-unknown-linux-gnu.tar.gz","sha256":"424680c504da9c4a159bb2667bdba2d141bd8ad6307d0ec9418f6e32b06fa68d","bins":{"codestyle":"codestyle"}}}}}}

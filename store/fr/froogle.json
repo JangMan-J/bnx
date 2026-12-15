@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"tripabhi/froogle","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tripabhi/froogle/releases/download/v0.4.2/froogle-x86_64-pc-windows-msvc.zip","sha256":"c2f61462ee03f61adf32add1961331a7736c8ed67190ca31185e40810b337b3e","bins":{"froogle":"froogle.exe"}}}}}}

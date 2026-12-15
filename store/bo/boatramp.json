@@ -1,0 +1,1 @@
+{"releases":{"0.77.3":{"repository":"BoatRamp/BoatRamp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/BoatRamp/BoatRamp/releases/download/v0.77.3/boatramp-x86_64-pc-windows-msvc.zip","sha256":"983c5768eaf03a068bcf623f9c6603e9ffe0e6f2d05b4bb422308b63f902c443","bins":{"boatramp":"boatramp-x86_64-pc-windows-msvc/boatramp.exe"}}}}}}

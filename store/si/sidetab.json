@@ -1,0 +1,1 @@
+{"releases":{"0.2.4":{"repository":"igaurab/sidetab","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/igaurab/sidetab/releases/download/v0.2.4/sidetab-0.2.4-x86_64-unknown-linux-gnu.tar.gz","sha256":"090a12590a740a02e6c00d3b820240ca3842a24a9d3f317a836004fdacec9651","bins":{"sidetab":"./sidetab"}}}}}}

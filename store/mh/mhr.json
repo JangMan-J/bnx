@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"chairulakmal/markdown-hot-reload","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/chairulakmal/markdown-hot-reload/releases/download/v0.2.1/mhr-0.2.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"f2ce9b614a175f6ace80255ccdbc5e1291a12dc745b1d92abfd981c5004fbfee","bins":{"mhr":"mhr-0.2.1-x86_64-unknown-linux-gnu/mhr"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"yoshiakist/specre","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yoshiakist/specre/releases/download/v0.5.0/specre-x86_64-pc-windows-msvc.zip","sha256":"fcd185c76a2ac1ccc24d6ad7fffbdf824bfdbfe5f4f5ec9c4ae39acc22dc6484","bins":{"specre":"specre.exe"}}}}}}

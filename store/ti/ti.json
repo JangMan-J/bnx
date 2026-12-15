@@ -1,0 +1,1 @@
+{"releases":{"1.7.0":{"repository":"eRgo35/ti","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/eRgo35/ti/releases/download/v1.7.0/ti-x86_64-pc-windows-msvc.zip","sha256":"43707cadf63fd3ee7f22577dd8377e357b6b922316e3099d824cbef848711d4c","bins":{"ti":"ti.exe"}}}}}}

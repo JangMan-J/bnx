@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"orhun/ratty","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/orhun/ratty/releases/download/v0.6.0/ratty-x86_64-pc-windows-msvc.zip","sha256":"d881d8dcbf8a758ba85f38bc600c7b3911d491e69d4b3e49843ed1536aeb45ed","bins":{"ratty":"ratty.exe","ratty-mcp":"ratty-mcp.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.63.0":{"repository":"TheZacillac/seer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TheZacillac/seer/releases/download/v0.63.0/seer-cli-x86_64-pc-windows-msvc.zip","sha256":"772f8b25179dec729841c42841301682cbcc829aedbe6bd9414c7850e3164253","bins":{"seer":"seer.exe"}}}}}}

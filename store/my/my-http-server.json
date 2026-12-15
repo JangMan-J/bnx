@@ -1,0 +1,1 @@
+{"releases":{"4.2.9":{"repository":"Paul-16098/my-http-server","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Paul-16098/my-http-server/releases/download/v4.2.9/my-http-server-x86_64-pc-windows-msvc.zip","sha256":"d2b86bbd78f317606554784ace4b867bdeb4dd8ca3c0dfa552bca6b6a5137604","bins":{"my-http-server":"my-http-server.exe"}}}}}}

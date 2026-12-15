@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"Gankra/cargo-mommy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Gankra/cargo-mommy/releases/download/v0.3.1/cargo-mommy-x86_64-pc-windows-msvc.zip","sha256":"74c05aac68f6837c99557841e4cc7ddcbcb1ac835e41d1559e81e6c74bf99057","bins":{"cargo-mommy":"cargo-mommy.exe"}}}}}}

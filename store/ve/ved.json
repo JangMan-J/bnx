@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"excelano/ved","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/ved/releases/download/v0.4.1/ved-x86_64-pc-windows-msvc.zip","sha256":"44c7a5f01fda4968e5341f23aa639992e1dc98506ce3018659434ec978d29fbb","bins":{"ved":"ved.exe"}}}}}}

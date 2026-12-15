@@ -1,0 +1,1 @@
+{"releases":{"0.2.18":{"repository":"Jabberwocky238/riscvc","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Jabberwocky238/riscvc/releases/download/v0.2.18/riscvc-0.2.18-x86_64-unknown-linux-gnu.tar.gz","sha256":"caea38498e35fda7b94e59ce3db72c26d27fec9e15a04fcf41628c2191ec6e6c","bins":{"riscvc":"riscvc"}}}}}}

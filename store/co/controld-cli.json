@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"joaodrp/controld-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/joaodrp/controld-cli/releases/download/v0.4.2/controld-cli-x86_64-pc-windows-msvc.zip","sha256":"89f1219c687f43f0aa40fe9f29019c1e6de728acbb1ee5006c310c60d348d7bd","bins":{"cdctl":"cdctl.exe"}}}}}}

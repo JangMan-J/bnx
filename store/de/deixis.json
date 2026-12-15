@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"jolars/deixis","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jolars/deixis/releases/download/v0.2.2/deixis-x86_64-pc-windows-msvc.zip","sha256":"8968d2e66fd12f94dc5945a4916447f49e10b7b23093a85029e0b0d2dbc7ef88","bins":{"deixis":"deixis.exe"}}}}}}

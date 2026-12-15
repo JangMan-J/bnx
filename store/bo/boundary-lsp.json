@@ -1,0 +1,1 @@
+{"releases":{"0.27.0":{"repository":"rebelopsio/boundary","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rebelopsio/boundary/releases/download/v0.27.0/boundary-lsp-x86_64-pc-windows-msvc.zip","sha256":"e6dba77d17f4140e54f9ae358b66bb4cfec24e7344e1b35df810be13a4b9e5cc","bins":{"boundary-lsp":"boundary-lsp.exe"}}}}}}

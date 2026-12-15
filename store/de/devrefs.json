@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"Blankeos/devrefs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Blankeos/devrefs/releases/download/v0.0.2/devrefs-x86_64-pc-windows-msvc.zip","sha256":"a490f0bb71cb28980c46b2963c2a3922573c3cf4b9fde883ba95c22e1dc95697","bins":{"devrefs":"devrefs.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"InkyQuill/sel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/InkyQuill/sel/releases/download/v0.3.0/sel-rs-x86_64-pc-windows-msvc.zip","sha256":"3603985e4105247d8263109877a19d86770150142cce241fa6dc168f6a31f005","bins":{"sel":"sel.exe"}}}}}}

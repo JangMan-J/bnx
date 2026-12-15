@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"meyverick/foreverdb-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/meyverick/foreverdb-mcp/releases/download/v0.1.3/foreverdb-mcp-x86_64-pc-windows-msvc.zip","sha256":"4d6f9cd46d65b4a5592052d1dd1f9c56e33053e6a5a58fb21e35575717045c7f","bins":{"foreverdb":"foreverdb-mcp-x86_64-pc-windows-msvc/foreverdb.exe"}}}}}}

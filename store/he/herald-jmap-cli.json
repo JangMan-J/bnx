@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"BernhardRode/herald","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/BernhardRode/herald/releases/download/v0.4.0/herald-jmap-cli-x86_64-pc-windows-msvc.zip","sha256":"2ad2ffe7fd7f8ce341d06ee2625da0178dfead9234aa7e1710088cc8e790a618","bins":{"herald":"herald.exe"}}}}}}

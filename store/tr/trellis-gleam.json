@@ -1,0 +1,1 @@
+{"releases":{"1.8.2":{"repository":"tylerbutler/trellis","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tylerbutler/trellis/releases/download/v1.8.2/trellis-gleam-x86_64-pc-windows-msvc.zip","sha256":"ec198715e1ffe247cbfbe843712e134e2a9a94fa3c8f3bef2902794c154c6138","bins":{"trellis":"trellis.exe"}}}}}}

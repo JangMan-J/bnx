@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"guitaripod/recview","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/guitaripod/recview/releases/download/0.3.0/recview-x86_64-unknown-linux-gnu.tar.gz","sha256":"60897ea41dd3902f1b8cd2015cd45df294835fed521eec99a797d436f51aab95","bins":{"recview":"recview"}}}}}}

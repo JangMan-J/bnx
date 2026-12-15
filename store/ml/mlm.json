@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"magikmw/mlm-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/magikmw/mlm-cli/releases/download/v0.6.1/mlm-x86_64-pc-windows-msvc.zip","sha256":"dc61cc7997d2dea7e76b5209f63049140dba41a6713d08b31b9723375e325e0b","bins":{"mlm":"mlm.exe"}}}}}}

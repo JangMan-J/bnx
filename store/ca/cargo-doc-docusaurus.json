@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"Hyperting/cargo-doc-docusaurus","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Hyperting/cargo-doc-docusaurus/releases/download/v0.1.1/cargo-doc-docusaurus-x86_64-pc-windows-msvc.zip","sha256":"bb7a1b5c091b434c0c46536ea69c9a825975fbbf186f0cfec473acca354e9399","bins":{"cargo-doc-docusaurus":"cargo-doc-docusaurus.exe"}}}}}}

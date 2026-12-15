@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"whosdrix/lockdot","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/whosdrix/lockdot/releases/download/v0.1.0/lockdot-x86_64-pc-windows-msvc.zip","sha256":"e916b70ce21e3ebabc9c7de87234edf878adc3c5aea17253c536154c45669e94","bins":{"lockdot":"lockdot.exe"}}}}}}

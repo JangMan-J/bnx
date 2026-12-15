@@ -1,0 +1,1 @@
+{"releases":{"1.1.0":{"repository":"unaimeds/monkeyfetch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/unaimeds/monkeyfetch/releases/download/v1.1.0/monkeyfetch-x86_64-pc-windows-msvc.zip","sha256":"30f231a63b6815eeefa86459abdb8fd8e08c2ab3380f1d002b6ac89565ae90c4","bins":{"monkeyfetch":"monkeyfetch.exe"}}}}}}

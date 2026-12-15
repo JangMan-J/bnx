@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"logitsolutionsai/recordchaos","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/logitsolutionsai/recordchaos/releases/download/v0.1.0/recordchaos-x86_64-pc-windows-msvc.zip","sha256":"d4646b0c3a278b71f8f167e5a1696b5d258c52dd96ccc72bd23f03c334779756","bins":{"recordchaos":"recordchaos.exe"}}}}}}

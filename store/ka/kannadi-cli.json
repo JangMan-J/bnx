@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"openkannada/kannadi","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/openkannada/kannadi/releases/download/v0.2.0/kannadi-cli-x86_64-pc-windows-msvc.zip","sha256":"9b790ac3748f4617ff75b38eda6d4c655e350e1692758b52ff5b1985fa6490ab","bins":{"kannadi":"kannadi.exe"}}}}}}

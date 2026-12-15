@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"abhiksark/smtop","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/abhiksark/smtop/releases/download/v0.1.0/smtop-v0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"f59aacc37729656f783cbac3edef90e55a28e518b720f7244c73ca9acc18fa81","bins":{"smtop":"smtop-v0.1.0-x86_64-unknown-linux-gnu/smtop"}}}}}}

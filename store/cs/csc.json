@@ -1,0 +1,1 @@
+{"releases":{"0.1.9":{"repository":"zahash/csc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zahash/csc/releases/download/v0.1.9/csc-x86_64-pc-windows-msvc.zip","sha256":"7716394d0173b7cbba5dd1ab12ba2e286145dc2189b293bec31aece872f196a0","bins":{"csc":"csc.exe"}}}}}}

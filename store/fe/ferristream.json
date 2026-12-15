@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"van-sprundel/ferristream","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/van-sprundel/ferristream/releases/download/v0.1.0/ferristream-x86_64-pc-windows-msvc.zip","sha256":"045f02afdf85af913c0a73ba5d0ab8b8caf0809cd8a5fba941ab738a3649fc97","bins":{"ferristream":"ferristream.exe"}}}}}}

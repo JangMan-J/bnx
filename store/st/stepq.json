@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"jchultarsky/stepq","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jchultarsky/stepq/releases/download/v0.6.0/stepq-x86_64-pc-windows-msvc.zip","sha256":"695e80d9336ca07b9292c28a9c2d7fba6a0afc26ee9fe2b489176d6ed2633f9d","bins":{"stepq":"stepq.exe"}}}}}}

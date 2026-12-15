@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"06chaynes/3dm-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/06chaynes/3dm-rs/releases/download/v0.2.0/xml-3dm-cli-x86_64-pc-windows-msvc.zip","sha256":"bd941bff042a83cda7ae6cfb7daad65d894923d7cde40010cf0c3fd7c9962f93","bins":{"tdm":"tdm.exe"}}}}}}

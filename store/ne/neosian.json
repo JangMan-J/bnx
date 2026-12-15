@@ -1,0 +1,1 @@
+{"releases":{"3.0.4":{"repository":"mausa-ai/neosian","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mausa-ai/neosian/releases/download/v3.0.4/neosian-x86_64-pc-windows-msvc.zip","sha256":"e068b372e12b96adc5854cc8a652e8e1785ce950dab807abc568f4976220c0b4","bins":{"neosian":"neosian.exe"}}}}}}

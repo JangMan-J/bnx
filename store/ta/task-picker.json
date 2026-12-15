@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"thomaskrause/task-picker","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/thomaskrause/task-picker/releases/download/v0.6.0/task-picker-x86_64-pc-windows-msvc.zip","sha256":"5b29f2ebce743da54136b560935848d7350ca84d36a4f4daa54866272b6ba0cd","bins":{"taskpicker":"taskpicker.exe"}}}}}}

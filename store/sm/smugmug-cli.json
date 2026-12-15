@@ -1,0 +1,1 @@
+{"releases":{"0.6.4":{"repository":"jhofker/smugmug-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jhofker/smugmug-cli/releases/download/0.6.4/smugmug-cli-x86_64-pc-windows-msvc.zip","sha256":"30a461769fb3a9685fe5a7d0c740e8078c803a1fa7b6fcd3bd587f6bb0022482","bins":{"sm":"sm.exe"}}}}}}

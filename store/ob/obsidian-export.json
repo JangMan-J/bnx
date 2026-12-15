@@ -1,0 +1,1 @@
+{"releases":{"25.3.0":{"repository":"zoni/obsidian-export","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zoni/obsidian-export/releases/download/v25.3.0/obsidian-export-x86_64-pc-windows-msvc.zip","sha256":"aec115113f450dd1ea23a51b1f61e43a77c7700a4bb71d4926ba173c34ec7b60","bins":{"obsidian-export":"obsidian-export.exe"}}}}}}

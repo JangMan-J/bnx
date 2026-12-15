@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"arclabs561/pkgrank","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/arclabs561/pkgrank/releases/download/v0.5.1/pkgrank-x86_64-pc-windows-msvc.zip","sha256":"0db1b6c52d49a21d221c87457594c5437a0d3f0e476018db4ba67cd4e36d959e","bins":{"pkgrank":"pkgrank.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.10.3":{"repository":"reciperium/recipe-lang","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/reciperium/recipe-lang/releases/download/v0.10.3/recp-x86_64-pc-windows-msvc.zip","sha256":"119d87f34c3507d1bd2462e1060b1bc0bafc6fcb3222ea7faac99490e8bfb92c","bins":{"recp":"recp.exe"}}}}}}

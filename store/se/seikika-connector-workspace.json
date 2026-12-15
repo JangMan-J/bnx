@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-workspace-x86_64-pc-windows-msvc.zip","sha256":"14357b9184c6e9c1a17921eaa2989f292c44e8c7fa20d02aadc7c52c9ea0dc5e","bins":{"seikika-connector-workspace":"seikika-connector-workspace.exe"}}}}}}

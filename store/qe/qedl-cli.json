@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"baiyao105/qedl-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/baiyao105/qedl-rs/releases/download/v0.2.3/qedl-v0.2.3-x86_64-pc-windows-msvc.zip","sha256":"038217540f60fe1b5b005af613897ad99fbf2501c3b4f69e3328d07e0309c2c4","bins":{"qedl":"qedl-v0.2.3-x86_64-pc-windows-msvc/qedl.exe"}}}}}}

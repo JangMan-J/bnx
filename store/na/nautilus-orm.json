@@ -1,0 +1,1 @@
+{"releases":{"2.1.0":{"repository":"nautilus-env/nautilus","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nautilus-env/nautilus/releases/download/v2.1.0/nautilus-orm-x86_64-pc-windows-msvc.zip","sha256":"309e55523941b02001146b219223f01a1d1c2baa1cd6a8b56d539902e8e71c4b","bins":{"nautilus":"nautilus.exe"}}}}}}

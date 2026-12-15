@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"abey79/vsvg","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/abey79/vsvg/releases/download/v0.5.0/msvg-x86_64-pc-windows-msvc.zip","sha256":"6d3eef87d77e94065d304b8e5e2fd0328f196dc9219a4a494c2afa9a5db3f96a","bins":{"msvg":"msvg.exe"}}}}}}

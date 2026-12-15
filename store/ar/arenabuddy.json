@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"gazure/arenabuddy","targets":{"aarch64-apple-darwin":{"url":"https://github.com/gazure/arenabuddy/releases/download/v0.5.1/arenabuddy-v0.5.1-aarch64-apple-darwin.zip","sha256":"481dc4879f8297d4d79aa27269b89d6d0d9694ca16fb271a6ac1b4e466fa9f11","bins":{"arenabuddy":"Arenabuddy.app/Contents/MacOS/arenabuddy"}}}}}}

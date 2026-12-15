@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"56quarters/mkey_exporter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/56quarters/mkey_exporter/releases/download/v0.1.2/mkey_exporter-x86_64-pc-windows-msvc.zip","sha256":"bba6edaa920c01e1d24d4931dfee7b2951da824232b7594776903720264ff330","bins":{"mkey_exporter":"mkey_exporter.exe"}}}}}}

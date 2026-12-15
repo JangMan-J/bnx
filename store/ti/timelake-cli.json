@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"polythings/timelake","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/polythings/timelake/releases/download/v0.7.0/timelake-cli-x86_64-pc-windows-msvc.zip","sha256":"256747ee65226f686e4d7feb0f8942de02240d758d46168afe0387a479d8dc4e","bins":{"timelake":"timelake.exe"}}}}}}

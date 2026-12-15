@@ -1,0 +1,1 @@
+{"releases":{"0.0.8":{"repository":"umi-eng/cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/umi-eng/cli/releases/download/0.0.8/umi-x86_64-pc-windows-msvc.zip","sha256":"2d5b7b9337bbfad1e9bc49757614d29c12425f893b36c0db29972e512fd06802","bins":{"umi":"umi.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"Cookiekira/ns2pro-bridge","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Cookiekira/ns2pro-bridge/releases/download/v0.4.1/ns2pro-bridge-x86_64-pc-windows-msvc.zip","sha256":"4161f5006bbca66b76b1a292928bb153fd5e68f73432292f57cf11cd21f44016","bins":{"ns2pro-bridge":"ns2pro-bridge.exe"}}}}}}

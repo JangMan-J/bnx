@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"paperfoot/stylometry-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/paperfoot/stylometry-cli/releases/download/v0.5.1/stylometry-cli-x86_64-pc-windows-msvc.zip","sha256":"c61eee6e0edf23b1cb26dd994f85660795b014c1fc6ddf2c9a198991aae820f4","bins":{"stylometry":"stylometry.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.10.5":{"repository":"RandomStudio/tether-egui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/RandomStudio/tether-egui/releases/download/v0.10.5/tether-egui-x86_64-pc-windows-msvc.zip","sha256":"462925fed79b30348ccc12918fa729de33b4673922b98363d9cee1316e20ed39","bins":{"tether-egui":"tether-egui.exe"}}}}}}

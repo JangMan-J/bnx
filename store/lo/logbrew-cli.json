@@ -1,0 +1,1 @@
+{"releases":{"0.1.100":{"repository":"LogBrewCo/cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LogBrewCo/cli/releases/download/v0.1.100/logbrew-cli-x86_64-pc-windows-msvc.zip","sha256":"b5a2187fe4f32c6ff28d7660ac38786e626c93c43ff236efa64f5f6fba4a1925","bins":{"logbrew":"logbrew.exe"}}}}}}

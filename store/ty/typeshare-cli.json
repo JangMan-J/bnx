@@ -1,0 +1,1 @@
+{"releases":{"1.13.4":{"repository":"1Password/typeshare","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/1Password/typeshare/releases/download/v1.13.4/typeshare-cli-v1.13.4-x86_64-pc-windows-msvc.zip","sha256":"3978ab786848f045087ddc9b20cca427ff236f004e464b4764490cc242314bb6","bins":{"typeshare":"typeshare.exe"}}}}}}

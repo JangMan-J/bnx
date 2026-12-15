@@ -1,0 +1,1 @@
+{"releases":{"0.9.1":{"repository":"zhangyee/fastpaper-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zhangyee/fastpaper-cli/releases/download/v0.9.1/fastpaper-cli-x86_64-pc-windows-msvc.zip","sha256":"0407a3016d5d61e3b06b41ce5f5edfa11e83e8c9a8fe2d7373b40283b2a77886","bins":{"fastpaper":"fastpaper.exe"}}}}}}

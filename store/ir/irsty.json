@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"gawbul/irsty","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gawbul/irsty/releases/download/v0.1.0/irsty-x86_64-pc-windows-msvc.zip","sha256":"69a5e1ab061bf6ea4ba6db22ca260e6aacbb7a98e1844cc9e136db18d252ec46","bins":{"irsty":"irsty.exe"}}}}}}

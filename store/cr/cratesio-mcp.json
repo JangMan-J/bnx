@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"joshrotenberg/cratesio-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/joshrotenberg/cratesio-mcp/releases/download/v0.7.0/cratesio-mcp-x86_64-pc-windows-msvc.zip","sha256":"3e6466888c23ae72592811d5a54f2769d90fde08635a497d487306e419dbc04c","bins":{"cratesio-mcp":"cratesio-mcp.exe"}}}}}}

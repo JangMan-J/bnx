@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"Endi1/fabrica","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Endi1/fabrica/releases/download/v0.1.3/fabrica-cli-x86_64-pc-windows-msvc.zip","sha256":"ba1de5de0b13deb52a8761eb7fd573dd6494e931b83f9c5bb3459a32c73598ce","bins":{"fabrica":"fabrica.exe"}}}}}}

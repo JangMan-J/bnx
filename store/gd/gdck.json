@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"eth0net/gdck","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/eth0net/gdck/releases/download/v0.8.0/gdck-x86_64-pc-windows-msvc.zip","sha256":"ee968ccfda634ad5a756dcf964478eeb293f492ed30f79bc720912a4e4637aa7","bins":{"gdck":"gdck.exe"}}}}}}

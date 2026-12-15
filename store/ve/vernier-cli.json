@@ -1,0 +1,1 @@
+{"releases":{"0.6.2":{"repository":"NoeFontana/vernier","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/NoeFontana/vernier/releases/download/v0.6.2/vernier-cli-x86_64-pc-windows-msvc.zip","sha256":"f467a0abac9558a42870220472459ed4e0484f2fb45ceb35ffb67d1230ba12f9","bins":{"vernier":"vernier.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"sanayasfp/stack","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sanayasfp/stack/releases/download/v0.2.2/stackenv-x86_64-pc-windows-msvc.zip","sha256":"dc8c63379878165a3a7b188855b59eff144e60a15cc63c2a11386e3d058eb536","bins":{"stack":"stack.exe"}}}}}}

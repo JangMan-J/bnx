@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"patrickomatic/qmk2zmk","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/patrickomatic/qmk2zmk/releases/download/v0.5.0/qmk2zmk-x86_64-pc-windows-msvc.zip","sha256":"cbd46ffd2ec798d143f12438c880d75a7bb4e90be876a3c7ee6cb5c3483e35f6","bins":{"qmk2zmk":"qmk2zmk.exe","zmk2qmk":"zmk2qmk.exe"}}}}}}

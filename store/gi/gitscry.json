@@ -1,0 +1,1 @@
+{"releases":{"0.14.0":{"repository":"WodenJay/GitScry","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/WodenJay/GitScry/releases/download/v0.14.0/gitscry-x86_64-pc-windows-msvc.zip","sha256":"1ddd734010bdf503216e85345543889555911c22607fa31eea32c2426ad2bbdf","bins":{"gitscry":"gitscry.exe"}}}}}}

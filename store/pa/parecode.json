@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"PartTimer1996/parecode","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/PartTimer1996/parecode/releases/download/v0.1.1/parecode-x86_64-pc-windows-msvc.zip","sha256":"d66d91c66b6e56b1c2786c6c349d23b609675685d9c049ab0bfc318f57b34b07","bins":{"parecode":"parecode.exe"}}}}}}

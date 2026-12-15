@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"boorboor/gremlh","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/boorboor/gremlh/releases/download/v0.3.0/gremlh-x86_64-pc-windows-msvc.zip","sha256":"19fc3a106cd69a53ffa48e8dbf6743d9f3d68606fae4c3766103e9c1106472e6","bins":{"gremlh":"gremlh.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"rodeokevin/tnhl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rodeokevin/tnhl/releases/download/v0.1.0/tnhl-x86_64-pc-windows-msvc.zip","sha256":"29dec5692bae65d1f1eeab04f50fc4facbcd0122caae56b09c3e0f95a89db0f0","bins":{"tnhl":"tnhl.exe"}}}}}}

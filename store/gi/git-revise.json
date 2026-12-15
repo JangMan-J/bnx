@@ -1,0 +1,1 @@
+{"releases":{"0.1.8":{"repository":"VainJoker/revise","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/VainJoker/revise/releases/download/v0.1.8/git-revise-x86_64-pc-windows-msvc.zip","sha256":"cd99c775dcb4632843d74cd1bcbae929c1f603ff57adeda180f917298f3ccc5c","bins":{"git-revise":"git-revise.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"TanvirAnjumApurbo/skiagram","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TanvirAnjumApurbo/skiagram/releases/download/v0.2.0/skiagram-x86_64-pc-windows-msvc.zip","sha256":"88c4c109eaf4e63692120b1c942cc74d9ff0aa700355c6128f479f99a80cfe71","bins":{"skiagram":"skiagram.exe"}}}}}}

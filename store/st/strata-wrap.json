@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"lindestad/strata-wrap","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/lindestad/strata-wrap/releases/download/v0.3.0/strata-wrap-v0.3.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"e39de8617dec2b7bab5e6ea4327606fbf14b86878ae8d4ea5f6741912b4d55cc","bins":{"strata-wrap":"./strata-wrap"}}}}}}

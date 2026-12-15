@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"berdandy/gw2fulcrum","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/berdandy/gw2fulcrum/releases/download/v0.2.2/gw2fulcrum-x86_64-pc-windows-msvc.zip","sha256":"ab1c97c0ee9d777ebc6cc8fd8997a5e9e79dcbf9765d2f24e194b0f3e3617b48","bins":{"gw2fulcrum":"gw2fulcrum.exe"}}}}}}

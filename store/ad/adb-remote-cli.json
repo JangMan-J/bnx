@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"GoodBoyNeon/adb-remote-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/GoodBoyNeon/adb-remote-cli/releases/download/v0.2.0/adb-remote-cli-x86_64-pc-windows-msvc.zip","sha256":"ac7238cf3b94a1d42fbb5b907ae8082a8c32d366af4831c0ade0a6a7dfd8ebc7","bins":{"adb-remote-cli":"adb-remote-cli.exe"}}}}}}

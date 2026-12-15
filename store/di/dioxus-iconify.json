@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"davidB/dioxus-iconify","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/davidB/dioxus-iconify/releases/download/0.4.2/dioxus-iconify-x86_64-pc-windows-msvc.zip","sha256":"a1a2889f37b680b7dbaafdcaafd372f35f586fc8b418a54b4065ad403edd2655","bins":{"dioxus-iconify":"dioxus-iconify.exe"}}}}}}

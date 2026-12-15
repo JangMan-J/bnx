@@ -1,0 +1,1 @@
+{"releases":{"0.0.6":{"repository":"HugoByte/composer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/HugoByte/composer/releases/download/v0.0.6/composer-cli-x86_64-pc-windows-msvc.zip","sha256":"4224816f25a86f483537e47775b62194f53f8a800538ebedf71c4ca36c70d40f","bins":{"composer":"composer.exe"}}}}}}

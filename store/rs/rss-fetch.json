@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"ynishi/rss-fetch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/rss-fetch/releases/download/v0.1.0/rss-fetch-x86_64-pc-windows-msvc.zip","sha256":"9532f11bac8594761511a8cbedada225bf9f964748a416804cbcc00b46bd8ec0","bins":{"rss-fetch-mcp":"rss-fetch-mcp.exe"}}}}}}

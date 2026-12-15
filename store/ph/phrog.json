@@ -1,0 +1,1 @@
+{"releases":{"0.53.0":{"repository":"samcday/phrog","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/samcday/phrog/releases/download/0.53.0/phrog-x86_64-unknown-linux-gnu.tar.gz","sha256":"7d9947d42b827f29fe79fb270c54b14faf40e322520bfac8b5df616b3a76a5d1","bins":{"phrog":"phrog"}}}}}}

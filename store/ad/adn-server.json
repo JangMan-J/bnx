@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"DakshBardoliwala/ADN","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/DakshBardoliwala/ADN/releases/download/v0.2.0/adn-server-x86_64-pc-windows-msvc.zip","sha256":"76cb9e11915bab71995de359d9209c6a7a43b4f542042e2b7b56a6bb20da75dc","bins":{"adn":"adn.exe"}}}}}}

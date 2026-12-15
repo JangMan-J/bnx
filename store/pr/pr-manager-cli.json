@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"RhizoNymph/pr-manager","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/RhizoNymph/pr-manager/releases/download/v0.2.0/pr-manager-0.2.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"caacc505e389e0f3040c3599592c8ac256b2904fd940c1879e893f0ec983d51b","bins":{"pr-manager":"pr-manager"}}}}}}

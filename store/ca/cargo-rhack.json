@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"simonsan/cargo-rhack","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/simonsan/cargo-rhack/releases/download/v0.1.5/cargo-rhack-x86_64-pc-windows-msvc.zip","sha256":"713cef90c61b1858b8e9a3ba71e583a5253fee069db9279617279717d595c4c1","bins":{"cargo-rhack":"cargo-rhack.exe"}}}}}}

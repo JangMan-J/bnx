@@ -1,0 +1,1 @@
+{"releases":{"0.21.2":{"repository":"anderix/lux","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/anderix/lux/releases/download/v0.21.2/luxc-x86_64-pc-windows-msvc.zip","sha256":"d86b662284e4fe37c78082a1873c8ceb618c98ae7d6609a6a9f02b83bdb844e8","bins":{"lux":"lux.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"k3ii/conze","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/k3ii/conze/releases/download/v0.1.2/conze-x86_64-pc-windows-msvc.zip","sha256":"af539fc05eede581c4e8bf86e0ce1ebb20aa4ff35248708a825297e4e9b7504d","bins":{"conze":"conze.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.10":{"repository":"orhun/theattyr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/orhun/theattyr/releases/download/v0.1.10/theattyr-x86_64-pc-windows-msvc.zip","sha256":"f6b953fc9dc8f8eb2c1aab55b5658ad236a85eadfd9c822a58b898991ef255c3","bins":{"theattyr":"theattyr.exe"}}}}}}

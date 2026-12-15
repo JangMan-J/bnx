@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"korpling/annis-web","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/korpling/annis-web/releases/download/v0.2.0/annis-web-x86_64-pc-windows-msvc.zip","sha256":"b1f01f583c6a25f10d1622cb02349eac17df5a6e3e887db6d0424c45864d2e53","bins":{"annis-web":"annis-web.exe"}}}}}}

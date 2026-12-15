@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"budde25/switcheroo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/budde25/switcheroo/releases/download/v0.7.1/switcheroo-nx-x86_64-pc-windows-msvc.zip","sha256":"1b0e17d1aa27d7d6e5dba019eca01d4d8ce5b118986511cd77fe404287377883","bins":{"switcheroo":"switcheroo.exe"}}}}}}

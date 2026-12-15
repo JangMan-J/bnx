@@ -1,0 +1,1 @@
+{"releases":{"0.0.12":{"repository":"esmevane/oneiros","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/esmevane/oneiros/releases/download/v0.0.12/oneiros-x86_64-pc-windows-msvc.zip","sha256":"399a7ba9dd00dc5b3bdd000b39cef621faf8309afc559f9e3a1f10a1c386bced","bins":{"oneiros":"oneiros.exe"}}}}}}

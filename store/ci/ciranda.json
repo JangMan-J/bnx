@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"w4m3r/ciranda","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/w4m3r/ciranda/releases/download/v0.1.2/ciranda-v0.1.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"8500b9b4688cb67fc434ef9d76482911c8430d09bb24f4a442c26592f0369130","bins":{"ciranda":"./ciranda"}}}}}}

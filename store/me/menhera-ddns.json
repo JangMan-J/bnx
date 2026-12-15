@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"menhera-org/menhera-ddns","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/menhera-org/menhera-ddns/releases/download/v0.1.2/menhera-ddns-0.1.2-x86_64-unknown-linux-musl.tar.gz","sha256":"d363b8ade48fe7ea4751ea9ec9efebf6e3f5036e910df31e1cecfc8301aab211","bins":{"menhera-ddns":"menhera-ddns"}}}}}}

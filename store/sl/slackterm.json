@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"simoncdna/slackterm","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/simoncdna/slackterm/releases/download/v0.3.0/slackterm-x86_64-pc-windows-msvc.zip","sha256":"467b7b6d45e81f7006b39ae21fed7de74ee8dacdb3f774939f08a0725b315fc7","bins":{"slackterm":"slackterm.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"OseSem/hon","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/OseSem/hon/releases/download/v0.2.2/hon-x86_64-pc-windows-msvc.zip","sha256":"e249fd85f588f2c600d3b8e8ccc69c1a05a65515a8cdaac25bfcc2cd3fa0a210","bins":{"hon":"hon.exe"}}}}}}

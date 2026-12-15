@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"Sopel97/ulam-leapers","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Sopel97/ulam-leapers/releases/download/v0.1.1/ulam-leapers-x86_64-pc-windows-msvc.zip","sha256":"a7b7bc7a6c729554ccb479859e8542448d99095880008c7f402ede1b67d65873","bins":{"ulam-leapers":"ulam-leapers.exe"}}}}}}

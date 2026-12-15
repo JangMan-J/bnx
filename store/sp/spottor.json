@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"nikessel/spottor","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nikessel/spottor/releases/download/v0.1.0/spottor-x86_64-pc-windows-msvc.zip","sha256":"de31a6f33a341d07e3be8751128f5e172d0181c377ac56795a706cdb654ad33d","bins":{"spottor":"spottor.exe"}}}}}}

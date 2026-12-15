@@ -1,0 +1,1 @@
+{"releases":{"0.1.10":{"repository":"endoze/street-cred","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/endoze/street-cred/releases/download/v0.1.10/street-cred-x86_64-pc-windows-msvc.zip","sha256":"4f1620ff75ec69c82858bdcb2a662553f4c65752e8ac2e3be719536945f7e894","bins":{"street-cred":"street-cred.exe"}}}}}}

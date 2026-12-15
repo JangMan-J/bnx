@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"MohdShahulMalik/xspring","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/MohdShahulMalik/xspring/releases/download/v0.2.0/xspring-x86_64-pc-windows-msvc.zip","sha256":"3a7aaca65ea4915e07b88f2c170c9a8f9793898e1c6614fe19767c4154e66de7","bins":{"xspring":"xspring.exe"}}}}}}

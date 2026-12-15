@@ -1,0 +1,1 @@
+{"releases":{"0.21.2":{"repository":"mahkassem/fairlead","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mahkassem/fairlead/releases/download/v0.21.2/fairlead-x86_64-pc-windows-msvc.zip","sha256":"0798db5bfdd65b5958a1dabab1fa8f2d6527e344b1cba6d8c704dc9c24836bc0","bins":{"fairlead":"fairlead.exe"}}}}}}

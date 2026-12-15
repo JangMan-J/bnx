@@ -1,0 +1,1 @@
+{"releases":{"0.19.1":{"repository":"agiledigital-labs/pingone-aic-manager","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/agiledigital-labs/pingone-aic-manager/releases/download/v0.19.1/aic-0.19.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"38b8791cba987f452ce4bd124cbcbb81533d81949d1e88723385b5121e2f04ff","bins":{"aic":"aic"}}}}}}

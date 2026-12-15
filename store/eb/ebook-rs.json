@@ -1,0 +1,1 @@
+{"releases":{"0.21.2":{"repository":"SV-stark/ebook-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SV-stark/ebook-rs/releases/download/v0.21.2/ebook-rs-x86_64-pc-windows-msvc.zip","sha256":"a28da366f071323c0b5f9118605ae3938bfecb09953d29435733f80e95ed25b2","bins":{"ebook-rs":"ebook-rs.exe"}}}}}}

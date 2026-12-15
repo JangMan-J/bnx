@@ -1,0 +1,1 @@
+{"releases":{"3.0.2":{"repository":"ZirekHQ/dengjen-tashkeel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ZirekHQ/dengjen-tashkeel/releases/download/v3.0.2/dengjen-tashkeel-cli-x86_64-pc-windows-msvc.zip","sha256":"b55f136ca3b6fb00eea5a281e5c89867840383f75e343c28b75cce93e7c86c37","bins":{"dengjen-tashkeel":"dengjen-tashkeel.exe"}}}}}}

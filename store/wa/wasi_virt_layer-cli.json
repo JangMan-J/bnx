@@ -1,0 +1,1 @@
+{"releases":{"0.10.1":{"repository":"oligamiq/wasi_virt_layer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/oligamiq/wasi_virt_layer/releases/download/v0.10.1/wasi_virt_layer-cli-x86_64-pc-windows-msvc.zip","sha256":"32b9d7546e3886ba344e60d65c37182e4a7910b11fd011cc77ccdaedfcabd545","bins":{"wasi_virt_layer":"wasi_virt_layer.exe"}}}}}}

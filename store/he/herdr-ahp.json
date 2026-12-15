@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"danielkov/herdr-ahp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/danielkov/herdr-ahp/releases/download/v0.1.2/herdr-ahp-x86_64-pc-windows-msvc.zip","sha256":"4d8a1eb05c08699f47587ac38ca70b3dff4fc58df30c78d9e940dc43acd2cc3d","bins":{"herdr-ahp":"herdr-ahp.exe"}}}}}}

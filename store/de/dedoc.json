@@ -1,0 +1,1 @@
+{"releases":{"0.2.9":{"repository":"toiletbril/dedoc","targets":{"aarch64-apple-darwin":{"url":"https://github.com/toiletbril/dedoc/releases/download/0.2.9/dedoc-aarch64-apple-darwin.zip","sha256":"71cc35776389a322cbbe37cd8fcc59863c6d4d1b55c49520cc9f8072092919a1","bins":{"dedoc":"dedoc"}}}}}}

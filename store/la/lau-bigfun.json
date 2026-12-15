@@ -1,0 +1,1 @@
+{"releases":{"0.5.2":{"repository":"EitrLicht/lau-bigfun-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/EitrLicht/lau-bigfun-rs/releases/download/v0.5.2/lau-bigfun-v0.5.2-x86_64-pc-windows-msvc.zip","sha256":"2f84d3510815f906d68d83f3c8c214d756997b60295bfa2ff3c1207ed3c9ecc8","bins":{"lau-bigfun":"lau-bigfun.exe"}}}}}}

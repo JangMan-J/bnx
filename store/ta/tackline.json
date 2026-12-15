@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"terminalkitten/tackline","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/terminalkitten/tackline/releases/download/v0.1.4/tackline-x86_64-pc-windows-msvc.zip","sha256":"096b80c5a59010ddf41fcbfc738ad2e0b0c0994c57f09981f28b4ddb51aafe67","bins":{"tack":"tack.exe","tackline":"tackline.exe"}}}}}}

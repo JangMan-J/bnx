@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"ssanderson/mdbook-minijinja","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ssanderson/mdbook-minijinja/releases/download/v0.2.0/mdbook-minijinja-x86_64-pc-windows-msvc.zip","sha256":"2fdb5b8b9e57db4b8fafc8c2bb408353f4f9020867b192c2f56c9480e3041ace","bins":{"mdbook-minijinja":"mdbook-minijinja.exe"}}}}}}

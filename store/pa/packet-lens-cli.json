@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"varunswaika/packet-lens","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/varunswaika/packet-lens/releases/download/v0.1.1/packet-lens-x86_64-pc-windows-msvc.zip","sha256":"441f2ea2a29427bc33c795c5c1e82a345cf3cbfacbfb5f417ada2de0eca4426d","bins":{"packet-lens":"packet-lens.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.390":{"repository":"0xbadcaffe/yoctui","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/0xbadcaffe/yoctui/releases/download/v0.1.390/yoctui-v0.1.390-x86_64-unknown-linux-gnu.tar.gz","sha256":"3343c09bdd7ec11419d61220e6220a52c09c4e2f940c69851127f2dd85d66000","bins":{"yoctui":"yoctui"}}}}}}

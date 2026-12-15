@@ -1,0 +1,1 @@
+{"releases":{"2.3.1":{"repository":"txpipe/oura","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/txpipe/oura/releases/download/v2.3.1/oura-x86_64-pc-windows-msvc.zip","sha256":"8087e24c9208f462f8d15d4fd1505a1c2b50a741e1a8ea664177cdb7c8d74cb0","bins":{"oura":"oura.exe"}}}}}}

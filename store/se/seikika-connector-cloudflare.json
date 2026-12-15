@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-cloudflare-x86_64-pc-windows-msvc.zip","sha256":"1d2372440e3fd56a9590d46d7b9950cc21b5cf260e16fd96aeaae34e1c739f9c","bins":{"seikika-connector-cloudflare":"seikika-connector-cloudflare.exe"}}}}}}

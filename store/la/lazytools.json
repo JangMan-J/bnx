@@ -1,0 +1,1 @@
+{"releases":{"0.5.3":{"repository":"buiducnhat/lazytools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/buiducnhat/lazytools/releases/download/v0.5.3/lazytools-x86_64-pc-windows-msvc.zip","sha256":"ab89427e8f45e019ae9d94f31bbb00bd46472c4650efdd29510dad0b39bcf0b2","bins":{"lazytools":"lazytools.exe"}}}}}}

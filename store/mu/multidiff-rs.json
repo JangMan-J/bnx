@@ -1,0 +1,1 @@
+{"releases":{"0.0.1":{"repository":"mtxr/multidiff-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mtxr/multidiff-rs/releases/download/v0.0.1/multidiff-rs-x86_64-pc-windows-msvc.zip","sha256":"9c7289420770fc7638f443d284667842ad58aeff19f4500071c0591185232232","bins":{"multidiff":"multidiff.exe"}}}}}}

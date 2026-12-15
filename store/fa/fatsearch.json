@@ -1,0 +1,1 @@
+{"releases":{"0.2.5":{"repository":"fatsearch/fatsearch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fatsearch/fatsearch/releases/download/v0.2.5/fatsearch-x86_64-pc-windows-msvc.zip","sha256":"001edfd3c0da93ba01dcf3e4309de01d6dab01d950369e8a45f6577a14a64be4","bins":{"fats":"fats.exe"}}}}}}

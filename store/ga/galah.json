@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"wwood/galah","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/wwood/galah/releases/download/v0.8.0/galah-x86_64-pc-windows-msvc.zip","sha256":"949f3a5d2e76d438574075854fd86052cdda0ba68b0eac545c5e11c764d0cac4","bins":{"galah":"galah.exe"}}}}}}

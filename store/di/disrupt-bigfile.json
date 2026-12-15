@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"hashadex/disrupt-bigfile","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hashadex/disrupt-bigfile/releases/download/1.0.0/disrupt-bigfile-x86_64-pc-windows-msvc.zip","sha256":"7ae41e9951a63febc73e996eb887c4b5e6ab3127ec1175281766890f808335f0","bins":{"disrupt-bigfile":"disrupt-bigfile.exe"}}}}}}

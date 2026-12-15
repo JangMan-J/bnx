@@ -1,0 +1,1 @@
+{"releases":{"1.2.0":{"repository":"urschrei/cvmcount","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/urschrei/cvmcount/releases/download/v1.2.0/cvmcount-x86_64-pc-windows-msvc.zip","sha256":"57e3aa743fea503e2e3b6fedecca76994ad95d54c8d2400a33aef1f08b78cd78","bins":{"cvmcount":"cvmcount.exe"}}}}}}

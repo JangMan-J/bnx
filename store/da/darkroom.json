@@ -1,0 +1,1 @@
+{"releases":{"0.9.1":{"repository":"mkatychev/darkroom","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mkatychev/darkroom/releases/download/v0.9.1/darkroom-x86_64-pc-windows-msvc.zip","sha256":"376832ea2a9b63c951de63a1978d4309794ea9565520df4943178fcb37b28ff6","bins":{"dark":"dark.exe"}}}}}}

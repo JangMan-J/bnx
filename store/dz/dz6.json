@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"mentebinaria/dz6","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mentebinaria/dz6/releases/download/v0.8.0/dz6-x86_64-pc-windows-msvc.zip","sha256":"4c5d3d2d41a3c4c60cf6a7d04cc7362a359096f68366973885e7f458ccd59bd4","bins":{"dz6":"dz6.exe"}}}}}}

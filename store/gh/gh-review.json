@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"Neville-Loh/gh-review","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Neville-Loh/gh-review/releases/download/v0.2.2/gh-review-x86_64-pc-windows-msvc.zip","sha256":"31d67b478c035d4d69995420dd0911ed37a9a0da23a6d0accc95479077442cc6","bins":{"gh-review":"gh-review.exe"}}}}}}

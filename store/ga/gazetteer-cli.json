@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"future-cyborg/gazetteer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/future-cyborg/gazetteer/releases/download/v0.1.0/gazetteer-cli-x86_64-pc-windows-msvc.zip","sha256":"8188a29109856e05c5636094541cdb3abe8fe9706ed9cd76f3b36367e10f3d05","bins":{"gazetteer":"gazetteer.exe"}}}}}}

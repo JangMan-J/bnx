@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"sourceblender/morpheme","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sourceblender/morpheme/releases/download/v0.5.0/morpheme-cli-x86_64-pc-windows-msvc.zip","sha256":"15f1c7d47b0e877aa72387fdc54fd724f2413090126a38b420609fa24f35db41","bins":{"morpheme":"morpheme.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.31.0":{"repository":"memstead/memstead","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-cli-x86_64-pc-windows-msvc.zip","sha256":"6b3c90b8689b82e5cf78745d013144535cd2bc0ebafde75d991a8ef4e60f4fdf","bins":{"memstead":"memstead.exe"}}}}}}

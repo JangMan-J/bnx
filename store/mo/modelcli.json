@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"Blankeos/modelcli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Blankeos/modelcli/releases/download/v0.0.2/modelcli-x86_64-pc-windows-msvc.zip","sha256":"681a1739e6f5d94b905d4d6a50f98e534f526cb20b67714cdf24bd4d898b1603","bins":{"modelcli":"modelcli.exe"}}}}}}

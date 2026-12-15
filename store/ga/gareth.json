@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"hashbangcore/gareth","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/hashbangcore/gareth/releases/download/v0.6.1/gareth-v0.6.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"f6372775f485332d3b3fcc8c823281b9c39217474f98be81b54c339941b2d8ec","bins":{"gareth":"gareth"}}}}}}

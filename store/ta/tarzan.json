@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"astraw/tarzan-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/astraw/tarzan-rs/releases/download/v0.5.0/tarzan-x86_64-pc-windows-msvc.zip","sha256":"0e9c8f8c8d404a1a1be101da66751ff5f203f12c2d37856d42aa17d6fee69fc5","bins":{"tarzan":"tarzan.exe"}}}}}}

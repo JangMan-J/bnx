@@ -1,0 +1,1 @@
+{"releases":{"3.2.0":{"repository":"popomore/projj","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/popomore/projj/releases/download/v3.2.0/projj-x86_64-pc-windows-msvc.zip","sha256":"3748bed92c58bf6006f1d7e2e921b49e9699093055f54c69fc3fd061ddf713f7","bins":{"projj":"projj.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"rsn491/lintmatter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rsn491/lintmatter/releases/download/v0.2.2/lintmatter-x86_64-pc-windows-msvc.zip","sha256":"74d1597ab28491b88de1954a1232859fca81fdbe563715c06bc2c79c7e41e4d0","bins":{"lintmatter":"lintmatter.exe"}}}}}}

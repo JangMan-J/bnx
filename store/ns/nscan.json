@@ -1,0 +1,1 @@
+{"releases":{"1.7.0":{"repository":"shellrow/nscan","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shellrow/nscan/releases/download/v1.7.0/nscan-x86_64-pc-windows-msvc.zip","sha256":"6d8a7bd3ad68e0e925486fce0459a0f99d02d9b6d90a8886b6771e13e6ee5746","bins":{"nscan":"nscan.exe"}}}}}}

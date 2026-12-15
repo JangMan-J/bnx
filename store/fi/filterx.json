@@ -1,0 +1,1 @@
+{"releases":{"0.4.1":{"repository":"dwpeng/filterx","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dwpeng/filterx/releases/download/0.4.1/filterx-x86_64-pc-windows-msvc.zip","sha256":"89fd079a6e3fb0259e0f9f6bec5f38221e771064d944603bd756385d7dd1b20e","bins":{"filterx":"filterx-x86_64-pc-windows-msvc/filterx.exe"}}}}}}

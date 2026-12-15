@@ -1,0 +1,1 @@
+{"releases":{"0.14.0":{"repository":"paulnsorensen/hallouminate","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/paulnsorensen/hallouminate/releases/download/v0.14.0/hallouminate-x86_64-pc-windows-msvc.zip","sha256":"81cae9b8d4cb7c086ec6a5b28b10c9df09a5da6edb495f5daa923e941591bd3e","bins":{"hallouminate":"hallouminate.exe"}}}}}}

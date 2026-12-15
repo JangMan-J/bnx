@@ -1,0 +1,1 @@
+{"releases":{"0.2.6":{"repository":"chrj/dmarc-report-parser","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/chrj/dmarc-report-parser/releases/download/v0.2.6/dmarc-report-parser-x86_64-pc-windows-msvc.zip","sha256":"3b502c4ec06265f1d9d4711c4ec5bc0e3591c83a5d37d4f9d1ea31fcbab64cd6","bins":{"dmarc-report":"dmarc-report.exe"}}}}}}

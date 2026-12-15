@@ -1,0 +1,1 @@
+{"releases":{"2.0.12":{"repository":"project-minigraf/minigraf","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/project-minigraf/minigraf/releases/download/v2.0.12/minigraf-x86_64-pc-windows-msvc.zip","sha256":"ed96649ce540c57570f7d91a8a7ee12391c10ee9be193304033b6248252020bf","bins":{"minigraf":"minigraf.exe"}}}}}}

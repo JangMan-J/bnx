@@ -1,0 +1,1 @@
+{"releases":{"0.0.3":{"repository":"kibuniverse/sparrow_agent","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kibuniverse/sparrow_agent/releases/download/v0.0.3/sparrow_agent-x86_64-pc-windows-msvc.zip","sha256":"9f84ed3bf0da6863e67c724e2d996a511b73cab30a9253db042156faef18e9e1","bins":{"sparrow_agent":"sparrow_agent.exe"}}}}}}

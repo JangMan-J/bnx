@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"arlyon/linear-motion","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/arlyon/linear-motion/releases/download/v0.2.0/linear-motion-x86_64-pc-windows-msvc.zip","sha256":"1c60304fbb1d174fb953d378f3424cb967166a966114c9518cf2864a218d4e11","bins":{"linear-motion":"linear-motion.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"joshrotenberg/skillet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/joshrotenberg/skillet/releases/download/v0.6.0/skillet-mcp-x86_64-pc-windows-msvc.zip","sha256":"00c72b857fc62ee8e3d3ea565a14cc2b5974b326c34cbfcf8b067da8a31f42e5","bins":{"skillet":"skillet.exe"}}}}}}

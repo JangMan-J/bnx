@@ -1,0 +1,1 @@
+{"releases":{"3.1.0":{"repository":"ilaborie/gitmoji-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ilaborie/gitmoji-rs/releases/download/v3.1.0/gitmoji-rs-x86_64-pc-windows-msvc.zip","sha256":"c52bbdc5683077e0ad00acfd1875028ca4188f264d4361ba15a77b284f87f25b","bins":{"gitmoji":"gitmoji.exe"}}}}}}

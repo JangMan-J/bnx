@@ -1,0 +1,1 @@
+{"releases":{"0.4.15":{"repository":"Granddave/timecalc-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Granddave/timecalc-rs/releases/download/v0.4.15/timecalc-0.4.15-x86_64-pc-windows-msvc.zip","sha256":"8558145b8d9ae948c79b3cbcc2ec7b11865079343a23e5ceb9da76617fc88eb7","bins":{"timecalc":"timecalc-0.4.15-x86_64-pc-windows-msvc/timecalc.exe"}}}}}}

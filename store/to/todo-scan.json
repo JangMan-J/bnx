@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"sotayamashita/todo-scan","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sotayamashita/todo-scan/releases/download/v0.1.3/todo-scan-x86_64-pc-windows-msvc.zip","sha256":"48638c68529e3141278fea37fffd35e1ae555ac6d1601c6564b83ad67b6259c8","bins":{"todo-scan":"todo-scan.exe"}}}}}}

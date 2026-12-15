@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"deeplabua/oci-free-keeper","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/deeplabua/oci-free-keeper/releases/download/v0.5.1/oci-free-keeper-x86_64-pc-windows-msvc.zip","sha256":"4da7d08d045dc495bdeeb7704dddd70c53ff98a548575adfe8d00f53a98d98cc","bins":{"oci-free-keeper":"oci-free-keeper.exe"}}}}}}

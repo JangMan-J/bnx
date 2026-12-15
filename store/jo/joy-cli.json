@@ -1,0 +1,1 @@
+{"releases":{"0.24.2":{"repository":"joyint/joy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/joyint/joy/releases/download/v0.24.2/joy-cli-x86_64-pc-windows-msvc.zip","sha256":"17fe55ec9c7425c59318192744d8438540d10ad9c7be0a387b0d51f62a8eb8aa","bins":{"joy":"joy.exe","joy-forge":"joy-forge.exe"}}}}}}

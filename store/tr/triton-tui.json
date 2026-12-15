@@ -1,0 +1,1 @@
+{"releases":{"3.0.0":{"repository":"TritonVM/triton-tui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TritonVM/triton-tui/releases/download/v3.0.0/triton-tui-x86_64-pc-windows-msvc.zip","sha256":"578678bb2b44540ddc5a780d654e398ffe17d6dc4ab71a088ec580aa7314a2b1","bins":{"triton-tui":"triton-tui.exe"}}}}}}

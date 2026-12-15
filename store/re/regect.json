@@ -1,0 +1,1 @@
+{"releases":{"1.3.0":{"repository":"kloki/regect","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kloki/regect/releases/download/v1.3.0/regect-x86_64-pc-windows-msvc.zip","sha256":"4d36985eb9862ef5e2f40eb3f4fa2a0de41134f20949445f176cb6c2dd996484","bins":{"regect":"regect.exe"}}}}}}

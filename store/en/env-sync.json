@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"anotherempty/env-sync","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/anotherempty/env-sync/releases/download/0.1.1/env-sync-x86_64-pc-windows-msvc.zip","sha256":"12f291cf8849139d149f2f4bf619cad315b5e7ca42bb3ed1abbe16cb9fef0e8a","bins":{"env-sync":"env-sync.exe"}}}}}}

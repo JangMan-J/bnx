@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"Latias94/lspi","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Latias94/lspi/releases/download/v0.2.0/lspi-x86_64-pc-windows-msvc.zip","sha256":"a48c4c192e2d1d3f1f5e47a54da624bf945b448f44320931077b03bce39b6a94","bins":{"lspi":"lspi.exe"}}}}}}

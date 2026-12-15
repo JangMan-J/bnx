@@ -1,0 +1,1 @@
+{"releases":{"0.2.16":{"repository":"ErichDonGubler/mdlink","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ErichDonGubler/mdlink/releases/download/v0.2.16/mdlink-x86_64-pc-windows-msvc.zip","sha256":"dca271542a71b360a6be845e8c247f0c81a46ab1695553de80c78d495e2e263d","bins":{"mdlink":"mdlink.exe"}}}}}}

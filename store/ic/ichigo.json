@@ -1,0 +1,1 @@
+{"releases":{"0.3.11":{"repository":"playsthisgame/ichigo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/playsthisgame/ichigo/releases/download/v0.3.11/ichigo-x86_64-pc-windows-msvc.zip","sha256":"bc0a1cb74f4cd48c8b4ece9a173f0199570096b03cbbaf76fbe49d7b8e195828","bins":{"ichigo":"ichigo.exe"}}}}}}

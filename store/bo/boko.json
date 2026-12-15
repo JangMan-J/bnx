@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"zacharydenton/boko","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zacharydenton/boko/releases/download/v0.6.0/boko-x86_64-pc-windows-msvc.zip","sha256":"92c18c24c0abd9afcc2ce9d2a3c37839dafd455b23ebd332cc6b8c105b043681","bins":{"boko":"boko.exe"}}}}}}

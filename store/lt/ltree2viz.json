@@ -1,0 +1,1 @@
+{"releases":{"0.1.9":{"repository":"Orbasker/ltree2viz","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Orbasker/ltree2viz/releases/download/v0.1.9/ltree2viz-x86_64-pc-windows-msvc.zip","sha256":"5dd74acbbe948dd67f5f709afeec0fb3bcdb25a3f864ed94649469a7dc938016","bins":{"ltree2viz":"ltree2viz.exe"}}}}}}

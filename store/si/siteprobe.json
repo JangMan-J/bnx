@@ -1,0 +1,1 @@
+{"releases":{"1.5.1":{"repository":"bartTC/siteprobe","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bartTC/siteprobe/releases/download/v1.5.1/siteprobe-x86_64-pc-windows-msvc.zip","sha256":"e80c2726e330964628234804ac275eb1bd7815ff502808ef28e2a517c8c14f40","bins":{"siteprobe":"siteprobe.exe"}}}}}}

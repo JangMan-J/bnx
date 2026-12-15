@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"Briany4717/bymsdfgen","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Briany4717/bymsdfgen/releases/download/v0.1.1/bymsdfgen-cli-x86_64-pc-windows-msvc.zip","sha256":"5a05cb74b982ba46e90207ce6bc42708b602bf20f9d27933371fcbd6dbd5235b","bins":{"bymsdfgen":"bymsdfgen.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.8":{"repository":"aungsiminhtet/git-layer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aungsiminhtet/git-layer/releases/download/v0.1.8/git-layer-x86_64-pc-windows-msvc.zip","sha256":"4a7ef515f0a194b5cb20ce1d05ea85196b06c8e5878b8354ab318d2797007ef0","bins":{"git-layer":"git-layer.exe","layer":"layer.exe"}}}}}}

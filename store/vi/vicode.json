@@ -1,0 +1,1 @@
+{"releases":{"0.0.5":{"repository":"carlosferreyra/vicode","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/carlosferreyra/vicode/releases/download/v0.0.5/vicode-x86_64-pc-windows-msvc.zip","sha256":"71e7a784560567af572b3f691f93c296e81907c265107ce5e9c87a87906a39ab","bins":{"vic":"vic.exe"}}}}}}

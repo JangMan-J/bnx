@@ -1,0 +1,1 @@
+{"releases":{"0.23.3":{"repository":"mennanov/blockwatch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mennanov/blockwatch/releases/download/v0.23.3/blockwatch-x86_64-pc-windows-msvc.zip","sha256":"862ca0769a32635b213b7c22bb9af471a0d8ea34d8a4e96ab1d8bcecd9b4ca2b","bins":{"blockwatch":"blockwatch.exe"}}}}}}

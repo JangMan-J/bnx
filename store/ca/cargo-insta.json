@@ -1,0 +1,1 @@
+{"releases":{"1.49.0":{"repository":"mitsuhiko/insta","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mitsuhiko/insta/releases/download/1.49.0/cargo-insta-x86_64-pc-windows-msvc.zip","sha256":"bf6374b054f596d75b5bb203010394a340cdb44d4150cd03560564fbc35d8156","bins":{"cargo-insta":"cargo-insta.exe"}}}}}}

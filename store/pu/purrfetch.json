@@ -1,0 +1,1 @@
+{"releases":{"1.1.0":{"repository":"justin13888/purrfetch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/justin13888/purrfetch/releases/download/v1.1.0/purrfetch-x86_64-pc-windows-msvc.zip","sha256":"15a33a401f39eadec478c6f416ead306ad06e428139096d94720d4bb2b5ecd3e","bins":{"purr":"purr.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"sagikazarmark/typst-pack","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sagikazarmark/typst-pack/releases/download/v0.7.0/typst-pack-cli-x86_64-pc-windows-msvc.zip","sha256":"9d1bea59402b7ee6d46cb6aa14c7b877a4c34966eb0d7cf7cb26a8412a00e9e3","bins":{"typst-pack":"typst-pack.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"W-Mai/git_rnd_name","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/W-Mai/git_rnd_name/releases/download/v0.2.0/git_rnd_name-x86_64-pc-windows-msvc.zip","sha256":"9bfb11a3ee7004edfd58244779040d80cbe59be45ef45156646ab1f7f60a5691","bins":{"grn":"grn.exe"}}}}}}

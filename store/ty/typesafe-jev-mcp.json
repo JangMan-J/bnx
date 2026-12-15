@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"anasbekheit/typesafe-jev-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/anasbekheit/typesafe-jev-mcp/releases/download/v0.1.2/typesafe-jev-mcp-x86_64-pc-windows-msvc.zip","sha256":"59d9a6141e928e5a6a6e6bd60a689fcb0ee6d4c87d530c461e22f7384079961e","bins":{"typesafe-jev-mcp":"typesafe-jev-mcp.exe"}}}}}}

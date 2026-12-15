@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"deeplabua/deepdeck","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/deeplabua/deepdeck/releases/download/v0.7.2/deepdeck-x86_64-pc-windows-msvc.zip","sha256":"08c1023a4b76c52421d18e8c34d487eb67099e5b2ddcd338121dc740126d6080","bins":{"ddeck":"ddeck.exe"}}}}}}

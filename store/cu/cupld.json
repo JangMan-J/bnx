@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"aeaston1/cupld","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aeaston1/cupld/releases/download/v0.4.0/cupld-x86_64-pc-windows-msvc.zip","sha256":"4395a738cb465781c116baec1b18bcc5d706ed34fbd2986ae9ac1250dea67f05","bins":{"cupld":"cupld.exe"}}}}}}

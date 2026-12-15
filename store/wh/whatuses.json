@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"kaskii/whatuses","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kaskii/whatuses/releases/download/0.2.2/whatuses-x86_64-pc-windows-msvc.zip","sha256":"17bbf64bda0acdee6bf738344815efc11c5153d97872bd43e33b4d1950a5c6b0","bins":{"whatuses":"whatuses.exe"}}}}}}

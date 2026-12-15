@@ -1,0 +1,1 @@
+{"releases":{"0.12.4":{"repository":"Latias94/merman","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Latias94/merman/releases/download/v0.12.4/merman-lsp-x86_64-pc-windows-msvc.zip","sha256":"807b9a9b7b6bdc05c06e861ca3c3b25d2546b2bd6893451d96166e588f22f3ed","bins":{"merman-lsp":"merman-lsp.exe"}}}}}}

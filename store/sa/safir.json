@@ -1,0 +1,1 @@
+{"releases":{"0.11.0":{"repository":"Tyrannican/safir","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Tyrannican/safir/releases/download/v0.11.0/safir-x86_64-pc-windows-msvc.zip","sha256":"53a1bbe2386d5012173cbcd2a900a7685e621c3e46a666294e2316c67ed57dbe","bins":{"safir":"safir.exe"}}}}}}

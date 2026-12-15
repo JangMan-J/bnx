@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"fortunto2/supervox","targets":{"aarch64-apple-darwin":{"url":"https://github.com/fortunto2/supervox/releases/download/v0.7.2/supervox-aarch64-apple-darwin.tar.gz","sha256":"6d71dba8ee60a1f68c1d0f41ccc711206c1d280b916afebe4c2e1e5e868e3940","bins":{"supervox":"supervox"}}}}}}

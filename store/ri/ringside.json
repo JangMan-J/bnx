@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"bantamhq/ringside","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bantamhq/ringside/releases/download/v0.0.2/ringside-x86_64-pc-windows-msvc.zip","sha256":"9239f5527290582308aa807677c81a7c66e0d4519751627b040e6700b9cac245","bins":{"ringside":"ringside.exe"}}}}}}

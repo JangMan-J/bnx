@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"lodibrahim/stillvalid","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lodibrahim/stillvalid/releases/download/v0.2.0/stillvalid-x86_64-pc-windows-msvc.zip","sha256":"cd493a66796aae7bb9d2ba25e7ab30d3323893755cfd1054ed4ffef8ce047f2f","bins":{"stillvalid":"stillvalid.exe"}}}}}}

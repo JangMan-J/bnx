@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"Dicklesworthstone/cross_agent_session_resumer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Dicklesworthstone/cross_agent_session_resumer/releases/download/v0.5.0/casr-x86_64-pc-windows-msvc.zip","sha256":"b570d5be44a052ca09621253d3ec472ad7f9e7ee5028d0e4e0e9863f56d8fc28","bins":{"casr":"casr.exe"}}}}}}

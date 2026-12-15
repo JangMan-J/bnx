@@ -1,0 +1,1 @@
+{"releases":{"4.0.2":{"repository":"excelano/paxc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/paxc/releases/download/v4.0.2/paxc-x86_64-pc-windows-msvc.zip","sha256":"922c8cfe617fc82095ef0c78db6467c07cda89e71e30f8488ae72e9097dd3757","bins":{"paxc":"paxc.exe","paxr":"paxr.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"rice8y/svg2tex-rs","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/rice8y/svg2tex-rs/releases/download/v0.1.3/svg2tex-v0.1.3-x86_64-unknown-linux-gnu.tar.gz","sha256":"c9d7da38967cfd11b94c660520bebfcaa94debc130a01463a8ea9a6628687085","bins":{"svg2tex":"svg2tex"}}}}}}

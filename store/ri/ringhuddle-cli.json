@@ -1,0 +1,1 @@
+{"releases":{"0.16.0":{"repository":"Ringhuddle/rh","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Ringhuddle/rh/releases/download/v0.16.0/ringhuddle-cli-x86_64-pc-windows-msvc.zip","sha256":"f183ed090d91a2951e487214a59760536307578e45873c034b5054ca3dc343f5","bins":{"rh":"rh.exe"}}}}}}

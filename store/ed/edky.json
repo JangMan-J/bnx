@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"artob/edky","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/artob/edky/releases/download/0.1.1/edky-x86_64-pc-windows-msvc.zip","sha256":"13126bdd9f55a12776df8d66432c09484d5735b7f4c941e27e44dddc45f6030e","bins":{"edky":"edky.exe"}}}}}}

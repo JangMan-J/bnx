@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"c0b23092db/suppa","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/c0b23092db/suppa/releases/download/v0.3.0/spp-v0.3.0-x86_64-pc-windows-msvc.zip","sha256":"858d8cb7048d014de26a4f2ee75f45641dcddf1711677022ab3ff8d28f4dddd3","bins":{"spp":"spp.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.88.2":{"repository":"ggwpez/zepter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ggwpez/zepter/releases/download/v1.88.2/zepter-x86_64-pc-windows-msvc.zip","sha256":"1cc3a68838ce7e01a8b64906a3ac489b89d3c79b8013eae94a70baa1070cbfaa","bins":{"zepter":"zepter.exe"}}}}}}

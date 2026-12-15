@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"lokryn-llc/pipe-audit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lokryn-llc/pipe-audit/releases/download/v0.2.1/pipe-audit-x86_64-pc-windows-msvc.zip","sha256":"c99edc17ff3548d28c24cc987b1a0838cd95c702f63bbb629211667a5859be6d","bins":{"pipa":"pipa.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"SimonBure/sond","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SimonBure/sond/releases/download/v0.2.1/sond-x86_64-pc-windows-msvc.zip","sha256":"03b9f1d819396db882e24d93b11b9fa19da83008299cb5b023cb9bf129d0f3a5","bins":{"sond":"sond.exe"}}}}}}

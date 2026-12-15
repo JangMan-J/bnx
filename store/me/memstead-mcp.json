@@ -1,0 +1,1 @@
+{"releases":{"0.31.0":{"repository":"memstead/memstead","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/memstead/memstead/releases/download/v0.31.0/memstead-mcp-x86_64-pc-windows-msvc.zip","sha256":"44704c8edbc33908af4335253a52631819f5539da0002cc836fddd172cfa67a2","bins":{"memstead-mcp":"memstead-mcp.exe"}}}}}}

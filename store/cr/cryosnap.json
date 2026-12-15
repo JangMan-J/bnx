@@ -1,0 +1,1 @@
+{"releases":{"0.2.11":{"repository":"Wangnov/cryosnap","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Wangnov/cryosnap/releases/download/v0.2.11/cryosnap-x86_64-pc-windows-msvc.zip","sha256":"d6d4a70c878b7600a1390337a3349cf805c296a7c8e5df3ca75b52ac71377a2e","bins":{"cryosnap":"cryosnap.exe"}}}}}}

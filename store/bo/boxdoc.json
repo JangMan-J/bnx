@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"Jesse-11/boxdoc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Jesse-11/boxdoc/releases/download/v0.1.3/boxdoc-x86_64-pc-windows-msvc.zip","sha256":"c51b5ebc49f96fb15c778b50c512cfbc685cbdcc913d704cc971a84bf210be6d","bins":{"boxdoc":"boxdoc.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.20":{"repository":"cumulus13/idmrs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cumulus13/idmrs/releases/download/v0.1.20/idmrs-0.1.20-x86_64-pc-windows-msvc.zip","sha256":"2ce5c2b96cc002fe76f70dccdb1b5991aa02b208ad76aae14f60f2a66e9a0015","bins":{"idmrs":"idmrs.exe"}}}}}}

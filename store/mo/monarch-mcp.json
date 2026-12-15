@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"mikelane/monarch-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mikelane/monarch-mcp/releases/download/v0.4.2/monarch-mcp-x86_64-pc-windows-msvc.zip","sha256":"97e23808c21c17b39a7cdd9c46123ac4ba3497944ee7a88ab892a632fd6e7e46","bins":{"monarch-mcp":"monarch-mcp.exe"}}}}}}

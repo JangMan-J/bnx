@@ -1,0 +1,1 @@
+{"releases":{"1.6.1":{"repository":"HarpeLm/Heifer","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/HarpeLm/Heifer/releases/download/v1.6.1/heifer-cli-x86_64-pc-windows-msvc.zip","sha256":"95d92c3ba2af7b1313b5f63147f8e91c3b2d1078d85152d0d0df5932e66856e7","bins":{"heifer":"heifer.exe"}}}}}}

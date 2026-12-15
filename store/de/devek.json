@@ -1,0 +1,1 @@
+{"releases":{"0.0.4":{"repository":"Schniz/devek","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Schniz/devek/releases/download/v0.0.4/devek-x86_64-pc-windows-msvc.zip","sha256":"600d331d7df2a0dac4ec0fc2e4341e96f1c466295d0519c643c2d2dade421c85","bins":{"devek":"devek.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"balx/oxidot","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/balx/oxidot/releases/download/v0.1.0/oxidot-x86_64-pc-windows-msvc.zip","sha256":"903f58536978f85fa66dac08432e9591983473b6a41c85e2e86567596ef47d72","bins":{"oxidot":"oxidot.exe"}}}}}}

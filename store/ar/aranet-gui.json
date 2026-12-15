@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"cameronrye/aranet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cameronrye/aranet/releases/download/v0.2.1/aranet-gui-x86_64-pc-windows-msvc.zip","sha256":"2b01f8f93422916a552e18e00e0b57114882e33500ddc6c55322fadd163986ab","bins":{"aranet-gui":"aranet-gui.exe"}}}}}}

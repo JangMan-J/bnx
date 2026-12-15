@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"Fatin-Ishraq/ThoughtML","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Fatin-Ishraq/ThoughtML/releases/download/v0.5.0/thoughtml-x86_64-pc-windows-msvc.zip","sha256":"40a001dcc01106d058013bbef5edcd6509758dc86a0b67a473730155cc6933e7","bins":{"thoughtml":"thoughtml.exe"}}}}}}

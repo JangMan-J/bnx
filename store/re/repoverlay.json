@@ -1,0 +1,1 @@
+{"releases":{"0.18.1":{"repository":"tylerbutler/repoverlay","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tylerbutler/repoverlay/releases/download/v0.18.1/repoverlay-x86_64-pc-windows-msvc.zip","sha256":"a413e2a9898b3dd2d20131955d5c7286fac4808e5f6d8a72d55fb24b53b5970e","bins":{"repoverlay":"repoverlay.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"PurpleCraft999/rsdex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/PurpleCraft999/rsdex/releases/download/v0.2.0/rsdex_bin-x86_64-pc-windows-msvc.zip","sha256":"4d788b1a0b2bf965efb19605d46e3b01675efdc58ae35f370e80ccbd125b4bbb","bins":{"rsdex":"rsdex.exe"}}}}}}

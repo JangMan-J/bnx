@@ -1,0 +1,1 @@
+{"releases":{"2.0.1":{"repository":"Leathong/openscad-LSP","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Leathong/openscad-LSP/releases/download/v2.0.1/openscad-lsp-x86_64-pc-windows-msvc.zip","sha256":"1ec6083aada70c43f87e6107aa5201910b9a7952ad5084412cab1de6ecee9b52","bins":{"openscad-lsp":"openscad-lsp.exe"}}}}}}

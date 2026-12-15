@@ -1,0 +1,1 @@
+{"releases":{"1.4.2":{"repository":"c0b23092db/dm","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/c0b23092db/dm/releases/download/v1.4.2/dm-v1.4.2-x86_64-pc-windows-msvc.zip","sha256":"5f41d3cf0601efb7b8e23b3c6db810a659ac8d84196fe6cd749847feabc20fb6","bins":{"dm":"dm.exe"}}}}}}

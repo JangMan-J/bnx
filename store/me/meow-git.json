@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"Abhinav-Prabhakar/Meow","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Abhinav-Prabhakar/Meow/releases/download/v1.0.0/meow-git-x86_64-pc-windows-msvc.zip","sha256":"eadc98a0fd78cf0d7fee1dba1673b03141fc7805da288c2251f58512ae104957","bins":{"meow":"meow.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"2.1.0":{"repository":"nautilus-env/nautilus","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nautilus-env/nautilus/releases/download/v2.1.0/nautilus-orm-codegen-x86_64-pc-windows-msvc.zip","sha256":"b41f14dd7daacda5c6f0e01a5a86ae297ed84e82a69ff14a9344947b3d422b1f","bins":{"nautilus-codegen":"nautilus-codegen.exe"}}}}}}

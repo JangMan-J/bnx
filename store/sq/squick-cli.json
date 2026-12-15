@@ -1,0 +1,1 @@
+{"releases":{"2.1.1":{"repository":"pwnaxe/squick","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/pwnaxe/squick/releases/download/v2.1.1/squick-cli-x86_64-pc-windows-msvc.zip","sha256":"32477e6416b1ac08a1f7eafa1d3d4318a341c5880634af1a3d6c4feb148ca74d","bins":{"squick":"squick.exe"}}}}}}

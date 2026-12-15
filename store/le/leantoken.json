@@ -1,0 +1,1 @@
+{"releases":{"0.1.28":{"repository":"morluto/leantoken","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/morluto/leantoken/releases/download/v0.1.28/leantoken-x86_64-pc-windows-msvc.zip","sha256":"e168417f904302c1d0889090fb0ae458dd7350d2f833d0d61f87ed24c2733ba1","bins":{"leantoken":"leantoken.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-tokei-x86_64-pc-windows-msvc.zip","sha256":"6a94cba8abed7af625be5da3cbbae40ad07ece85d97cb39c882373523da1042e","bins":{"seikika-connector-tokei":"seikika-connector-tokei.exe"}}}}}}

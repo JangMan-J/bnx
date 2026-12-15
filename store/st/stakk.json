@@ -1,0 +1,1 @@
+{"releases":{"3.0.12":{"repository":"glennib/stakk","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/glennib/stakk/releases/download/v3.0.12/stakk-x86_64-pc-windows-msvc.zip","sha256":"b4f3cebcebf2c1b328b4c6042154044b04248f677f7337138893b102303b7a4d","bins":{"stakk":"stakk.exe"}}}}}}

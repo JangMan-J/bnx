@@ -1,0 +1,1 @@
+{"releases":{"0.4.4":{"repository":"Blooym/nael","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Blooym/nael/releases/download/v0.4.4/nael-x86_64-pc-windows-msvc.zip","sha256":"520315a4fc226cf84f30f95bd8d3545cfaf40f16e1a9d2c89cd19ddb5cca17e0","bins":{"nael":"nael.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"Ross-cripto/casemap","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Ross-cripto/casemap/releases/download/v0.5.1/casemap-x86_64-pc-windows-msvc.zip","sha256":"1f6b0c08416ac9a71e2ea6056c1ed759a88d71ea556327a709e0ec3289920a52","bins":{"casemap":"casemap.exe"}}}}}}

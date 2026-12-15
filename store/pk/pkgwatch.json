@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"bkbalci/pkgwatch","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/bkbalci/pkgwatch/releases/download/v0.1.1/pkgwatch-v0.1.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"61c6cf6e35b9b2150dac08f7fbebf8b3c02ea23860b7f0bd5b173c67bbf4806f","bins":{"pkgwatch":"pkgwatch-v0.1.1-x86_64-unknown-linux-gnu/pkgwatch"}}}}}}

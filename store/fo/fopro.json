@@ -1,0 +1,1 @@
+{"releases":{"2.0.3":{"repository":"bearcove/fopro","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bearcove/fopro/releases/download/v2.0.3/fopro-x86_64-pc-windows-msvc.zip","sha256":"97ec14673ee3de5d5ee72e2f2bca6e87f2b18153747560fda88646dacd06fa35","bins":{"fopro":"fopro.exe"}}}}}}

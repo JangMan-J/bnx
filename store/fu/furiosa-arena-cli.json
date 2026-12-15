@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"kreatinj/furiosa-arena-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kreatinj/furiosa-arena-cli/releases/download/v0.8.0/furiosa-arena-cli-x86_64-pc-windows-msvc.zip","sha256":"de97068eb05c2198547fd170bb83b024c624b4d7b04d9a88b368d3438ebbc6c2","bins":{"furiosa-arena":"furiosa-arena.exe"}}}}}}

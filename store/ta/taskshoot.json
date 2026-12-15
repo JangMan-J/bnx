@@ -1,0 +1,1 @@
+{"releases":{"0.16.0":{"repository":"cyberneura/taskshoot-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cyberneura/taskshoot-cli/releases/download/v0.16.0/taskshoot-x86_64-pc-windows-msvc.zip","sha256":"73f5ce1f811ea85bd935f8ae204dc27b81e487a13fa0dd57de915ab2f14ce137","bins":{"taskshoot":"taskshoot.exe"}}}}}}

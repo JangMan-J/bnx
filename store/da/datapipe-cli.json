@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"varuns2903/datapipe","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/varuns2903/datapipe/releases/download/v0.3.0/datapipe-cli-x86_64-pc-windows-msvc.zip","sha256":"51483c0ee6ddb5dc4fdfabe1a44253a770ead7b0fd5945a95a60e21c841bdee2","bins":{"dp":"dp.exe"}}}}}}

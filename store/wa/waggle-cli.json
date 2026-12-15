@@ -1,0 +1,1 @@
+{"releases":{"0.5.3":{"repository":"modiqo/waggle","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/modiqo/waggle/releases/download/v0.5.3/waggle-cli-x86_64-pc-windows-msvc.zip","sha256":"60f2180444d59279d6cf7f08dc2c1ca6e63b4879747d03dd726ef1b04743b2a8","bins":{"waggle":"waggle.exe"}}}}}}

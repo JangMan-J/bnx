@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"linux-china/zawk","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/linux-china/zawk/releases/download/v0.8.1/zawk-x86_64-pc-windows-msvc.zip","sha256":"4ecd36f0ca7a198d0d43de9168560f688c24c8238e714500b7ba5320a56d2b52","bins":{"zawk":"zawk.exe"}}}}}}

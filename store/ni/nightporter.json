@@ -1,0 +1,1 @@
+{"releases":{"0.9.0":{"repository":"night-porter/nightporter","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/night-porter/nightporter/releases/download/v0.9.0/nightporter-x86_64-pc-windows-msvc.zip","sha256":"5a6d9ede7e238a4a3ad582a7e460bcd9d1967a3393c7270c1bb63017d0b0da81","bins":{"nightporter":"nightporter.exe"}}}}}}

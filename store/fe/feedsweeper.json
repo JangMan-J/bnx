@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"ticky/feedsweeper","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ticky/feedsweeper/releases/download/v0.1.2/feedsweeper-x86_64-pc-windows-msvc.zip","sha256":"02b9d9152520556f10ee72c5c3a8b969c35e0f45f83f54366704335072561bbf","bins":{"feedsweeper":"feedsweeper.exe"}}}}}}

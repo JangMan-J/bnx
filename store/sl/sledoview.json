@@ -1,0 +1,1 @@
+{"releases":{"1.2.0":{"repository":"sgchris/sledoview","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sgchris/sledoview/releases/download/v1.2.0/sledoview-x86_64-pc-windows-msvc.zip","sha256":"5a860f423d29d27b54786cec52a8c46cbf433cd8ec4ad52d097a35f8a4d46d23","bins":{"sledoview":"sledoview.exe"}}}}}}

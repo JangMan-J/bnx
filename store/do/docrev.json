@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"kaneko1117/docrev","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kaneko1117/docrev/releases/download/v0.6.1/docrev-x86_64-pc-windows-msvc.zip","sha256":"d34a476c6ebd61cb56435137c1a402b08b47e1a0a13e2f77599f52b00e9cd37a","bins":{"docrev":"docrev.exe"}}}}}}

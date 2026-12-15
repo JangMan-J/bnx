@@ -1,0 +1,1 @@
+{"releases":{"0.2.36":{"repository":"auser/traefikctl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/auser/traefikctl/releases/download/v0.2.36/traefikctl-x86_64-pc-windows-msvc.zip","sha256":"a087504c21a9682ca178ec2d25553468c81db5603ce43d45b187a82ed3ce6a5b","bins":{"traefikctl":"traefikctl.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"dannyota/kiro-trust","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dannyota/kiro-trust/releases/download/v0.4.0/kiro-trust-x86_64-pc-windows-msvc.zip","sha256":"31525f0a0cc476cd057bae7b8413754d64cfeaf4dd289eea276ae765e4bc8933","bins":{"kiro-trust":"kiro-trust.exe"}}}}}}

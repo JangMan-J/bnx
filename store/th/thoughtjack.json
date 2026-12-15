@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"thoughtgate/thoughtjack","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/thoughtgate/thoughtjack/releases/download/v0.6.0/thoughtjack-x86_64-pc-windows-msvc.zip","sha256":"a0a14cae5fa43cf1c85a30a0c9b67c1654120c8b73a0617e76a9b859bf4a054d","bins":{"thoughtjack":"thoughtjack.exe"}}}}}}

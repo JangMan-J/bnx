@@ -1,0 +1,1 @@
+{"releases":{"0.7.2":{"repository":"kechol/heal","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kechol/heal/releases/download/v0.7.2/heal-cli-x86_64-pc-windows-msvc.zip","sha256":"1d2634a602d2ed735bfef4a7cf0100fd8a391cecd92748daea19b5536ffbee9e","bins":{"heal":"heal.exe"}}}}}}

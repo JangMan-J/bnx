@@ -1,0 +1,1 @@
+{"releases":{"0.1.16":{"repository":"NatLabRockies/r2x-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/NatLabRockies/r2x-cli/releases/download/v0.1.16/r2x-x86_64-pc-windows-msvc.zip","sha256":"76eaa69d3fb841cf4d60c3a68b1e825bdfd5eb9c85cf53c2ea54a1175f119f08","bins":{"r2x":"r2x.exe","r2x-runtime":"r2x-runtime.exe"}}}}}}

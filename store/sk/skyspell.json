@@ -1,0 +1,1 @@
+{"releases":{"5.0.2":{"repository":"your-tools/skyspell","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/your-tools/skyspell/releases/download/v5.0.2/skyspell-x86_64-pc-windows-msvc.zip","sha256":"8377636ebd2f1aa5b3171b56f884985390d8c2ca48402560ec0657a8628f8b81","bins":{"skyspell":"skyspell.exe"}}}}}}

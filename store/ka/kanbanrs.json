@@ -1,0 +1,1 @@
+{"releases":{"0.2.5":{"repository":"epsilon-phase/kanbanrs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epsilon-phase/kanbanrs/releases/download/v0.2.5/kanbanrs-x86_64-pc-windows-msvc.zip","sha256":"b669f6aa394e2025885a0ac2c6948631c195ffcf9a2ca1b26a90750e49e3ac2b","bins":{"kanbanrs":"kanbanrs.exe"}}}}}}

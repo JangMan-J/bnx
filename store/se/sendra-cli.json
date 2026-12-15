@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"sendra-lab/Sendra","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sendra-lab/Sendra/releases/download/v0.1.0/sendra-cli-x86_64-pc-windows-msvc.zip","sha256":"a8aa389688e756d20ba566ee705a59a5793cff0069e0d21753328d66fc17fee1","bins":{"sendra":"sendra.exe"}}}}}}

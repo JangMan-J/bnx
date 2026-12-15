@@ -1,0 +1,1 @@
+{"releases":{"2.2.1":{"repository":"sripwoud/cza","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sripwoud/cza/releases/download/v2.2.1/cza-x86_64-pc-windows-msvc.zip","sha256":"197480efca26f18330b407cc469f291e33a64e69f67098b1a03d950d3694fcf9","bins":{"cza":"cza.exe"}}}}}}

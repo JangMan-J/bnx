@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"major/schwab-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/major/schwab-rs/releases/download/v0.6.0/schwab-x86_64-pc-windows-msvc.zip","sha256":"156a6ac85d95929d4a5b5d41f6a724ee13941f17622abac2b5dfc12f6428f6cb","bins":{"schwab-agent":"schwab-agent.exe"}}}}}}

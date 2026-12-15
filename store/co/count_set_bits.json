@@ -1,0 +1,1 @@
+{"releases":{"0.0.18":{"repository":"RandyMcMillan/count_set_bits","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/RandyMcMillan/count_set_bits/releases/download/v0.0.18/count_set_bits-x86_64-pc-windows-msvc.zip","sha256":"4a060d3d6e4ce84d4115bd2833592fc0bf8f792d693ffe0858e549ce0df146a0","bins":{"count_set_bits":"count_set_bits.exe"}}}}}}

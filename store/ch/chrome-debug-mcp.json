@@ -1,0 +1,1 @@
+{"releases":{"1.5.6":{"repository":"raultov/chrome-debug-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/raultov/chrome-debug-mcp/releases/download/v1.5.6/chrome-debug-mcp-x86_64-pc-windows-msvc.zip","sha256":"8d6bbf81dda2eadd4f3196e22487e021a54896e3677e32706c442cbccb9e674d","bins":{"chrome-debug-mcp":"chrome-debug-mcp.exe"}}}}}}

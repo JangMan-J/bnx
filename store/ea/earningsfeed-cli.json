@@ -1,0 +1,1 @@
+{"releases":{"0.1.9":{"repository":"earningsfeed/earningsfeed-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/earningsfeed/earningsfeed-cli/releases/download/v0.1.9/earningsfeed-cli-x86_64-pc-windows-msvc.zip","sha256":"38b561747dd0c989c8674e3607f7c3c5f50469725b3e897dec0fa25aa6aeec78","bins":{"earningsfeed":"earningsfeed.exe"}}}}}}

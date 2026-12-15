@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"cebarks/quartermaster","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/cebarks/quartermaster/releases/download/v0.7.1/spt-quartermaster-x86_64-unknown-linux-gnu.zip","sha256":"b75fbcc58c61d08d6480a0ea409a35e70e629ba1f05582ee09fb27f8e621dfe1","bins":{"quma":"quma"}}}}}}

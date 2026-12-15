@@ -1,0 +1,1 @@
+{"releases":{"1.4.1":{"repository":"kyraneth/oxblend","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/kyraneth/oxblend/releases/download/v1.4.1/oxblend-1.4.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"8260bf77003c09dd7f835f76115def3a8dc603f7d2477a1a1bbec62078fbe70a","bins":{"oxblend":"oxblend-1.4.1-x86_64-unknown-linux-gnu/oxblend"}}}}}}

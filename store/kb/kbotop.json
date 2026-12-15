@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"wantaekchoi/kbotop","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/wantaekchoi/kbotop/releases/download/v1.0.0/kbotop-x86_64-pc-windows-msvc.zip","sha256":"829848f4d9293d5df127e0262cd66dcdb0f0d5762386ba1fc80671b25bf09e91","bins":{"kbotop":"kbotop.exe"}}}}}}

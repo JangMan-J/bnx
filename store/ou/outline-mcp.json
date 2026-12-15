@@ -1,0 +1,1 @@
+{"releases":{"0.15.3":{"repository":"ynishi/outline-mcp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/outline-mcp/releases/download/v0.15.3/outline-mcp-x86_64-pc-windows-msvc.zip","sha256":"05ecef1da2a77c642e7478584f17ac95fedd74c69df6882690eb78b4fb145892","bins":{"outline-mcp":"outline-mcp.exe"}}}}}}

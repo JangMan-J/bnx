@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"conao3/rust-wirebench","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/conao3/rust-wirebench/releases/download/v0.1.2/cargo-wirebench-v0.1.2-x86_64-pc-windows-msvc.zip","sha256":"07be074241e8ae40712ce04085ce9e6b75792285ad72e65a83cd0f8c4b751055","bins":{"cargo-wirebench":"cargo-wirebench.exe"}}}}}}

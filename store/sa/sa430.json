@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"DKrepsky/sa430","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/DKrepsky/sa430/releases/download/v0.2.2/sa430-x86_64-pc-windows-msvc.zip","sha256":"6233fbb7f728f407ab12e3a81542b78737f0cfb950aa9eef14ada5b63b0c79f9","bins":{"sa430":"sa430.exe"}}}}}}

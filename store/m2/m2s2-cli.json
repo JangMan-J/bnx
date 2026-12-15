@@ -1,0 +1,1 @@
+{"releases":{"0.2.24":{"repository":"M2S2-Engineering-Group/m2s2-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/M2S2-Engineering-Group/m2s2-cli/releases/download/v0.2.24/m2s2-cli-x86_64-pc-windows-msvc.zip","sha256":"3847dc20af000f41d8795c205d28a90d4007cdd71d2497ff2bdf0ef3f8594dc6","bins":{"m2s2":"m2s2.exe"}}}}}}

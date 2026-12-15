@@ -1,0 +1,1 @@
+{"releases":{"0.0.4":{"repository":"artob/distrib","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/artob/distrib/releases/download/0.0.4/distrib-x86_64-pc-windows-msvc.zip","sha256":"f3c62219ce7d486279d9f58c19e436e405ac2160d409ecd3549019399d3a4de8","bins":{"distrib":"distrib.exe"}}}}}}

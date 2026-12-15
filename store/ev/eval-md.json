@@ -1,0 +1,1 @@
+{"releases":{"1.1.0":{"repository":"yitsushi/eval-md","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/yitsushi/eval-md/releases/download/v1.1.0/eval-md-x86_64-pc-windows-msvc.zip","sha256":"2d55b0fa8d0580904a58a471e02f19ce183239137c96495ce8b5d090b39ef25d","bins":{"eval-md":"eval-md.exe"}}}}}}

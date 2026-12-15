@@ -1,0 +1,1 @@
+{"releases":{"0.4.9":{"repository":"zahash/royalguard","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zahash/royalguard/releases/download/v0.4.9/royalguard-x86_64-pc-windows-msvc.zip","sha256":"0d8467dc0b443a2a539c12a4bfab468f66f2b7af5a6992a831d93d8ac6f392e6","bins":{"royalguard":"royalguard.exe"}}}}}}

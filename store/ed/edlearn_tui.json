@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"tcmal/learn-tui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tcmal/learn-tui/releases/download/v0.2.0/edlearn_tui-x86_64-pc-windows-msvc.zip","sha256":"e27d878cc9fb5b3d6068d94a99eecf65d01a669e70454c5d57de18d9a690b004","bins":{"edlearn_tui":"edlearn_tui.exe"}}}}}}

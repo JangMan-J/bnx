@@ -1,0 +1,1 @@
+{"releases":{"0.0.8":{"repository":"Nabzx/mnemosyne","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Nabzx/mnemosyne/releases/download/v0.0.8/mnem-git-x86_64-pc-windows-msvc.zip","sha256":"b9eb72837e4a78087c07a7b18a88ee8e775ef8f07632ced8ee1827ca9d4223f2","bins":{"mnem":"mnem.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"marc47marc47/whichw","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/marc47marc47/whichw/releases/download/v0.2.2/whichw-v0.2.2-x86_64-pc-windows-msvc.zip","sha256":"62a498f62d553409ed3b3a8c66c1e2f7570ecc756fdb263c3c204b1cd0317d0c","bins":{"whichw":"whichw-v0.2.2-x86_64-pc-windows-msvc/whichw.exe"}}}}}}

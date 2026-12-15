@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"excelano/xray","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/xray/releases/download/v0.7.0/x-ray-x86_64-pc-windows-msvc.zip","sha256":"53e23adc06feae1f0142e06c36e9258234edea874ab9be99882207dee9634a15","bins":{"xray":"xray.exe"}}}}}}

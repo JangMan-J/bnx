@@ -1,0 +1,1 @@
+{"releases":{"0.9.21":{"repository":"anzar-software/anzar-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/anzar-software/anzar-cli/releases/download/v0.9.21/anzar-cli-x86_64-pc-windows-msvc.zip","sha256":"b48fd51acca60dd1f6d630bde077eec308569ec3b6869aac80d4bd3d5c8cea99","bins":{"anzar":"anzar.exe"}}}}}}

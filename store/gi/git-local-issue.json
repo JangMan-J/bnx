@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"0xheartcode/git-local-issue","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/0xheartcode/git-local-issue/releases/download/v0.1.2/git-local-issue-x86_64-pc-windows-msvc.zip","sha256":"6e0cc875e788b8ae4a7a41db0db56a956e5c4eb28a6df4107ed1c9e47681eaf1","bins":{"gli":"gli.exe"}}}}}}

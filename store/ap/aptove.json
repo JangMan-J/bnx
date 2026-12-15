@@ -1,0 +1,1 @@
+{"releases":{"1.5.8":{"repository":"aptove/aptove","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aptove/aptove/releases/download/v1.5.8/aptove-x86_64-pc-windows-msvc.zip","sha256":"737b9bd1c3a4f44915829adc9d5b37ebd4c8eeef3f65a2818854ee3dc6dd55cc","bins":{"aptove":"aptove.exe"}}}}}}

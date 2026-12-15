@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"ImanolGo/procquarium","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ImanolGo/procquarium/releases/download/v0.5.0/procquarium-x86_64-pc-windows-msvc.zip","sha256":"7576b0ec683f2e58728ef1881f4e3f0599e02b265e4f876afb99eb77f8838da6","bins":{"procquarium":"procquarium.exe"}}}}}}

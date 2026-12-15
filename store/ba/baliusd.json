@@ -1,0 +1,1 @@
+{"releases":{"0.5.5":{"repository":"txpipe/balius","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/txpipe/balius/releases/download/v0.5.5/baliusd-x86_64-pc-windows-msvc.zip","sha256":"8007e4be398b6f762f84c2ceefcb802c8d798775b07a5b5aa6dccb4a584aa68a","bins":{"baliusd":"baliusd.exe"}}}}}}

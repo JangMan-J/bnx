@@ -1,0 +1,1 @@
+{"releases":{"0.3.4":{"repository":"openskopos/openskopos","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/openskopos/openskopos/releases/download/v0.3.4/skopos-x86_64-pc-windows-msvc.zip","sha256":"c4f3446bee676d9e71e0a1b9bf8b9ae4bc1f148095e8762682b62f34b18c35ff","bins":{"skopos":"skopos.exe"}}}}}}

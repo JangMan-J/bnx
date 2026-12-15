@@ -1,0 +1,1 @@
+{"releases":{"3.2.1":{"repository":"runlevel5/ejsonkms-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/runlevel5/ejsonkms-rs/releases/download/v3.2.1/ejsonkms-3.2.1-x86_64-pc-windows-msvc.zip","sha256":"35cf268d67fb70cd34308fd873998fed4dd4e2a5de744696436003c0a2ba4425","bins":{"ejsonkms":"ejsonkms.exe"}}}}}}

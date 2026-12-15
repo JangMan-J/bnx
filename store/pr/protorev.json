@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"patrickomatic/protorev","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/patrickomatic/protorev/releases/download/v0.1.0/protorev-x86_64-pc-windows-msvc.zip","sha256":"06d76394aa43d3c0b928648a1cfa34489fb8fb6aab23fe88cb632ca77100919f","bins":{"protorev":"protorev.exe"}}}}}}

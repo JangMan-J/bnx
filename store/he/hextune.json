@@ -1,0 +1,1 @@
+{"releases":{"1.1.0":{"repository":"Condorbox/hextune","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Condorbox/hextune/releases/download/v1.1.0/hextune-x86_64-pc-windows-msvc.zip","sha256":"c4d632100460b74a68e56f2761ec979db69097dd8b82b6737e8fe9cb1efef5c2","bins":{"hextune":"hextune.exe"}}}}}}

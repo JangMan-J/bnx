@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"major/marketsurge-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/major/marketsurge-rs/releases/download/v0.5.1/rusty-marketsurge-x86_64-pc-windows-msvc.zip","sha256":"c746a1023c174e3ef65866733a2a7b73ca088e4035ffb51f9fd6c9ab195c1c94","bins":{"marketsurge-agent":"marketsurge-agent.exe"}}}}}}

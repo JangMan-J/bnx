@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"fritzrehde/watchbind","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fritzrehde/watchbind/releases/download/v0.2.1/watchbind-x86_64-pc-windows-msvc.zip","sha256":"e45944eb7c6fa79cc26f1ad043d5aae000c93538c03f33ba10445c513589e05a","bins":{"watchbind":"watchbind.exe"}}}}}}

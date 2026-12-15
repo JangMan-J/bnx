@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"gnufood/parlov","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gnufood/parlov/releases/download/v0.8.0/parlov-x86_64-pc-windows-msvc.zip","sha256":"b607c9c39ce92ccc02af596ec10fcf379d1e2910ba80cd3ffa92c75d6f575d11","bins":{"parlov":"parlov.exe"}}}}}}

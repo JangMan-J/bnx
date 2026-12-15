@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"yinheli/dns-query-monitor","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/yinheli/dns-query-monitor/releases/download/v0.1.0/dns-query-monitor-x86_64-unknown-linux-gnu.tar.gz","sha256":"e4ab959045727288c93c4aec73cb5803c8b3268211ec20306d5f4061b9e12d11","bins":{"dns-query-monitor":"dns-query-monitor"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.11.0":{"repository":"SpollaL/datasight","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SpollaL/datasight/releases/download/v0.11.0/datasight-x86_64-pc-windows-msvc.zip","sha256":"9dbfa4a3a5405c20c919ee84b513fc3b39f2bae4b03a89354ffd6ab21ae15763","bins":{"datasight":"datasight.exe"}}}}}}

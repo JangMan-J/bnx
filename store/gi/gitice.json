@@ -1,0 +1,1 @@
+{"releases":{"2.0.7":{"repository":"msfjarvis/gitice","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/msfjarvis/gitice/releases/download/v2.0.7/gitice-x86_64-pc-windows-msvc.zip","sha256":"88041923464c6f125c28741e3fb301d39f9e62cbb9852b60865558fe9bb6e73d","bins":{"gitice":"gitice.exe"}}}}}}

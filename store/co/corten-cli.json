@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"corten-run/corten","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/corten-run/corten/releases/download/v0.4.0/corten-x86_64-pc-windows-msvc.zip","sha256":"8cee53b8ad3be14f715f6e6c9339011be532024c94c3f92cbd2f1382cbaffb8b","bins":{"corten":"corten.exe"}}}}}}

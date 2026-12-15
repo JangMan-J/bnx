@@ -1,0 +1,1 @@
+{"releases":{"0.4.6":{"repository":"mitsuhiko/systemfd","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mitsuhiko/systemfd/releases/download/0.4.6/systemfd-x86_64-pc-windows-msvc.zip","sha256":"3098ddc24d146f71d75b1c8042e78524d19eb6aacd44baf2e68ab95afbd6764d","bins":{"systemfd":"systemfd.exe"}}}}}}

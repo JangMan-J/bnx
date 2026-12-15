@@ -1,0 +1,1 @@
+{"releases":{"0.1.3":{"repository":"valerymelou/engo","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/valerymelou/engo/releases/download/v0.1.3/engo-cli-x86_64-pc-windows-msvc.zip","sha256":"27ff3cb10ace83f0d46ac7f6436d330fc948b86df06f3811ab5048be5ce099a9","bins":{"engo":"engo.exe"}}}}}}

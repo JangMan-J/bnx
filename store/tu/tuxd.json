@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"Swivelgames/tuxd","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/Swivelgames/tuxd/releases/download/v0.3.2/tuxd-v0.3.2-x86_64-unknown-linux-musl.tar.gz","sha256":"bbbac545989c4be7be1fb667f5025969589b67c27abd8505aa8a5a87288eefce","bins":{"tuxd":"tuxd-v0.3.2-x86_64-unknown-linux-musl/tuxd"}}}}}}

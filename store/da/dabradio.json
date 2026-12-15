@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"xoolive/desperado","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/xoolive/desperado/releases/download/v0.6.0/dabradio-x86_64-pc-windows-msvc.zip","sha256":"1a4ffc2d91ca7df5380a29cc7e0dd94d99e90478ee074d391fe455a4e6dba3eb","bins":{"dabradio":"dabradio.exe"}}}}}}

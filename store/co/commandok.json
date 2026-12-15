@@ -1,0 +1,1 @@
+{"releases":{"0.1.7":{"repository":"64bit/commandOK","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/64bit/commandOK/releases/download/v0.1.7/commandok-x86_64-pc-windows-msvc.zip","sha256":"4804f7d2b0d9abf604a4a5dcd514b40181fe7a1131f15a507f0127946712faaa","bins":{"commandok":"commandok.exe"}}}}}}

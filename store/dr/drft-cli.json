@@ -1,0 +1,1 @@
+{"releases":{"0.23.0":{"repository":"johnmdonahue/drft-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/johnmdonahue/drft-cli/releases/download/v0.23.0/drft-cli-x86_64-pc-windows-msvc.zip","sha256":"8c3b2ecd6aaf6e4abbd9d53563ba3677f2d5aed60793c140f8653b761f2fc4c1","bins":{"drft":"drft.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"inmzhang/qrab","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/inmzhang/qrab/releases/download/v0.1.5/qrab-x86_64-pc-windows-msvc.zip","sha256":"c7a89b0a81f77cbe975401ec324e58568acd35c7a303884cc7d1f60942e1f48d","bins":{"qrab":"qrab.exe"}}}}}}

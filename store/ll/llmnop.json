@@ -1,0 +1,1 @@
+{"releases":{"0.12.0":{"repository":"jpreagan/llmnop","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jpreagan/llmnop/releases/download/v0.12.0/llmnop-x86_64-pc-windows-msvc.zip","sha256":"6091e9d474d2daec62b121564b664a388f9fa6174e29ea09e5a638bcb7d450de","bins":{"llmnop":"llmnop.exe"}}}}}}

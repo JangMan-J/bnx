@@ -1,0 +1,1 @@
+{"releases":{"0.20.0":{"repository":"saman-mb/shipmates","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/saman-mb/shipmates/releases/download/v0.20.0/shipmates-x86_64-pc-windows-msvc.zip","sha256":"90095f8056f9e1bcc7669dfa1b5d0ad37a11559c8048d43a765f0afb8f413eb4","bins":{"shipmates":"shipmates.exe"}}}}}}

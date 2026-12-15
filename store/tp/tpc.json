@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"TeaserPaste/tpcli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TeaserPaste/tpcli/releases/download/v0.3.1/tpc-x86_64-pc-windows-msvc.zip","sha256":"d426a6024141b20f1c9d223e1c202428779af846394c6023a259444f3e9ca180","bins":{"tpc":"tpc.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.22.1":{"repository":"tenequm/pond","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tenequm/pond/releases/download/v0.22.1/pond-x86_64-pc-windows-msvc.zip","sha256":"d1ac6e001f51c8695b7981f21c9bc75016979dc6fa094319bfc19fe691b5d90c","bins":{"pond":"pond.exe","pondw":"pondw.exe"}}}}}}

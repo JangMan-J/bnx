@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"YoannDev90/android-tools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/uitool-x86_64-pc-windows-msvc.zip","sha256":"8efe0d60cefe70f76b18d283270c02388b4562312f3dbf6630ea35045774f89d","bins":{"uitool":"uitool.exe"}}}}}}

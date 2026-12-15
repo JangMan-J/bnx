@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"ar-puuk/drut-dev","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ar-puuk/drut-dev/releases/download/v0.4.2/drut-x86_64-pc-windows-msvc.zip","sha256":"27eb9ac07db1e0e7eed2afb17269e6a09ff020170d027a35dba1ba2c472e44ad","bins":{"drut":"drut.exe"}}}}}}

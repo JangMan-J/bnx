@@ -1,0 +1,1 @@
+{"releases":{"0.0.24":{"repository":"vincentarelbundock/scrutin","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vincentarelbundock/scrutin/releases/download/v0.0.24/scrutin-x86_64-pc-windows-msvc.zip","sha256":"d1151f78b324497daf8bf0dca8b2a68aa9b1f8ecad4c4e997957ad48ae07c159","bins":{"scrutin":"scrutin.exe"}}}}}}

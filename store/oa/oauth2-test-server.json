@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"rust-mcp-stack/oauth2-test-server","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rust-mcp-stack/oauth2-test-server/releases/download/v0.2.3/oauth2-test-server-x86_64-pc-windows-msvc.zip","sha256":"b140006240b885fbe381dbad1081201dfb9d08a3794544549905f1bb6d29eef5","bins":{"oauth2-test-server":"oauth2-test-server.exe"}}}}}}

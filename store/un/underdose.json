@@ -1,0 +1,1 @@
+{"releases":{"0.0.8":{"repository":"LighghtEeloo/underdose","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LighghtEeloo/underdose/releases/download/v0.0.8/underdose-x86_64-pc-windows-msvc.zip","sha256":"288bbc7ad571fc3ceaa8fe708d376a2b68cd5267305dd8666ec956bd2d598a04","bins":{"underdose":"underdose.exe"}}}}}}

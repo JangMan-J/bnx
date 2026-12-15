@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"mirko-pira/skillhealth","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mirko-pira/skillhealth/releases/download/v0.2.0/skillhealth-x86_64-pc-windows-msvc.zip","sha256":"53044986c9928734137f541d67144cc4da5cff2a18e623936aa441066824d9f6","bins":{"skillhealth":"skillhealth.exe"}}}}}}

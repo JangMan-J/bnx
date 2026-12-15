@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"redte-ch/tspure","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/redte-ch/tspure/releases/download/v0.5.0/tspure-x86_64-pc-windows-msvc.zip","sha256":"cad5ba46e99d076ee35f61e7040209b0e7dcc5cbee5608d3b2452de978d75514","bins":{"tspure":"tspure.exe"}}}}}}

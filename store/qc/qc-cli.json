@@ -1,0 +1,1 @@
+{"releases":{"0.6.3":{"repository":"toast1599/qc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/toast1599/qc/releases/download/v0.6.3/qc-cli-x86_64-pc-windows-msvc.zip","sha256":"23a3617e5715f86d46c881a5a9a0f6c41ef80c1446c11cfb8bdb316d0f8083ae","bins":{"qc":"qc.exe"}}}}}}

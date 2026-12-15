@@ -1,0 +1,1 @@
+{"releases":{"0.1.20":{"repository":"nathanreyes/leeway","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/nathanreyes/leeway/releases/download/v0.1.20/leeway-x86_64-pc-windows-msvc.zip","sha256":"7f3385a9a70c56cb1f4c5454b6ee6b38fa7590086e48a595a4ae1e7a39c309b0","bins":{"leeway":"leeway.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.0.1":{"repository":"kataro92/KCell","targets":{"aarch64-apple-darwin":{"url":"https://github.com/kataro92/KCell/releases/download/v0.0.1/kcell-0.0.1-aarch64-apple-darwin.tar.gz","sha256":"b972b9e5328dfe6d4be6c5fedc80151235c88e9697dfe326ded6161dfe8304a6","bins":{"kcell":"kcell-0.0.1-aarch64-apple-darwin/kcell"}}}}}}

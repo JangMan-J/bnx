@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"Punie/no","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Punie/no/releases/download/0.6.0/no-cli-x86_64-pc-windows-msvc.zip","sha256":"e919fad0f1472b41c9604f7a8f0e6e8990cbb68875f428ee1ce6bfaeda92e3bf","bins":{"no":"no.exe"}}}}}}

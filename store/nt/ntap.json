@@ -1,0 +1,1 @@
+{"releases":{"0.11.0":{"repository":"shellrow/ntap","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shellrow/ntap/releases/download/v0.11.0/ntap-x86_64-pc-windows-msvc.zip","sha256":"e373bf3f53f855cf5ff5efdbd25e2c1be21ad5639245993270ce9d592deda129","bins":{"ntap":"ntap.exe"}}}}}}

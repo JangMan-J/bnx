@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"YSCohen/rust-zmanim-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YSCohen/rust-zmanim-cli/releases/download/v0.1.1/rust-zmanim-cli-x86_64-pc-windows-msvc.zip","sha256":"e38959b6e4e03b47c9caedaf8c2a1b21cd8d421938205b635153b15500388020","bins":{"zmanim":"zmanim.exe"}}}}}}

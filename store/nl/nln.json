@@ -1,0 +1,1 @@
+{"releases":{"1.0.1":{"repository":"glennib/nln","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/glennib/nln/releases/download/v1.0.1/nln-x86_64-pc-windows-msvc.zip","sha256":"9b4af344740f82ce2d8e90d671cf9ee0b6aeee11fc91baa406282b931740f3e9","bins":{"nln":"nln.exe"}}}}}}

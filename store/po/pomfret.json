@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"mikewei/pomfret","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mikewei/pomfret/releases/download/v0.5.0/pomfret-x86_64-pc-windows-msvc.zip","sha256":"777937669949f2befc05112e82b0066fc79792d347e65aa834b022104b11680f","bins":{"pomfret":"pomfret.exe"}}}}}}

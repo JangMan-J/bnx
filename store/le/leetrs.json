@@ -1,0 +1,1 @@
+{"releases":{"1.2.2":{"repository":"shadowmkj/leetrs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shadowmkj/leetrs/releases/download/v1.2.2/leetrs-x86_64-pc-windows-msvc.zip","sha256":"179bb95386fdc1fa31c59d77a2bcec116baff2d435ea9f432c9d29064cc13fdf","bins":{"leetrs":"leetrs.exe"}}}}}}

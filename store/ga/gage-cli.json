@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"distillerylabs/gage-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/distillerylabs/gage-rs/releases/download/v0.4.0/gage-cli-x86_64-pc-windows-msvc.zip","sha256":"b3dbf12caf1feefb2b5b657151476b6ae8f519a710306d3e89c8b0cde342eea2","bins":{"gage":"gage.exe"}}}}}}

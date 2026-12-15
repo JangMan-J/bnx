@@ -1,0 +1,1 @@
+{"releases":{"0.1.32":{"repository":"bskaplou/vitaly","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bskaplou/vitaly/releases/download/v0.1.32/vitaly-x86_64-pc-windows-msvc.zip","sha256":"66bf34d7effaed4d7b8e69ef530a1e51307815d2d81dbe3e1365c7f2a80c6648","bins":{"vitaly":"vitaly.exe"}}}}}}

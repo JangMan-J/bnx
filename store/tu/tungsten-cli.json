@@ -1,0 +1,1 @@
+{"releases":{"3.1.1":{"repository":"pwnwrkz/tungsten","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/pwnwrkz/tungsten/releases/download/v3.1.1/tungsten-cli-x86_64-pc-windows-msvc.zip","sha256":"15060848fb3711f0f70bb4438c44b71684884fee6613567f828bd5a7974ef996","bins":{"tungsten":"tungsten.exe"}}}}}}

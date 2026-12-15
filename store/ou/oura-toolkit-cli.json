@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"spxrogers/oura-toolkit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/spxrogers/oura-toolkit/releases/download/v0.5.0/oura-toolkit-cli-x86_64-pc-windows-msvc.zip","sha256":"d4f412e8aa7499d47b0b9de72f6ee803d3ad4f0015177decb4094de94ea831dc","bins":{"oura":"oura.exe"}}}}}}

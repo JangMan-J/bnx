@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"lululau/mfd-rs","targets":{"universal-apple-darwin":{"url":"https://github.com/lululau/mfd-rs/releases/download/v0.3.0/mfd-v0.3.0-universal-apple-darwin.tar.gz","sha256":"07d4a4e4e21d2567715d2035f3771ccc074bdd4deba3b3914d22d7d9fd238c8a","bins":{"mfd":"mfd-v0.3.0-universal-apple-darwin/mfd"}}}}}}

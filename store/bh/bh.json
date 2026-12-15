@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"bountyhub-org/bh","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/bountyhub-org/bh/releases/download/0.6.0/bh-0.6.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"6ec6ab7056e75dc10db878634aa31697b2554fc33376d65ccbb58b8308f2d4aa","bins":{"bh":"bh-0.6.0-x86_64-unknown-linux-gnu/bh"}}}}}}

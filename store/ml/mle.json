@@ -1,0 +1,1 @@
+{"releases":{"0.29.2":{"repository":"hoijui/mle","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/hoijui/mle/releases/download/0.29.2/mle-0.29.2-x86_64-unknown-linux-musl.tar.gz","sha256":"8f2e55fc70f61109391bce1088f01e7436278f09ac012fdf2dd096b3831b4315","bins":{"mle":"mle-0.29.2-x86_64-unknown-linux-musl/mle"}}}}}}

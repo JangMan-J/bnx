@@ -1,0 +1,1 @@
+{"releases":{"2.1.1":{"repository":"wwood/OrfM","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/wwood/OrfM/releases/download/2.1.1/orfm-x86_64-pc-windows-msvc.zip","sha256":"81073695dac87bebd43a5b0eb20b67b7538f15899d061981163b5c03dbf47d5d","bins":{"orfm":"orfm.exe"}}}}}}

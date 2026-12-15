@@ -1,0 +1,1 @@
+{"releases":{"0.16.1":{"repository":"TSODev/mycora","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TSODev/mycora/releases/download/v0.16.1/mycora-v0.16.1-x86_64-pc-windows-msvc.zip","sha256":"43e177ad07267f41fb5654c45664f806befdde53157c72ad9be7540c5a9f9902","bins":{"mycora":"mycora.exe"}}}}}}

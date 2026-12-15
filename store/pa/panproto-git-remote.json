@@ -1,0 +1,1 @@
+{"releases":{"0.79.0":{"repository":"panproto/panproto","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/panproto/panproto/releases/download/v0.79.0/panproto-git-remote-x86_64-pc-windows-msvc.zip","sha256":"4b09a2c92e0a66e074a688792e48d84342d9121ad9469bce10a19d5a76285b98","bins":{"git-remote-panproto":"git-remote-panproto.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"BugenZhao/ilocation","targets":{"aarch64-apple-darwin":{"url":"https://github.com/BugenZhao/ilocation/releases/download/v0.2.0/ilocation-v0.2.0-aarch64-apple-darwin.tar.gz","sha256":"cfde9888e67c12f8f1fe3fb5811b1edf57de01a5e74a9e2908524843076a72b2","bins":{"ilocation":"ilocation-v0.2.0-aarch64-apple-darwin/ilocation"}}}}}}

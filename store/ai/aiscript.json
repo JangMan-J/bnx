@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"aiscriptdev/aiscript","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/aiscriptdev/aiscript/releases/download/v0.2.0/aiscript-x86_64-pc-windows-msvc.zip","sha256":"2f17636036c71021b89e917d56b1f76d063b1686d542465f032d3d0001bb2d56","bins":{"aiscript":"aiscript.exe"}}}}}}

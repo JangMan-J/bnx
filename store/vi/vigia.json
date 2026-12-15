@@ -1,0 +1,1 @@
+{"releases":{"1.3.1":{"repository":"breferrari/vigia","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/breferrari/vigia/releases/download/v1.3.1/vigia-x86_64-pc-windows-msvc.zip","sha256":"937858f1612baa2bcf2d145fbe924662fe9ba2afab619c2373821dfdcc54ba59","bins":{"vigia":"vigia.exe"}}}}}}

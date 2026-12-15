@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-connector-grafana-x86_64-pc-windows-msvc.zip","sha256":"1430682aa9c4dedfeaf5a442b188efbd70986c92d4f965772a029d31f2c941e8","bins":{"seikika-connector-grafana":"seikika-connector-grafana.exe"}}}}}}

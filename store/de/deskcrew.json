@@ -1,0 +1,1 @@
+{"releases":{"0.1.37":{"repository":"acus9345/deskcrew","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/acus9345/deskcrew/releases/download/v0.1.37/deskcrew-x86_64-pc-windows-msvc.zip","sha256":"96f6b288527b8544c90df757577a74d90fa496b35087326bf92207ed4d3a7305","bins":{"deskcrew":"deskcrew.exe"}}}}}}

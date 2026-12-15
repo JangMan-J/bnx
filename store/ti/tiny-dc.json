@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"n1ghtmare/tiny-dc","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/n1ghtmare/tiny-dc/releases/download/v0.1.4/tiny-dc-0.1.4-x86_64-unknown-linux-gnu.zip","sha256":"3f34379cb583e2cbc3087d16726a2d990321c014e5d344c8dd183a138cba5db9","bins":{"tiny-dc":"tiny-dc"}}}}}}

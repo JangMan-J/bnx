@@ -1,0 +1,1 @@
+{"releases":{"0.32.0":{"repository":"probe-rs/probe-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/probe-rs/probe-rs/releases/download/v0.32.0/target-gen-x86_64-pc-windows-msvc.zip","sha256":"d662225dd11a73e9b6a8812f163202d6ca7ba4229fc15c9091a5015178493196","bins":{"target-gen":"target-gen.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.0.2":{"repository":"ectorial/wsr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ectorial/wsr/releases/download/v0.0.2/wsr-x86_64-pc-windows-msvc.zip","sha256":"01a93b991cdfe4a8387b1dee194cdefd38577b244625d3d284f8c9e00a253594","bins":{"wsr":"wsr.exe"}}}}}}

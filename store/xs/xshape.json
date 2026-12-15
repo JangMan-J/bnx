@@ -1,0 +1,1 @@
+{"releases":{"0.5.6":{"repository":"excelano/xshape","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/excelano/xshape/releases/download/v0.5.6/xshape-x86_64-pc-windows-msvc.zip","sha256":"9b2b88210b1a5fa688fb89121223d4fbbc7cac7aebb4fab23cf6ff8bd796de57","bins":{"xshape":"xshape.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.5.1":{"repository":"paninfracon/stormchaser","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/paninfracon/stormchaser/releases/download/v1.5.1/stormchaser-runner-docker-x86_64-unknown-linux-gnu.tar.gz","sha256":"f987e93ba1fc77a464554a95c11dc83290d72f3d25dd169b30ea55a2f363b339","bins":{"stormchaser-runner-docker":"stormchaser-runner-docker"}}}}}}

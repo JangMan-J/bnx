@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"paul-english/gliner2_rs","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/paul-english/gliner2_rs/releases/download/v0.1.2/gliner2-x86_64-unknown-linux-gnu.tar.gz","sha256":"4c9deb6917dd414343f1258ba44aa79f9268e868b85569d2e5e0092c49f8c4b4","bins":{"gliner2":"./bin/gliner2"}}}}}}

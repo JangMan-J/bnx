@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"Yifei0727/baidu-pcs-rs-sdk","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Yifei0727/baidu-pcs-rs-sdk/releases/download/v0.6.0/baidu-pcs-cli-rs-x86_64-pc-windows-msvc.zip","sha256":"46aefef032fc9d809bcb8bdbdbe696c3a46fe0a31badd20e03fd2dfe2e383547","bins":{"baidu-pcs-cli-rs":"baidu-pcs-cli-rs.exe"}}}}}}

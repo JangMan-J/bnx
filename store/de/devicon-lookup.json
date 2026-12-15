@@ -1,0 +1,1 @@
+{"releases":{"0.10.2":{"repository":"coreyja/devicon-lookup","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/coreyja/devicon-lookup/releases/download/v0.10.2/devicon-lookup-x86_64-pc-windows-msvc.zip","sha256":"f97ec82433d408c36c6472c3b4630dc645ad0dc2f7a2cea15d79d2d4e528af72","bins":{"devicon-lookup":"devicon-lookup.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"YDKK/XetGet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YDKK/XetGet/releases/download/v0.1.0/xetget-0.1.0-x86_64-pc-windows-msvc.zip","sha256":"6f41727f4e27e9063d5fabb18a445f86c8a77500b09452fa35a925505cf83a45","bins":{"xetget":"xetget.exe"}}}}}}

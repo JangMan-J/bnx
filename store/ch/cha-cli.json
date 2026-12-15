@@ -1,0 +1,1 @@
+{"releases":{"1.20.0":{"repository":"W-Mai/Cha","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/W-Mai/Cha/releases/download/v1.20.0/cha-cli-x86_64-pc-windows-msvc.zip","sha256":"e486b5f2859e508c39c5b80e5360d1b7fad4d19b9ac3fb939fea2c12d41a4740","bins":{"cha":"cha.exe"}}}}}}

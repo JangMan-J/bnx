@@ -1,0 +1,1 @@
+{"releases":{"0.8.2":{"repository":"mattwparas/steel","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mattwparas/steel/releases/download/v0.8.2/steel-forge-x86_64-pc-windows-msvc.zip","sha256":"5ca3dff46da5c1bd24f87ccfed6644164f99b4765fcb083d2894bf529671c871","bins":{"forge":"forge.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.10":{"repository":"msfjarvis/adnix-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/msfjarvis/adnix-rs/releases/download/v0.4.10/adnix-x86_64-pc-windows-msvc.zip","sha256":"655de2d33955de4bf13118612405b311c6d1b9e7753599192572d20e87b865ff","bins":{"adnix":"adnix.exe"}}}}}}

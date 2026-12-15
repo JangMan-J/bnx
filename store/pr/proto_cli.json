@@ -1,0 +1,1 @@
+{"releases":{"0.65.0":{"repository":"moonrepo/proto","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/moonrepo/proto/releases/download/v0.65.0/proto_cli-x86_64-pc-windows-msvc.zip","sha256":"b9799e8bf0486cbe7ebc48967759332b6a8a9c0b4967b2a06176a0acce8ad916","bins":{"proto":"proto.exe","proto-shim":"proto-shim.exe"}}}}}}

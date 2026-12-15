@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"ynqa/nosy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynqa/nosy/releases/download/v0.1.0/nosy-cli-x86_64-pc-windows-msvc.zip","sha256":"89e74f720f08e3566a8e6386ecb8d5fd8d4d7f171d54bef56e119dbbb5543694","bins":{"nosy":"nosy.exe"}}}}}}

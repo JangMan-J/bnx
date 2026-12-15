@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"0xTimi2233/md-outline","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/0xTimi2233/md-outline/releases/download/v0.2.1/md-outline-x86_64-pc-windows-msvc.zip","sha256":"7517c4e3daea10407e656b9bbbafa19355a1a2ab430419af97f360f9489e789f","bins":{"md-outline":"md-outline.exe"}}}}}}

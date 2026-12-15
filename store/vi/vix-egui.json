@@ -1,0 +1,1 @@
+{"releases":{"3.1.0":{"repository":"vixide/vix","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vixide/vix/releases/download/3.1.0/vix-egui-x86_64-pc-windows-msvc.zip","sha256":"52e874b88426c7beac56b3d313afbd8a4dad23f3e23d86249d6cc7a04b1f1a30","bins":{"vix-egui":"vix-egui.exe"}}}}}}

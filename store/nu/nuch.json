@@ -1,0 +1,1 @@
+{"releases":{"1.3.6":{"repository":"rivethorn/nuch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rivethorn/nuch/releases/download/v1.3.6/nuch-x86_64-pc-windows-msvc.zip","sha256":"7a7ebc258d150a0dcee5249bb4a549fe5fe8ca8352e2a524665fb0cd826b3efd","bins":{"nuch":"nuch.exe"}}}}}}

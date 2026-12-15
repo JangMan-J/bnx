@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"matheuswhite/scope-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/matheuswhite/scope-rs/releases/download/v0.7.1/scope-monitor-x86_64-pc-windows-msvc.zip","sha256":"c33d8ffac664727ac1aea35d7d9a799a7b7c9a5e0f28790b956177cb88aa415f","bins":{"scope":"scope.exe"}}}}}}

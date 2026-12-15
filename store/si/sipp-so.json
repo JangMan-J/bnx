@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"stevedylandev/sipp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/stevedylandev/sipp/releases/download/v0.1.5/sipp-so-x86_64-pc-windows-msvc.zip","sha256":"5994925139edc5b9a8584900d95f08fd6fd31e0aa038277044e7f6fce50358a3","bins":{"sipp":"sipp.exe"}}}}}}

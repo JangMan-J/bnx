@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"samutoljamo/g-fold","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/samutoljamo/g-fold/releases/download/v0.3.2/gfold-cli-x86_64-pc-windows-msvc.zip","sha256":"dfca21976eedced530431da80dd8731e882fcb355b30e7f48de5832694537a26","bins":{"gfold":"gfold.exe"}}}}}}

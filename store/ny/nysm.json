@@ -1,0 +1,1 @@
+{"releases":{"0.3.3":{"repository":"endoze/nysm","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/endoze/nysm/releases/download/v0.3.3/nysm-x86_64-pc-windows-msvc.zip","sha256":"00c16ae3dc30a48699d87e7c8c7706dfa273a5ab6b0bfdc973534f58c7fa5903","bins":{"nysm":"nysm.exe"}}}}}}

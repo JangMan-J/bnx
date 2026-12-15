@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"mmgeorge/papers","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mmgeorge/papers/releases/download/v0.3.1/papers-cli-x86_64-pc-windows-msvc.zip","sha256":"05e70ebec9b1b78723bb6c798be5277ec90c65418fa0d49b3616529ef99394d5","bins":{"papers":"papers.exe"}}}}}}

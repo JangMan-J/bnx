@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"dannyota/elasticctl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dannyota/elasticctl/releases/download/v0.10.0/elasticctl-x86_64-pc-windows-msvc.zip","sha256":"684353bd192df28c271c929acb6f3c3803d392bc5cfbb164bf5134bf26066267","bins":{"elasticctl":"elasticctl.exe","elkctl":"elkctl.exe"}}}}}}

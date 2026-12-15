@@ -1,0 +1,1 @@
+{"releases":{"2.1.1":{"repository":"reflex-search/plenum","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/reflex-search/plenum/releases/download/v2.1.1/plenum-x86_64-pc-windows-msvc.zip","sha256":"d6c920f7fa21e959e851b2159a9d51fb2293a182f06fcf0174cf2e7ae797931d","bins":{"generate-schemas":"generate-schemas.exe","plenum":"plenum.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"vrypan/og-img","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vrypan/og-img/releases/download/v0.2.3/og-img-x86_64-pc-windows-msvc.zip","sha256":"021a61d7405d5a4326c2d4eb3caa29688d4b3989dab50ebaa11630dd14bab950","bins":{"og":"og.exe"}}}}}}

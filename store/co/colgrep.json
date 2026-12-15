@@ -1,0 +1,1 @@
+{"releases":{"1.8.5":{"repository":"lightonai/next-plaid","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lightonai/next-plaid/releases/download/v1.8.5/colgrep-x86_64-pc-windows-msvc.zip","sha256":"4f8f240ccbf17740e70d36b798904cf592622719bf11e9c1c86dc01cf9f2c42d","bins":{"colgrep":"colgrep.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"3.0.0":{"repository":"AhmedLukman/wekan-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AhmedLukman/wekan-cli/releases/download/v3.0.0/wekan-cli-x86_64-pc-windows-msvc.zip","sha256":"cc9a55ee193220fda5029faa6a57684b1daecbb4eb5cdf0b37ed648c177a553b","bins":{"wekan":"wekan.exe"}}}}}}

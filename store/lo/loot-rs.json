@@ -1,0 +1,1 @@
+{"releases":{"0.12.0":{"repository":"JorisJonkers-dev/loot-rs","targets":{"universal-apple-darwin":{"url":"https://github.com/JorisJonkers-dev/loot-rs/releases/download/v0.12.0/loot-rs-universal-apple-darwin.tar.gz","sha256":"a6397aee10e89bb97db4044c48f772c32527ce81cac6e6efaab5992301686e32","bins":{"loot-rs":"./loot-rs"}}}}}}

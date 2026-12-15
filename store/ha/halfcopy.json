@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"vgskye/halfcopy","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vgskye/halfcopy/releases/download/v0.2.1/halfcopy-x86_64-pc-windows-msvc.zip","sha256":"dc26752e9a01ca9541d9030895cac87f219e5a5da7a2abe77e329928a45ec69a","bins":{"halfcopy":"halfcopy.exe"}}}}}}

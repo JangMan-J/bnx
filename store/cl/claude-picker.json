@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"anshul-garg27/claude-picker","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/anshul-garg27/claude-picker/releases/download/v0.5.1/claude-picker-x86_64-pc-windows-msvc.zip","sha256":"22241d1ed7d17264355e71b16c5470fe175938f2447d86bd3cecdd2effdbec31","bins":{"claude-picker":"claude-picker.exe"}}}}}}

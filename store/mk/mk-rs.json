@@ -1,0 +1,1 @@
+{"releases":{"0.2.4":{"repository":"e4779/mk-rs","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/e4779/mk-rs/releases/download/v0.2.4/mk-0.2.4-x86_64-unknown-linux-gnu.tar.gz","sha256":"b9957095fce0df1db614b1aa210d80a280e56de2196f72ded3e5e4ebc333f713","bins":{"mk":"mk"}}}}}}

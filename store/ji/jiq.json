@@ -1,0 +1,1 @@
+{"releases":{"3.35.0":{"repository":"bellicose100xp/jiq","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bellicose100xp/jiq/releases/download/v3.35.0/jiq-x86_64-pc-windows-msvc.zip","sha256":"4952b89868443d44abe4d580637cfac15a3b3a2c9c4b6c3a1e16a748065d0f95","bins":{"jiq":"jiq.exe"}}}}}}

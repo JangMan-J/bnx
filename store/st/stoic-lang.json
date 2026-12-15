@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"stoic-lang/stoic","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/stoic-lang/stoic/releases/download/v0.1.0/stoic-lang-x86_64-pc-windows-msvc.zip","sha256":"9bd76cf430f15cfd839dbb0eb24e4cd64d99b8b733beb803e59250babad8deb6","bins":{"stoic":"stoic.exe"}}}}}}

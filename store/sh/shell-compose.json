@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"pka/shell-compose","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/pka/shell-compose/releases/download/v0.4.0/shell-compose-x86_64-pc-windows-msvc.zip","sha256":"3bf8b4e23e6bd237e091c6c6bb06b258960c3964e4402e587bd70b2e19484674","bins":{"shell-compose":"shell-compose.exe","shell-composed":"shell-composed.exe"}}}}}}

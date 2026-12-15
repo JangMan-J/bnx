@@ -1,0 +1,1 @@
+{"releases":{"0.4.3":{"repository":"Eastsidegunn/mmx","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Eastsidegunn/mmx/releases/download/v0.4.3/mmx-x86_64-pc-windows-msvc.zip","sha256":"c37edd4e2356a0421461d0497e021f1c40f04aea6f678c414b6ce9b73c8b242b","bins":{"mmx":"mmx.exe"}}}}}}

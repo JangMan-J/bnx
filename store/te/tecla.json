@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"ardaydilek/tecla","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ardaydilek/tecla/releases/download/v0.1.0/tecla-x86_64-pc-windows-msvc.zip","sha256":"7a57ae7328ce417dd51d2d01cabf4ca11be5b941c7cc69395eb282171e3e7ee0","bins":{"tecla":"tecla.exe"}}}}}}

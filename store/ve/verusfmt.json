@@ -1,0 +1,1 @@
+{"releases":{"0.7.5":{"repository":"verus-lang/verusfmt","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/verus-lang/verusfmt/releases/download/v0.7.5/verusfmt-x86_64-pc-windows-msvc.zip","sha256":"284a2cc446e73515be20651748bdb815701130d49ab1d33019113f3673ef178f","bins":{"verusfmt":"verusfmt.exe"}}}}}}

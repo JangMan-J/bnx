@@ -1,0 +1,1 @@
+{"releases":{"0.5.1":{"repository":"davidB/json-simple-obfuscator","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/davidB/json-simple-obfuscator/releases/download/0.5.1/json-simple-obfuscator-x86_64-pc-windows-msvc.zip","sha256":"104937e67f5404d09045c42199cb274b282b7488fb7f36a71bfd99a2f695d7b8","bins":{"json-simple-obfuscator":"json-simple-obfuscator.exe"}}}}}}

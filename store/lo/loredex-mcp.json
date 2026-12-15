@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"zkz098/loredex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zkz098/loredex/releases/download/v0.2.1/loredex-mcp-x86_64-pc-windows-msvc.zip","sha256":"2ed6dbe341e96e266ddf15238fa80359b8a4676c1d5b201c067cf933237995ba","bins":{"loredex-mcp":"loredex-mcp.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.23.0":{"repository":"momiji-rs/sasso","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/momiji-rs/sasso/releases/download/v0.23.0/sasso-x86_64-pc-windows-msvc.zip","sha256":"32340315131c929239aa636eb15fc5948dc8693f713ca2c28d47ea5c2e612e9b","bins":{"sasso":"sasso.exe"}}}}}}

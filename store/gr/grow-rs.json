@@ -1,0 +1,1 @@
+{"releases":{"3.0.0":{"repository":"Wilovy09/Grow-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Wilovy09/Grow-rs/releases/download/v3.0.0/grow-rs-x86_64-pc-windows-msvc.zip","sha256":"b8d4df864a0373b9d07900349030138dc9e1ba867f80d0e561b667b6633a6483","bins":{"grow":"grow.exe"}}}}}}

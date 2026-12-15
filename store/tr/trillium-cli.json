@@ -1,0 +1,1 @@
+{"releases":{"0.12.2":{"repository":"trillium-rs/trillium-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/trillium-rs/trillium-cli/releases/download/v0.12.2/trillium-cli-x86_64-pc-windows-msvc.zip","sha256":"8f2ddf61529827c28d4a82e44d55b5df2e2e13011e4503787be8865c62a64c5c","bins":{"trillium":"trillium.exe"}}}}}}

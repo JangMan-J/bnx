@@ -1,0 +1,1 @@
+{"releases":{"0.14.1":{"repository":"tatimblin/sonos-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tatimblin/sonos-cli/releases/download/v0.14.1/sonos-cli-x86_64-pc-windows-msvc.zip","sha256":"cb1b37f8d4d4131fa7be98cdc50a4fd0571205255de4cee4c7c25c95a4afffc0","bins":{"sonos":"sonos.exe"}}}}}}

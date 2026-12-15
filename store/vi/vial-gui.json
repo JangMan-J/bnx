@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"TheRustyPickle/Vial","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/TheRustyPickle/Vial/releases/download/v0.4.0/vial-gui-x86_64-pc-windows-msvc.zip","sha256":"500fdf028a73b842bd9de4f1230a29dc987e7f0e653713b3d358d98cfecbc7e2","bins":{"vial-gui":"vial-gui.exe"}}}}}}

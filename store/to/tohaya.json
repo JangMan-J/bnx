@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"FNNDSC/tohaya","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/FNNDSC/tohaya/releases/download/v0.1.2/tohaya-x86_64-pc-windows-msvc.zip","sha256":"72433fb5f2159e6582787694f6e458cd5b32ba42c10fb3b2c457e38fad32317c","bins":{"tohaya":"tohaya.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"robertlangdonn/vcfkit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/robertlangdonn/vcfkit/releases/download/v0.3.0/vcfkit-cli-x86_64-pc-windows-msvc.zip","sha256":"309c0a5c0445f70216c9f627b1111449a2fc2efaf36f9966ce7c51b925e8d9d7","bins":{"ask_eval":"ask_eval.exe","vcfkit":"vcfkit.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"juvenile454/typst-lens","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/juvenile454/typst-lens/releases/download/v0.1.0/typst-lens-v0.1.0-x86_64-pc-windows-msvc.zip","sha256":"389d499dc25c6e79c77a6595ff3f1661280b9dd4fe57cc2d8ecdfbb6fe93fe6b","bins":{"typst-lens":"typst-lens-v0.1.0-x86_64-pc-windows-msvc/typst-lens.exe"}}}}}}

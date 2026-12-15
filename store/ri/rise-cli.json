@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"EryyynIT/rise","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/EryyynIT/rise/releases/download/v0.8.0/rise-cli-x86_64-pc-windows-msvc.zip","sha256":"4118b228a220b53259ff21c72c0d7732415c4f22699f20c71946b0c18ec1ab13","bins":{"rise":"rise.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.3.2":{"repository":"higebu/dsct","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/higebu/dsct/releases/download/v0.3.2/dsct-x86_64-pc-windows-msvc.zip","sha256":"24a174850b178b4b64edf24b1aa89df74ff99944560d86ce3ba913c53c556430","bins":{"dsct":"dsct.exe"}}}}}}

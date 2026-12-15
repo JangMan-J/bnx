@@ -1,0 +1,1 @@
+{"releases":{"2.0.0":{"repository":"GoPlasmatic/Orion","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/GoPlasmatic/Orion/releases/download/v2.0.0/orion-server-x86_64-pc-windows-msvc.zip","sha256":"f90c911812096367b20b7ccadaf1a13c56774017e3a679037717cecd9ee82b0b","bins":{"orion-server":"orion-server.exe"}}}}}}

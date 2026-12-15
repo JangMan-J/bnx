@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"matheusspacifico/rlsspec","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/matheusspacifico/rlsspec/releases/download/v0.2.0/rlsspec-x86_64-pc-windows-msvc.zip","sha256":"996a838c532f4f740a2b9bf83e057b5f7a08c96ede1c026ac15e2ae64012cd9d","bins":{"rlsspec":"rlsspec.exe"}}}}}}

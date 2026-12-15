@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"bjornkpu/lazydatabricks","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bjornkpu/lazydatabricks/releases/download/v0.1.2/lazydatabricks-x86_64-pc-windows-msvc.zip","sha256":"30468afd4118167eac787ddc69241ef03e13013972f2cf51b412a5b665cfce0f","bins":{"lazydatabricks":"lazydatabricks.exe"}}}}}}

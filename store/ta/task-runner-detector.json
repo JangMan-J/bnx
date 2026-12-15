@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"EloB/task-runner-detector","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/EloB/task-runner-detector/releases/download/v0.4.0/task-runner-detector-x86_64-pc-windows-msvc.zip","sha256":"150a78c82b91999721d49e111de15dc0060f7ff344e873d0a541740f2de5c7ea","bins":{"task":"task.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.12.1":{"repository":"seikika/seikika","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/seikika/seikika/releases/download/v0.12.1/seikika-surface-backstage-x86_64-pc-windows-msvc.zip","sha256":"d08f68d181ca04c6878dc92bf4eb629f8cd0891681ef2b56c4a07af5a0a08099","bins":{"seikika-surface-backstage":"seikika-surface-backstage.exe"}}}}}}

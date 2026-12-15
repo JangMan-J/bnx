@@ -1,0 +1,1 @@
+{"releases":{"3.1.0":{"repository":"vixide/vix","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vixide/vix/releases/download/3.1.0/vix-slint-x86_64-pc-windows-msvc.zip","sha256":"af50c1d4a114c4bd57d0f86a8a92cb9c3cab3800358407f3e1a07cd937a71e10","bins":{"vix-slint":"vix-slint.exe"}}}}}}

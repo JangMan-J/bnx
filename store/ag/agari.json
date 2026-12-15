@@ -1,0 +1,1 @@
+{"releases":{"0.27.0":{"repository":"agari-industries/agari","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/agari-industries/agari/releases/download/v0.27.0/agari-x86_64-pc-windows-msvc.zip","sha256":"552bb5cf5b02feef317777ef0ad0face2a85d1a56af25037d9029dfc00e8d4df","bins":{"agari":"agari.exe"}}}}}}

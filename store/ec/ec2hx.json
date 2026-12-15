@@ -1,0 +1,1 @@
+{"releases":{"1.7.1":{"repository":"senekor/ec2hx","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/senekor/ec2hx/releases/download/v1.7.1/ec2hx-x86_64-pc-windows-msvc.zip","sha256":"84f2863e48063d396e5c740c21599dc12da1d0d35f2c638ce4e363f990d4ce40","bins":{"ec2hx":"ec2hx.exe"}}}}}}

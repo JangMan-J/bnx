@@ -1,0 +1,1 @@
+{"releases":{"0.0.1":{"repository":"DecapodLabs/jalapeno","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/DecapodLabs/jalapeno/releases/download/v0.0.1/jalapeno-x86_64-pc-windows-msvc.zip","sha256":"af499eec63e6b69bd037895ba992f4b36982f3a97a468d06c56c04985d40979a","bins":{"jalapeno":"jalapeno.exe"}}}}}}

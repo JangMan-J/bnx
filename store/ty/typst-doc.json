@@ -1,0 +1,1 @@
+{"releases":{"0.0.5":{"repository":"vincentarelbundock/typst-doc","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vincentarelbundock/typst-doc/releases/download/v0.0.5/typst-doc-x86_64-pc-windows-msvc.zip","sha256":"9df00a86fec7913b897ec8be943263ecd463a2f17c0f23517032e2a726701799","bins":{"typst-doc":"typst-doc.exe"}}}}}}

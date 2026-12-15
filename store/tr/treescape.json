@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"olmo-francesconi/treescape","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/olmo-francesconi/treescape/releases/download/v0.1.1/treescape-x86_64-pc-windows-msvc.zip","sha256":"2ece791617e56810b37c3cc0f3bb23e2d929f8815dcebdc2e23fac48ba57358d","bins":{"treescape":"treescape.exe"}}}}}}

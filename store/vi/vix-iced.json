@@ -1,0 +1,1 @@
+{"releases":{"3.1.0":{"repository":"vixide/vix","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/vixide/vix/releases/download/3.1.0/vix-iced-x86_64-pc-windows-msvc.zip","sha256":"c370dfdfac7c1bf6ab8246258e521dd72070bba8e8fa1ddcbcd7e9a407d59049","bins":{"vix-iced":"vix-iced.exe"}}}}}}

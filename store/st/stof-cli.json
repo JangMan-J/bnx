@@ -1,0 +1,1 @@
+{"releases":{"0.17.5":{"repository":"dev-formata-io/stof-cli","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dev-formata-io/stof-cli/releases/download/v0.17.5/stof-cli-x86_64-pc-windows-msvc.zip","sha256":"198b89e500e6ef886cab4eb3d74938093c7e483e4b043f714fbfc1a2f4928bd0","bins":{"stof":"stof.exe"}}}}}}

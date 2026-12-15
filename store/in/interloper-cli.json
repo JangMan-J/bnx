@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"bobisme/interloper","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bobisme/interloper/releases/download/v0.1.2/interloper-cli-x86_64-pc-windows-msvc.zip","sha256":"428ff3272870187d77fe7adf28475d9089b109f8d8eaf5c78e98eb9b7d381e3e","bins":{"interloper":"interloper.exe"}}}}}}

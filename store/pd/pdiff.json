@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"a10y/pdiff","targets":{"aarch64-apple-darwin":{"url":"https://github.com/a10y/pdiff/releases/download/v0.2.0/pdiff-aarch64-apple-darwin.tar.gz","sha256":"ef8e08b355eff1d25905a67d9e0af9419ec4fa66a8c46c9d9e0749d415377c59","bins":{"pdiff":"pdiff"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"25.3.0":{"repository":"zoni/pingrep","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zoni/pingrep/releases/download/v25.3.0/pingrep-x86_64-pc-windows-msvc.zip","sha256":"f4cd8b2d64c060081a6fd76e3e923ae49e812776605e4849b61b19ded2170f45","bins":{"pingrep":"pingrep.exe"}}}}}}

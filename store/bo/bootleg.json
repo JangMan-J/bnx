@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"hadronomy/bootleg","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hadronomy/bootleg/releases/download/v0.2.0/bootleg-x86_64-pc-windows-msvc.zip","sha256":"a1a169556a38583f5d197d59784cbea6fab3dfd203e38e1be2d8e0173d4e0883","bins":{"bootleg":"bootleg.exe"}}}}}}

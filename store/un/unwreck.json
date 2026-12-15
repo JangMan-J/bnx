@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"ayushdoesdev/unwreck","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ayushdoesdev/unwreck/releases/download/v0.1.0/unwreck-x86_64-pc-windows-msvc.zip","sha256":"84c4b29d56410ce2e0fb72d268cf90727a973d031dbe35261e1cb03af59e8ba2","bins":{"unwreck":"unwreck-x86_64-pc-windows-msvc/unwreck.exe"}}}}}}

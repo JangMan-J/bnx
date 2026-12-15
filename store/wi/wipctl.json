@@ -1,0 +1,1 @@
+{"releases":{"0.6.9":{"repository":"gubasso/wipctl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gubasso/wipctl/releases/download/v0.6.9/wipctl-x86_64-pc-windows-msvc.zip","sha256":"5b0a7be9d5c0436e67a2d4b8f2a317c25c88fc5ba42b94623d56a008d68f6e7b","bins":{"wipctl":"wipctl.exe"}}}}}}

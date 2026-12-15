@@ -1,0 +1,1 @@
+{"releases":{"0.4.3":{"repository":"cppalliance/vibelight","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cppalliance/vibelight/releases/download/v0.4.3/vibelight-x86_64-pc-windows-msvc.zip","sha256":"d68d00209a0fc7278504613f6c4ea52f4513c44869f185cf420271daf773eaed","bins":{"cargo-vibelight":"cargo-vibelight.exe","vibelight":"vibelight.exe"}}}}}}

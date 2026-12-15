@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"okara-io/okara","targets":{"x86_64-apple-darwin":{"url":"https://github.com/okara-io/okara/releases/download/v0.1.1/okara-v0.1.1-x86_64-apple-darwin.tar.gz","sha256":"25017d1474c79fa45693c49078cb5e5833d286a542110637a36890e21c428740","bins":{"okara":"okara"}}}}}}

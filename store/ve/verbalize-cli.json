@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"relu/verbalize","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/relu/verbalize/releases/download/v0.2.0/verbalize-cli-x86_64-pc-windows-msvc.zip","sha256":"cc510ee825b4ce6c1195d6772bb61d7ff6fac6a96632a428128b88cb01cd20f6","bins":{"verbalize":"verbalize.exe"}}}}}}

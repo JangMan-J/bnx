@@ -1,0 +1,1 @@
+{"releases":{"0.1.8":{"repository":"paxoscn/openapi-from-source","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/paxoscn/openapi-from-source/releases/download/v0.1.8/openapi-from-source-x86_64-pc-windows-msvc.zip","sha256":"b009ea4074b05c3df54af0c5c1060987ecaff1c02e22412ccb10e9b4ad0cabe2","bins":{"openapi-from-source":"openapi-from-source.exe"}}}}}}

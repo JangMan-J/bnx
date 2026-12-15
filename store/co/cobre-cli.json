@@ -1,0 +1,1 @@
+{"releases":{"0.18.0":{"repository":"cobre-rs/cobre","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cobre-rs/cobre/releases/download/v0.18.0/cobre-cli-x86_64-pc-windows-msvc.zip","sha256":"bd5f68081ef57c3c6613c26e80f205723d8b24eef77314f385642ccb0138f9e7","bins":{"cobre":"cobre.exe"}}}}}}

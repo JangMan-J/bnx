@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"W-Mai/vegravis","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/W-Mai/vegravis/releases/download/v0.4.2/vegravis-x86_64-pc-windows-msvc.zip","sha256":"9c8dbc34a60bf14a098b5b50a0e1170164602abc425d038f5a0894f8f6325d9d","bins":{"vegravis":"vegravis.exe"}}}}}}

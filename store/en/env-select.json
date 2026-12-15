@@ -1,0 +1,1 @@
+{"releases":{"1.1.3":{"repository":"LucasPickering/env-select","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LucasPickering/env-select/releases/download/v1.1.3/env-select-x86_64-pc-windows-msvc.zip","sha256":"02985b38e7837e71f0306e63672214b14f72e4387f985ff14904eeb64a799034","bins":{"es":"es.exe"}}}}}}

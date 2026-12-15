@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"h4x0r/mgrs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/h4x0r/mgrs/releases/download/v0.4.2/mgrs-x86_64-pc-windows-msvc.zip","sha256":"c459e2fdf7eee9b8609b5e4ca9fb805395a9e44ccf6f9eac7b45808e991a4361","bins":{"mgrs":"mgrs.exe"}}}}}}

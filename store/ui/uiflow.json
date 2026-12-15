@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"YoannDev90/android-tools","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/YoannDev90/android-tools/releases/download/v1.0.4/uiflow-x86_64-pc-windows-msvc.zip","sha256":"780f83084e3369c517668d5a443de82cb442139ccbf5ec76f53e6361329b276a","bins":{"uitest":"uitest.exe"}}}}}}

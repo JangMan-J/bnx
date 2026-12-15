@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"hashbangcore/sheath","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/hashbangcore/sheath/releases/download/v0.2.0/sheath-v0.2.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"866095238ec3a47f66b2a393ba6a09f52501522bfdcd77748f85f20e308063d1","bins":{"sheath":"sheath"}}}}}}

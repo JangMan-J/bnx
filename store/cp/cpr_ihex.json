@@ -1,0 +1,1 @@
+{"releases":{"1.0.1":{"repository":"cloone8/cpr_ihex","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cloone8/cpr_ihex/releases/download/v1.0.1/cpr_ihex-x86_64-pc-windows-msvc.zip","sha256":"56a6a0e6861ceefe1a68bcc8483bfb7c0bb05d21356095df20c7855d64dbe4c3","bins":{"cpr_ihex":"cpr_ihex.exe"}}}}}}

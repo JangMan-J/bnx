@@ -1,0 +1,1 @@
+{"releases":{"0.32.0":{"repository":"crocodile-labs/openmoat","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/crocodile-labs/openmoat/releases/download/v0.32.0/openmoat-x86_64-pc-windows-msvc.zip","sha256":"13d135a906f02dd3dd0eab216e10578421cd91a13b68cad5393e998516cc23b6","bins":{"moat":"moat.exe","openmoat":"openmoat.exe"}}}}}}

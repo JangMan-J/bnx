@@ -1,0 +1,1 @@
+{"releases":{"0.1.6":{"repository":"mainmatter/cargo-autoinherit","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mainmatter/cargo-autoinherit/releases/download/v0.1.6/cargo-autoinherit-x86_64-pc-windows-msvc.zip","sha256":"403850027c8ab580d72cc000ec5c9f0d7f58a054cc7e9a2748357816e83b2c97","bins":{"cargo-autoinherit":"cargo-autoinherit.exe"}}}}}}

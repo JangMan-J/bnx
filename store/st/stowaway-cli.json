@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"russweas/stowaway","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/russweas/stowaway/releases/download/v0.1.5/stowaway-cli-0.1.5-x86_64-unknown-linux-gnu.tar.gz","sha256":"7bd515d526fbf0f9dbee728361d24ef0be9b9d26331660f90041968f98735e2d","bins":{"stowaway":"stowaway"}}}}}}

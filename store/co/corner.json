@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"bantamhq/corner","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bantamhq/corner/releases/download/v0.1.0/corner-x86_64-pc-windows-msvc.zip","sha256":"e9f381743f231a42af5c1f6e0eda24cf573c097368fec1b259860f91ae4898d0","bins":{"corner":"corner.exe"}}}}}}

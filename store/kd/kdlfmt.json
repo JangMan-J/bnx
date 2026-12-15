@@ -1,0 +1,1 @@
+{"releases":{"0.1.7":{"repository":"hougesen/kdlfmt","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hougesen/kdlfmt/releases/download/v0.1.7/kdlfmt-x86_64-pc-windows-msvc.zip","sha256":"39137b98fc32c205a7fc7da98a809c61ac510565569befb5948348f2023b16a5","bins":{"kdlfmt":"kdlfmt.exe"}}}}}}

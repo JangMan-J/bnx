@@ -1,0 +1,1 @@
+{"releases":{"0.36.0":{"repository":"theseus-rs/ristretto","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_javac-x86_64-pc-windows-msvc.zip","sha256":"9a8b039288a248053e6a8f011b10a7d1b44b7a273dcf3dee10ee0da29cdbaf3a","bins":{"javac":"javac.exe"}}}}}}

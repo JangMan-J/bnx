@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"shellrow/nesh","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/shellrow/nesh/releases/download/v0.1.0/nesh-x86_64-pc-windows-msvc.zip","sha256":"e5d7cf51c5ecb54291cabc4e70b1efcbd2c075d235906f7a643b4cc00486fcc4","bins":{"nesh":"nesh.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"1.6.0":{"repository":"ClaudioMascaro/meada","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ClaudioMascaro/meada/releases/download/v1.6.0/meada-x86_64-pc-windows-msvc.zip","sha256":"ec4e93ebd4329d84af3f067be65a149b49bbda48a61ac9583464a304063360b7","bins":{"meada":"meada.exe"}}}}}}

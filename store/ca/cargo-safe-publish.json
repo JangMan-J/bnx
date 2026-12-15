@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"weiznich/cargo-safe-publish","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/weiznich/cargo-safe-publish/releases/download/v0.2.1/cargo-safe-publish-x86_64-pc-windows-msvc.zip","sha256":"669fbc2610b416da65583b4850925554cc55bc77f371e7dd62f24fc995069648","bins":{"cargo-safe-publish":"cargo-safe-publish.exe"}}}}}}

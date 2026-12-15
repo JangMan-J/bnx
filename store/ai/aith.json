@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"sadjow/aith","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sadjow/aith/releases/download/v0.1.0/aith-x86_64-pc-windows-msvc.zip","sha256":"13eff24481ba1385163b62edc377f0a76bad7ce936383838ae00b7c16e7cd0ac","bins":{"aith":"aith.exe"}}}}}}

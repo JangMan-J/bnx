@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"wlof/lumina","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/wlof/lumina/releases/download/v0.1.1/klipsch-lumina-cli-x86_64-pc-windows-msvc.zip","sha256":"899a2248658c8c026e38f1ef26a0a91e079cbbab43a87a2a68298dcbc4f991b5","bins":{"lumina":"lumina.exe"}}}}}}

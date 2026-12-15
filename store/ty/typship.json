@@ -1,0 +1,1 @@
+{"releases":{"0.4.2":{"repository":"sjfhsjfh/typship","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/sjfhsjfh/typship/releases/download/v0.4.2/typship-x86_64-pc-windows-msvc.zip","sha256":"3f08b82e384016fba08231baa14a0f8efb849f46ccd256b802a074a8e277e65a","bins":{"typship":"typship.exe"}}}}}}

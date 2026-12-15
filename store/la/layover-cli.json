@@ -1,0 +1,1 @@
+{"releases":{"1.21.0":{"repository":"KotkaZ/layover-project","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/KotkaZ/layover-project/releases/download/v1.21.0/layover-cli-x86_64-pc-windows-msvc.zip","sha256":"7614da610557d266a75e1ad52762c45b5a6dc67b2d95b9eecebe3c4a88de5acc","bins":{"layover":"layover.exe"}}}}}}

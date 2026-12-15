@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"crocidb/bulletty","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/crocidb/bulletty/releases/download/v0.3.0/bulletty-x86_64-pc-windows-msvc.zip","sha256":"3f281dd650a29cebebce54e9deae35cdecc96109edecfe5bcc10791729fd4e05","bins":{"bulletty":"bulletty.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.1.4":{"repository":"KikuchiTomo/lziff","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/KikuchiTomo/lziff/releases/download/v0.1.4/lziff-x86_64-pc-windows-msvc.zip","sha256":"b8dbfb26fc3dbb9a6d98fac44d1b8a380014442267674709c3c8cb14eea25ba0","bins":{"lziff":"lziff.exe"}}}}}}

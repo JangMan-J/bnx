@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"Daviz2402/PolyRunner","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Daviz2402/PolyRunner/releases/download/v0.2.1/polyrunner-x86_64-pc-windows-msvc.zip","sha256":"df81c239063f53ebe78ae1243b29a30bdb31012b6f6563f370df89a227dc6c8a","bins":{"polyrunner":"polyrunner.exe"}}}}}}

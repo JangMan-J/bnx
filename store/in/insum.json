@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"inscriptum/insum","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/inscriptum/insum/releases/download/0.1.1/insum-x86_64-pc-windows-msvc.zip","sha256":"dc4e3eafb876b00d2b0f156d63d42160cf294723eabbecb0f26a4fc5d22b2032","bins":{"insum":"insum.exe"}}}}}}

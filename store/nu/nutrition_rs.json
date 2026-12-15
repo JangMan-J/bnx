@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"jafayer/nutrition-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jafayer/nutrition-rs/releases/download/v0.3.0/nutrition_rs-x86_64-pc-windows-msvc.zip","sha256":"7cf32723c1be4e692e7ea0a322a688578559042bf8e9ee47d1f5dce0136731aa","bins":{"nutrition":"nutrition.exe"}}}}}}

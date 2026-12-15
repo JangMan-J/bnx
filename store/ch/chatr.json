@@ -1,0 +1,1 @@
+{"releases":{"0.7.3":{"repository":"berdandy/chatr","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/berdandy/chatr/releases/download/v0.7.3/chatr-x86_64-pc-windows-msvc.zip","sha256":"2fe8477e0276f997828d38736601bc6bfb0478a4d9e2c66e957a61f31d263cee","bins":{"chatr":"chatr.exe"}}}}}}

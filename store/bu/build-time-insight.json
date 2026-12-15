@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"Harald-R/build-time-insight","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Harald-R/build-time-insight/releases/download/v0.4.0/build-time-insight-x86_64-pc-windows-msvc.zip","sha256":"345b88fcf2f3f4e20f7176829981ce7452454dee079f06afceeaa323914b7977","bins":{"build-time-insight":"build-time-insight.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"ewhauser/logcompact","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ewhauser/logcompact/releases/download/v0.4.0/logcompact-x86_64-pc-windows-msvc.zip","sha256":"61d641752c3b1ff64969ea265f7f69a001071f96b4e8e8248d12792621a5d6c5","bins":{"logcompact":"logcompact.exe"}}}}}}

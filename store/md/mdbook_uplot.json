@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"n1ght-hunter/mdbook_uplot","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/n1ght-hunter/mdbook_uplot/releases/download/v0.2.0/mdbook_uplot-x86_64-pc-windows-msvc.zip","sha256":"feb33c011456ef51926302203f2e8a7fc2f0b2bf4664abfda79fa5aac6827d48","bins":{"mdbook-uplot":"mdbook-uplot.exe"}}}}}}

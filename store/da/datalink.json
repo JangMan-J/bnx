@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"xoolive/datalink","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/xoolive/datalink/releases/download/v0.4.0/datalink-x86_64-pc-windows-msvc.zip","sha256":"428d38187ac41a790f9eff09dc09019128dab1c1668074fad9c97ae950d83d97","bins":{"datalink":"datalink.exe"}}}}}}

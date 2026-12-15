@@ -1,0 +1,1 @@
+{"releases":{"0.7.0":{"repository":"Abdulkader-Safi/sitevet","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Abdulkader-Safi/sitevet/releases/download/v0.7.0/sitevet-cli-x86_64-pc-windows-msvc.zip","sha256":"3abc0c75be86a924bb802c15a873a6cee9a2d7c388704d70873904a55192282d","bins":{"sitevet":"sitevet.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"2026.8.3":{"repository":"ronaldlokers/sugarrush","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ronaldlokers/sugarrush/releases/download/v2026.8.3/sugarrush-x86_64-pc-windows-msvc.zip","sha256":"5b747470ca540274d0962c7d9e3d45581645b06776998a8a768679ba49cd1bc6","bins":{"sugarrush":"sugarrush.exe"}}}}}}

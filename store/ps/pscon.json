@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"vyusec/pscon","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/vyusec/pscon/releases/download/v0.1.2/pscon-0.1.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"4c45f4c3891fc0539ec017a18db006fed9386fcc9eb0ed64139e9869f2ec59ea","bins":{"pscon":"pscon-0.1.2-x86_64-unknown-linux-gnu/pscon"}}}}}}

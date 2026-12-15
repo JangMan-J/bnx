@@ -1,0 +1,1 @@
+{"releases":{"0.3.3":{"repository":"hars-21/reqsh","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/hars-21/reqsh/releases/download/v0.3.3/reqsh-x86_64-pc-windows-msvc.zip","sha256":"5378a210a1158c2f0625f4accc4dd7c35ff7d4de0c2b0764ee0b142b50faaed0","bins":{"reqsh":"reqsh.exe"}}}}}}

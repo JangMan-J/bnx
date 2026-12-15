@@ -1,0 +1,1 @@
+{"releases":{"0.6.1":{"repository":"diegoglozano/revector","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/diegoglozano/revector/releases/download/v0.6.1/revector-x86_64-pc-windows-msvc.zip","sha256":"153623c9968ff095b1325910171de4bd1872072e28f6a3c82af520356a18312a","bins":{"revector":"revector.exe"}}}}}}

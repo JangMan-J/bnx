@@ -1,0 +1,1 @@
+{"releases":{"0.8.0":{"repository":"montezuma-p/harken","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/montezuma-p/harken/releases/download/v0.8.0/harken-x86_64-pc-windows-msvc.zip","sha256":"12023592c6d838a70cee07850df205c739929092a3f14108064c717ea78d446d","bins":{"harken":"harken.exe"}}}}}}

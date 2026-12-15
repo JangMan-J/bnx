@@ -1,0 +1,1 @@
+{"releases":{"1.0.4":{"repository":"GingerYouth/consta","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/GingerYouth/consta/releases/download/v1.0.4/consta-x86_64-pc-windows-msvc.zip","sha256":"1646e61f38617cae72e2303c84350645c0c058bb61df022aae101055a9a20628","bins":{"consta":"consta.exe"}}}}}}

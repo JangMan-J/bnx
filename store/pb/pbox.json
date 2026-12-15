@@ -1,0 +1,1 @@
+{"releases":{"0.1.20":{"repository":"kierandrewett/pbox","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/kierandrewett/pbox/releases/download/v0.1.20/pbox-0.1.20-x86_64-unknown-linux-musl.tar.gz","sha256":"1c51e26beadad65b4ac443bdfcc18d06f3b257bf9b20cc866749d7a011e8aaa1","bins":{"pbox":"pbox"}}}}}}

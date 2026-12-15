@@ -1,0 +1,1 @@
+{"releases":{"0.5.3":{"repository":"major/fmp-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/major/fmp-rs/releases/download/v0.5.3/rusty-fmp-x86_64-pc-windows-msvc.zip","sha256":"ebadbc4ba3f68e5f9e5260d179f9d792c475353b936dc8ac33016dceffff1951","bins":{"fmp-agent":"fmp-agent.exe"}}}}}}

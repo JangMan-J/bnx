@@ -1,0 +1,1 @@
+{"releases":{"0.3.1":{"repository":"michele-xilo/leCop","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/michele-xilo/leCop/releases/download/v0.3.1/lecop-x86_64-pc-windows-msvc.zip","sha256":"2d8d469018e69d5d785be146200dbe41442a8600bd618a38ce20c0a07d031dae","bins":{"lecop":"lecop.exe"}}}}}}

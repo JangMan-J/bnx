@@ -1,0 +1,1 @@
+{"releases":{"1.12.0":{"repository":"magna-nz/forgetop","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/magna-nz/forgetop/releases/download/v1.12.0/forgetop-x86_64-pc-windows-msvc.zip","sha256":"78cf04a15d23ece88c81e8b32f285c1200483aaec1909debc49cb25fc1381566","bins":{"forgetop":"forgetop.exe"}}}}}}

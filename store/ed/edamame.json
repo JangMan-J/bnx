@@ -1,0 +1,1 @@
+{"releases":{"0.1.9":{"repository":"mijowi/edamame","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mijowi/edamame/releases/download/v0.1.9/edamame-x86_64-pc-windows-msvc.zip","sha256":"1b089cd790cb212dd45a70327f7e9b6026b8145d3064ae436be1dcf49bb3ca13","bins":{"edamame":"edamame.exe"}}}}}}

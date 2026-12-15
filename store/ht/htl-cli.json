@@ -1,0 +1,1 @@
+{"releases":{"0.19.0":{"repository":"ynishi/htl","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ynishi/htl/releases/download/v0.19.0/htl-cli-x86_64-pc-windows-msvc.zip","sha256":"4ea684c1ec795999b4b9525e333db9619f0821075817144fd2617c7b07574c61","bins":{"cargo-htl":"cargo-htl.exe","htl":"htl.exe"}}}}}}

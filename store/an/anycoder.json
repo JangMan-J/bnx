@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"boazy/anycoder","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/boazy/anycoder/releases/download/v0.1.1/anycoder-x86_64-pc-windows-msvc.zip","sha256":"36e43476c75f5d40732a82160ed8061f4cc54f3ed3d1a00acf679507e5e3ec91","bins":{"anycoder":"anycoder.exe"}}}}}}

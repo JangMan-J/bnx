@@ -1,0 +1,1 @@
+{"releases":{"0.10.1":{"repository":"beeb/swpui","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/beeb/swpui/releases/download/v0.10.1/swpui-x86_64-pc-windows-msvc.zip","sha256":"f4deec089d8341e1eba6f13288caa03c28cbb6bc3ae2b784154523732b6243e6","bins":{"swp":"swp.exe"}}}}}}

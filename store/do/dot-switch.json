@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"lushprey/dot-switch","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/lushprey/dot-switch/releases/download/v0.2.1/dot-switch-x86_64-pc-windows-msvc.zip","sha256":"eff02bd7ff0adf96c2490ee622299c8dfd8bd50fe2436bce292ad867fc2d8372","bins":{"dot-switch":"dot-switch.exe"}}}}}}

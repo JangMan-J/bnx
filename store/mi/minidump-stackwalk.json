@@ -1,0 +1,1 @@
+{"releases":{"0.28.1":{"repository":"rust-minidump/rust-minidump","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/rust-minidump/rust-minidump/releases/download/v0.28.1/minidump-stackwalk-x86_64-pc-windows-msvc.zip","sha256":"704e8f464dbb7f7437f1ef254d1b160eacaafca25c91dbe6d0c101409fd72fc3","bins":{"minidump-stackwalk":"minidump-stackwalk.exe"}}}}}}

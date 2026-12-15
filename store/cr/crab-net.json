@@ -1,0 +1,1 @@
+{"releases":{"0.0.4":{"repository":"newfla/crab-net","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/newfla/crab-net/releases/download/v0.0.4/crab-net-x86_64-pc-windows-msvc.zip","sha256":"3c251655c05eec43f696f3cd40658b9a9d46787a48b9bb03258d53a5c4b7e0d0","bins":{"crab-net":"crab-net.exe"}}}}}}

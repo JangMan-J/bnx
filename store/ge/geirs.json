@@ -1,0 +1,1 @@
+{"releases":{"0.1.0":{"repository":"geirs-dev/geirs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/geirs-dev/geirs/releases/download/v0.1.0/geirs-x86_64-pc-windows-msvc.zip","sha256":"71af111d43553d3f5187a85be7d803991dda526eee7b68a5e82545593aad95c5","bins":{"geirs":"geirs.exe"}}}}}}

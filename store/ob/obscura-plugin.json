@@ -1,0 +1,1 @@
+{"releases":{"0.2.3":{"repository":"epicsagas/obscura-plugin","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epicsagas/obscura-plugin/releases/download/v0.2.3/obscura-plugin-x86_64-pc-windows-msvc.zip","sha256":"b891a67562bf48981a772525ff644a1eeba5aed656ca109c73564429b9345434","bins":{"obscura-plugin":"obscura-plugin.exe"}}}}}}

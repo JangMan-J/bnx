@@ -1,0 +1,1 @@
+{"releases":{"0.2.2":{"repository":"thezeeck/zek","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/thezeeck/zek/releases/download/v0.2.2/zek-cli-x86_64-pc-windows-msvc.zip","sha256":"2d73c482f6c9063f897aa70a8427297a62fa499157609c8e947e36d81f827c06","bins":{"zek":"zek.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"wcampbell0x2a/test-assets-ureq","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/wcampbell0x2a/test-assets-ureq/releases/download/v0.7.1/dl-v0.7.1-x86_64-unknown-linux-musl.tar.gz","sha256":"edea191c546ec111d074722c52c4c4d92a925b0621bf178043dd24e710de9930","bins":{"dl":"dl"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"iltumio/uncrx-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/iltumio/uncrx-rs/releases/download/v0.3.0/uncrx-rs-x86_64-pc-windows-msvc.zip","sha256":"23fed3c04fb5a8d35099c01b46cfc1c1e7f67f3cb7c51a9aea61e0ee6cd1359d","bins":{"uncrx":"uncrx.exe"}}}}}}

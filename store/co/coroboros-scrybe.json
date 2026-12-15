@@ -1,0 +1,1 @@
+{"releases":{"0.2.1":{"repository":"coroboros/scrybe","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/coroboros/scrybe/releases/download/0.2.1/coroboros-scrybe-x86_64-pc-windows-msvc.zip","sha256":"1dbb16b947e35614bef46b3ed01a7b3fe42f24c60c4f12bb014521a25284acc8","bins":{"scrybe":"scrybe.exe"}}}}}}

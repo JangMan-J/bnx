@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"schpet/envset","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/schpet/envset/releases/download/v0.2.0/envset-x86_64-pc-windows-msvc.zip","sha256":"dce2e80d7efef58b0852e50ca6f59a81d3f0761990423b2c18222235900b7720","bins":{"envset":"envset.exe"}}}}}}

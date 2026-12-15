@@ -1,0 +1,1 @@
+{"releases":{"0.17.5":{"repository":"CDCgov/cfa-simulator","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/CDCgov/cfa-simulator/releases/download/v0.17.5/cfasim-x86_64-pc-windows-msvc.zip","sha256":"afbd4710a083de5531f1ceb573cfc82f9a54d6ac48dc67dc14595d87bd2aa74b","bins":{"cfasim":"cfasim.exe"}}}}}}

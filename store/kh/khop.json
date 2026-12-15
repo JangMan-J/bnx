@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"ikchifo/kubehop","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ikchifo/kubehop/releases/download/v0.4.0/khop-x86_64-pc-windows-msvc.zip","sha256":"0812130f3f9e736eb4cec474789ef9b7d37de85d2e7b175cda1516f7f91ce7cc","bins":{"khop":"khop.exe"}}}}}}

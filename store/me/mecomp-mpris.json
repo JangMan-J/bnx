@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"AnthonyMichaelTDM/mecomp","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AnthonyMichaelTDM/mecomp/releases/download/v0.8.1/mecomp-mpris-x86_64-pc-windows-msvc.zip","sha256":"421ed4630d6637a5ea21bb49d3af8fee61cd705c8dbdd1f0220ff4cad494dd25","bins":{"mecomp-mpris":"mecomp-mpris.exe"}}}}}}

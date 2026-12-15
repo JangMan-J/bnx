@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"SwapShaOnline/hkconnect","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SwapShaOnline/hkconnect/releases/download/v0.1.5/hkc-mcp-x86_64-pc-windows-msvc.zip","sha256":"694d40a2be963ec04a2c540e4f44eb9cb6816c8eb65ac66b8e00d5d2a7339025","bins":{"hkc-mcp":"hkc-mcp.exe"}}}}}}

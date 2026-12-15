@@ -1,0 +1,1 @@
+{"releases":{"0.1.1":{"repository":"n8behavior/sens-o-matic","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/n8behavior/sens-o-matic/releases/download/v0.1.1/sens-o-matic-v0.1.1-x86_64-unknown-linux-musl.tar.gz","sha256":"5436cad22a3d0c9c29aa3c81d420cdb88c2df3a88891a3806f6048bbb2e653d6","bins":{"sens-o-matic":"./sens-o-matic"}}}}}}

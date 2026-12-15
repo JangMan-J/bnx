@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"SimonBure/presse","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SimonBure/presse/releases/download/v0.4.0/presse-x86_64-pc-windows-msvc.zip","sha256":"68231c3f9a21aeb6439ea93786d3b71563bddfcd49ad7084c8eea8d5a370706c","bins":{"presse":"presse.exe"}}}}}}

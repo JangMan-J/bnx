@@ -1,0 +1,1 @@
+{"releases":{"0.2.5":{"repository":"Crazytieguy/precis","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Crazytieguy/precis/releases/download/v0.2.5/precis-x86_64-pc-windows-msvc.zip","sha256":"6646976bae2ca8fbcc6ac803067496eb936c606a9b15617b7372d1600350f5dc","bins":{"precis":"precis.exe"}}}}}}

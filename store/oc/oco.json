@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"boazy/oco","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/boazy/oco/releases/download/v0.1.2/oco-x86_64-pc-windows-msvc.zip","sha256":"46df25abf80501ef98e885ef574c2601b9c1413c5727cf40d72942b8842fcdee","bins":{"oco":"oco.exe"}}}}}}

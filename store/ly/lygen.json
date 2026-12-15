@@ -1,0 +1,1 @@
+{"releases":{"1.0.0":{"repository":"Tyrannican/lygen","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Tyrannican/lygen/releases/download/v1.0.0/lygen-x86_64-pc-windows-msvc.zip","sha256":"9912faf87a2991b55a6ced22d3229b1e89f82504deb98190d06e8e82fa383ec7","bins":{"lygen":"lygen.exe"}}}}}}

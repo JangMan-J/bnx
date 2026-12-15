@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"AdamIsrael/matrix-rain","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AdamIsrael/matrix-rain/releases/download/v0.2.0/matrix-rain-x86_64-pc-windows-msvc.zip","sha256":"307ba05b5aa257670847c7c3561f071b26ffa540860a10671a18b59247165847","bins":{"matrix":"matrix.exe"}}}}}}

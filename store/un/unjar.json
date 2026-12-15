@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"vladkens/unjar","targets":{"aarch64-apple-darwin":{"url":"https://github.com/vladkens/unjar/releases/download/v0.3.0/unjar-v0.3.0-aarch64-apple-darwin.tar.gz","sha256":"afe50db026bace0138092296bb8b3e06ad3bfbd8dff93fdd2933d0e87893664b","bins":{"unjar":"unjar"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.3.0":{"repository":"ebrahim-sameh/shotpaste","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ebrahim-sameh/shotpaste/releases/download/v0.3.0/shotpaste-x86_64-pc-windows-msvc.zip","sha256":"6d706b4305b3fff50f6f228c9d0d3309946abb0626e762e60b55f9ed1d9381b1","bins":{"shotpaste":"shotpaste.exe"}}}}}}

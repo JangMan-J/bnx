@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"agarleanu/concom","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/agarleanu/concom/releases/download/0.2.0/concom-x86_64-pc-windows-msvc.zip","sha256":"1e04411c0936673ef9c71295d03615f00a6c54503a6544c9d2349fa2e1293375","bins":{"concom":"concom.exe"}}}}}}

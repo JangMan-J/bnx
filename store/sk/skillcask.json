@@ -1,0 +1,1 @@
+{"releases":{"0.15.0":{"repository":"GetResponse/skillcask","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/GetResponse/skillcask/releases/download/v0.15.0/skillcask-x86_64-pc-windows-msvc.zip","sha256":"f0a60f3a9c8444985c900cf260929c02ab1fbcc04b7c52690eeae2b684f6d240","bins":{"skillcask":"skillcask.exe"}}}}}}

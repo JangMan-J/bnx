@@ -1,0 +1,1 @@
+{"releases":{"3.0.0":{"repository":"LyonSyonII/hunt-rs","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LyonSyonII/hunt-rs/releases/download/v3.0.0/hunt-x86_64-pc-windows-msvc.zip","sha256":"a8ebe23cf7c406182d5c0df335aa40098dc8836f97b5d8cb6463eaf16ad29b99","bins":{"hunt":"hunt.exe"}}}}}}

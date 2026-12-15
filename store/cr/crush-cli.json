@@ -1,0 +1,1 @@
+{"releases":{"0.4.0":{"repository":"john-agentic-ai-tools/crush","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/john-agentic-ai-tools/crush/releases/download/v0.4.0/crush-0.4.0-x86_64-unknown-linux-musl.tar.gz","sha256":"2a5b3c07d455f30fefab514d0e16df4095637c64126884c6a284e49aabe85bc2","bins":{"crush":"crush"}}}}}}

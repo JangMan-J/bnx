@@ -1,0 +1,1 @@
+{"releases":{"0.8.1":{"repository":"bastien-gallay/roadmark","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bastien-gallay/roadmark/releases/download/v0.8.1/roadmark-x86_64-pc-windows-msvc.zip","sha256":"3a947b2c10718156dc7fe39516fc0e7fdc9a5aa7d200cd56a4f0c50079a47230","bins":{"roadmark":"roadmark.exe"}}}}}}

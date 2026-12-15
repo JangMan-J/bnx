@@ -1,0 +1,1 @@
+{"releases":{"0.6.0":{"repository":"Lythaeon/cmdcode","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Lythaeon/cmdcode/releases/download/v0.6.0/cmdcode-v0.6.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"d24eb14ff374784e98d3ee5a835001102aae048ad8edcdc563be3f6021d1afd1","bins":{"cmdcode":"cmdcode"}}}}}}

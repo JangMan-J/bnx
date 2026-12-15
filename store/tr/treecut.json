@@ -1,0 +1,1 @@
+{"releases":{"0.4.7":{"repository":"bigwalkdoe/treecut","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/bigwalkdoe/treecut/releases/download/v0.4.7/treecut-x86_64-pc-windows-msvc.zip","sha256":"ec240a226bea583479b925d8c93e5b28dfd186cc175b866b20f573c66a31480f","bins":{"treecut":"treecut.exe"}}}}}}

@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"fxpl/scyros","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/fxpl/scyros/releases/download/v0.5.0/scyros-x86_64-pc-windows-msvc.zip","sha256":"994a7f58313a824589338d8aa767550cfd644d4a31eb74d3e29802bcf783870f","bins":{"scyros":"scyros.exe"}}}}}}

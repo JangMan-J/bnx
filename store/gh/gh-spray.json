@@ -1,0 +1,1 @@
+{"releases":{"0.5.0":{"repository":"m1ten/gh-spray","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/m1ten/gh-spray/releases/download/v0.5.0/gh-spray-x86_64-pc-windows-msvc.zip","sha256":"e82d16b39c0fab89d5571548d0b1ab70196ac238ba3a66ddf418defde3ce99ed","bins":{"gh-spray":"gh-spray.exe"}}}}}}

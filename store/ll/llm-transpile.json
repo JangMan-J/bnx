@@ -1,0 +1,1 @@
+{"releases":{"0.4.7":{"repository":"epicsagas/llm-transpile","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/epicsagas/llm-transpile/releases/download/v0.4.7/llm-transpile-x86_64-pc-windows-msvc.zip","sha256":"e1103bf42c2d1e2c70014b2835b6df01f967359a52c9cc5a32417c901b43e138","bins":{"transpile":"transpile.exe"}}}}}}

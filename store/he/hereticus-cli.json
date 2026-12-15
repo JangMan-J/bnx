@@ -1,0 +1,1 @@
+{"releases":{"0.10.0":{"repository":"wc0x2b/hereticus","targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/wc0x2b/hereticus/releases/download/v0.10.0/hereticus-v0.10.0-x86_64-unknown-linux-musl.tar.gz","sha256":"ae4671c12a3c66ee00ccc94f5ecbbea27407e9656b788df9890f23a4bbe54e36","bins":{"hereticus":"hereticus"}}}}}}

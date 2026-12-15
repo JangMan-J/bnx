@@ -1,0 +1,1 @@
+{"releases":{"0.6.5":{"repository":"jwodder/labelmaker","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jwodder/labelmaker/releases/download/v0.6.5/labelmaker-x86_64-pc-windows-msvc.zip","sha256":"f0e870b486699ed982085f7710f20c0e19616f5409b6a2b96959d2a858a6551d","bins":{"labelmaker":"labelmaker.exe"}}}}}}

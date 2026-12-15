@@ -1,0 +1,1 @@
+{"releases":{"0.7.1":{"repository":"kobayashiyabako16g/craber","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/kobayashiyabako16g/craber/releases/download/v0.7.1/craber-x86_64-pc-windows-msvc.zip","sha256":"e846337eea3f116b8fb34b6090f9babff060438af20450118dec1d00e89b286b","bins":{"craber":"craber.exe"}}}}}}

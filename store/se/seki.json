@@ -1,0 +1,1 @@
+{"releases":{"0.1.2":{"repository":"stefafafan/seki","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/stefafafan/seki/releases/download/v0.1.2/seki-x86_64-pc-windows-msvc.zip","sha256":"ad3aea9cd4fc188b9ab0aad39c6af7ecc0fb3ccbcc9bffe42825b37d2588ed13","bins":{"seki":"seki.exe"}}}}}}

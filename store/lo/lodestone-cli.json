@@ -1,0 +1,1 @@
+{"releases":{"0.1.5":{"repository":"cylewitruk/lodestone","targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cylewitruk/lodestone/releases/download/v0.1.5/lodestone-cli-x86_64-pc-windows-msvc.zip","sha256":"294aa0a438d8920a2f5d5b0da16e508dd2022addf60d639346b26ec1c3ede42f","bins":{"lode":"lode.exe"}}}}}}

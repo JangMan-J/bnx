@@ -1,0 +1,1 @@
+{"releases":{"0.2.0":{"repository":"INiNiDS/nothypridle","targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/INiNiDS/nothypridle/releases/download/v0.2.0/nothypridle-0.2.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"4366d81cdd180a2fe373e809352cfc068a439913fa20d6ae0e0b8cfd7e799ce2","bins":{"nothypridle":"nothypridle-0.2.0-x86_64-unknown-linux-gnu/nothypridle"}}}}}}
