@@ -1,25 +1,15 @@
-[package]
-name = "bnx"
-version = "0.3.1"
-description = "npx for crates: find, cache and run prebuilt crate binaries without installing them globally"
-edition = "2024"
-license = "MIT"
-repository = "https://github.com/JangMan-J/bnx"
-keywords = ["cli", "runner", "npx", "binstall", "cache"]
-categories = ["command-line-utilities", "development-tools"]
+[workspace]
+members = ["crates/bnx", "crates/worker"]
+resolver = "3"
 
-[dependencies]
+[workspace.dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-toml = "1"
-ureq = { version = "3", features = ["gzip"] }
+semver = { version = "1", features = ["serde"] }
+jiff = { version = "0.2", default-features = false, features = ["std", "serde"] }
+ureq = { version = "3", features = ["gzip", "json"] }
 flate2 = "1"
 tar = "0.4"
-zip = { version = "9.0.5", default-features = false, features = ["aes-crypto", "deflate"] }
-etcetera = "0.8"
-sha2 = "0.10"
-anyhow = "1.0.105"
-fs2 = "0.4.3"
 
 [profile.release]
 lto = true

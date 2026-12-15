@@ -1,0 +1,35 @@
+[package]
+name = "bnx"
+version = "0.3.1"
+description = "Find, verify and run prebuilt Rust executables without installing them globally"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/JangMan-J/bnx"
+readme = "../../README.md"
+keywords = ["cli", "runner", "npx", "cache"]
+categories = ["command-line-utilities", "development-tools"]
+
+[features]
+test-endpoints = []
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+semver.workspace = true
+jiff.workspace = true
+sha2 = "0.10"
+http = "1"
+ureq.workspace = true
+flate2.workspace = true
+tar.workspace = true
+zip = { version = "9.9", default-features = false, features = ["deflate"] }
+bzip2 = "0.6"
+ruzstd = "0.9"
+lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "xz", "optimization"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_Console"] }
+
+[dev-dependencies]
+tempfile = "3"
+lzma-rust2 = { version = "0.26", features = ["encoder"] }
