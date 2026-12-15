@@ -7,7 +7,7 @@ executable for your platform, verifies it, caches it, and runs it.
 cargo install --locked bnx
 bnx just --version                  # run a tool by crate name
 bnx rg --version                    # run rg from ripgrep
-bnx -p ripgrep@15.1.0 rg --version   # select a package and exact version
+bnx -p ripgrep@16.0.0 rg --version   # select a package and exact version
 bnx --update                        # refresh the verified listing, not bnx
 ```
 
