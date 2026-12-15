@@ -28,10 +28,10 @@
 
   <!-- tagline -->
   <text class="fg" x="96" y="214" font-size="27" font-weight="600">npx for crates</text>
-  <text class="muted" x="96" y="250" font-size="19">Run any crate&#8217;s binary &#8212; no compiling, no installing.</text>
+  <text class="muted" x="96" y="250" font-size="19">Run any crate. No compile, no install.</text>
 
   <!-- terminal card -->
   <rect class="panel" x="864" y="85" width="320" height="150" rx="12"/>
-  <text x="894" y="145" font-size="20"><tspan class="accent">$</tspan><tspan class="fg" dx="12">bnx rg --version</tspan></text>
-  <text class="muted" x="894" y="181" font-size="20">ripgrep 16.0.0</text>
+  <text x="894" y="145" font-size="20"><tspan class="accent">$</tspan><tspan class="fg" dx="12">bnx just build</tspan></text>
+  <text class="muted" x="894" y="181" font-size="20">cargo build --release</text>
 </svg>
