@@ -1,5 +1,5 @@
 {
-  "cursor": 1800,
+  "cursor": 2100,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -392,7 +392,7 @@
     "enekocm7/kargo": "kargo-cli: kargo-cli@0.1.6: not published or yanked; keeping previous index",
     "rice8y/torch-check": "torch-check: torch-check-v0.1.4-x86_64-pc-windows-msvc.zip: missing binaries {'torch-check'}",
     "abnegate/magents": "magents: magents-aarch64-apple-darwin.tar.gz: missing binaries {'magents'}",
-    "limina-agency/osm-tile-compiler": "osm-tile-compiler: osm-tile-compiler@0.7.0: not published or yanked; keeping previous index",
+    "limina-agency/osm-tile-compiler": "osm-tile-compiler: osm-tile-compiler@0.7.1: not published or yanked; keeping previous index",
     "framicheli/av1converter": "av1converter: av1converter-aarch64-apple-darwin.tar.gz: missing binaries {'av1converter'}",
     "h5i-dev/nocompiler": "nocompiler-cli: unexpected asset URL https://github.com/nocompiler-dev/NoCompiler/releases/download/v0.1.5/nocompiler-0.1.5-aarch64-apple-darwin.tar.gz",
     "utensils/ptywright": "ptywright: ptywright-aarch64-apple-darwin.tar.gz: missing binaries {'ptywright-echo-tui'}",
@@ -427,7 +427,7 @@
     "smaniotov/udu": "udu: udu-v0.1.1-x86_64-unknown-linux-gnu.tar.gz: missing binaries {'snapshot'}",
     "chancancode/miseo": "miseo: miseo-v0.1.0-x86_64-unknown-linux-gnu.tar.gz: missing binaries {'miseo'}",
     "lucasbp/pipetrain": "pipetrain: pipetrain@0.16.0: not published or yanked; keeping previous index",
-    "mattbusel/throng": "throng: throng@0.5.0: not published or yanked; keeping previous index",
+    "mattbusel/throng": "throng: throng@0.5.3: not published or yanked; keeping previous index",
     "vitalics/githops": "githops: githops-v0.6.1-aarch64-apple-darwin.tar.gz: missing binaries {'gen-schema'}",
     "cbeech/pertype": "pertype: pertype-aarch64-apple-darwin.tar.gz: missing binaries {'azc', 'colz'}",
     "ruchit-p/essence": "essence-engine: essence-engine@0.3.0: not published or yanked; keeping previous index",
@@ -65617,53 +65617,53 @@
         ]
       },
       {
-        "version": "0.7.0",
+        "version": "0.8.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-aarch64-apple-darwin.tar.gz",
-            "sha256": "ec68fd5d155d673bd3bbc511db293ca986cb58f97bc431193155ddff67934183",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-aarch64-apple-darwin.tar.gz",
+            "sha256": "487f437572dcb0b93e0e00ca2d38b44e8b258364902851cf1ee6ccbd00483848",
             "bins": {
               "raeva": "raeva-aarch64-apple-darwin/raeva"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "83d6b2550bf7238ddcae477db96514787578f1755269f84ff275202eebedc9f7",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "a43a788f06e6cf0995f429a0ed27b7f6fde8c300831e24c589b3d6bced2b9611",
             "bins": {
               "raeva": "raeva-aarch64-unknown-linux-gnu/raeva"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "59ff83609a904847b06483e7e609810d1271407c89ef7258971ab3ad23666d9f",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "9f8947863ebc6cf3d496cca0be2ebc214a3225c92ff1899a6dea43fe62993391",
             "bins": {
               "raeva": "raeva-aarch64-unknown-linux-musl/raeva"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-x86_64-apple-darwin.tar.gz",
-            "sha256": "03b7934f4557ee74742db99ad944c0dcb135f8687fc1276a3ca6f15f01c861cb",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-x86_64-apple-darwin.tar.gz",
+            "sha256": "19b6fd20d21cf85adfa2a4ff96ed64f894a425323c57e1bf11cd8da90490973a",
             "bins": {
               "raeva": "raeva-x86_64-apple-darwin/raeva"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-x86_64-pc-windows-msvc.zip",
-            "sha256": "0eed2dcda0917fa6616fd03c8c11caec5d55d9f7a947e87ae0a300f811b1923b",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-x86_64-pc-windows-msvc.zip",
+            "sha256": "a26239d5c1820a70771f07e57cd2d9701f8f52d146ac04bb05f640df5d5999bd",
             "bins": {
               "raeva": "raeva.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "06b38498657a450621ddaa3cfb592b66c3e7ca45035d31e18d2ffa1bdc53c27a",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "d7be450857f1913dc99cbd21a13c75f5fd64445731f0c2dab776b795375c8701",
             "bins": {
               "raeva": "raeva-x86_64-unknown-linux-gnu/raeva"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/raeva-io/raeva/releases/download/v0.7.0/raeva-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "1b42de30564720bcec648aacb7f6c0f98b4deb4ff432d0690c6610efefeb8e4e",
+            "url": "https://github.com/raeva-io/raeva/releases/download/v0.8.0/raeva-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "efa6e0597e62485ae48fd9b54bcb0a834b88e205b66452bfb0c888c5a1f759f7",
             "bins": {
               "raeva": "raeva-x86_64-unknown-linux-musl/raeva"
             }
@@ -66623,27 +66623,27 @@
         ]
       },
       {
-        "version": "0.8.1",
+        "version": "0.9.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/zuchka/tell-tail/releases/download/v0.8.1/tell-tail-0.8.1-aarch64-apple-darwin.tar.gz",
-            "sha256": "304b0c98939d0cd6c2059cecfb9e7b4827015fab7dc9a1eb0319724196eb0e8e",
+            "url": "https://github.com/zuchka/tell-tail/releases/download/v0.9.0/tell-tail-0.9.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "a10f03830ed93868b0f9fcdba1687de9c3873584e280fd7ecdf138f368e783b1",
             "bins": {
-              "tt": "tell-tail-0.8.1-aarch64-apple-darwin/tt"
+              "tt": "tell-tail-0.9.0-aarch64-apple-darwin/tt"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/zuchka/tell-tail/releases/download/v0.8.1/tell-tail-0.8.1-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "57f5a31954bac86b6af655e5c24173758f3aeff8557cd50ef5e59be5c732558c",
+            "url": "https://github.com/zuchka/tell-tail/releases/download/v0.9.0/tell-tail-0.9.0-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "297db4840b50adf2a6fd7ec0c23b6c24a4c90500e5a3a8661564dd8811ae48bf",
             "bins": {
-              "tt": "tell-tail-0.8.1-aarch64-unknown-linux-musl/tt"
+              "tt": "tell-tail-0.9.0-aarch64-unknown-linux-musl/tt"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/zuchka/tell-tail/releases/download/v0.8.1/tell-tail-0.8.1-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "e1c2c82ea47eedff6ad31a211fa170a129489c710b3211ccb0a7b4fe575be602",
+            "url": "https://github.com/zuchka/tell-tail/releases/download/v0.9.0/tell-tail-0.9.0-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "7db27e2bf2f860367bbaa4b427d71d079d06399c081a0230f374b826bf19cda1",
             "bins": {
-              "tt": "tell-tail-0.8.1-x86_64-unknown-linux-musl/tt"
+              "tt": "tell-tail-0.9.0-x86_64-unknown-linux-musl/tt"
             }
           }
         }
@@ -67566,34 +67566,34 @@
         ]
       },
       {
-        "version": "0.4.1",
+        "version": "0.5.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/casoon/agentmeter/releases/download/v0.4.1/agentmeter-0.4.1-aarch64-apple-darwin.tar.gz",
-            "sha256": "18b96826ff05f3223b9810dc2351179c39b64cc6280c05c3415997f52f7eae95",
+            "url": "https://github.com/casoon/agentmeter/releases/download/v0.5.0/agentmeter-0.5.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "1741b2548f2c17e1f77db38062652d63ba3adb9c5350692ab4be010728d0e187",
             "bins": {
-              "agentmeter": "agentmeter-0.4.1-aarch64-apple-darwin/agentmeter"
+              "agentmeter": "agentmeter-0.5.0-aarch64-apple-darwin/agentmeter"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/casoon/agentmeter/releases/download/v0.4.1/agentmeter-0.4.1-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "8b16a1c7fc457c360a67026cf096a43a617a52ac725a9c04ca6108e548fd2b1a",
+            "url": "https://github.com/casoon/agentmeter/releases/download/v0.5.0/agentmeter-0.5.0-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "185cd3508de31f40099e08d5a6ff01b04d42682b5ba6852caced9bba6878271e",
             "bins": {
-              "agentmeter": "agentmeter-0.4.1-aarch64-unknown-linux-musl/agentmeter"
+              "agentmeter": "agentmeter-0.5.0-aarch64-unknown-linux-musl/agentmeter"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/casoon/agentmeter/releases/download/v0.4.1/agentmeter-0.4.1-x86_64-apple-darwin.tar.gz",
-            "sha256": "e49687a6bbef80de6ffe452ee59c4bc0409445d192471569f828b303e838e5cd",
+            "url": "https://github.com/casoon/agentmeter/releases/download/v0.5.0/agentmeter-0.5.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "77be5577c7447fdd0e37548159742e501eb86323d452944b98d1ee8bb336e9b3",
             "bins": {
-              "agentmeter": "agentmeter-0.4.1-x86_64-apple-darwin/agentmeter"
+              "agentmeter": "agentmeter-0.5.0-x86_64-apple-darwin/agentmeter"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/casoon/agentmeter/releases/download/v0.4.1/agentmeter-0.4.1-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "c4158c748a1b66df727f83e96b091e3b0b191f13dd86c063d75a4a428b35ddf4",
+            "url": "https://github.com/casoon/agentmeter/releases/download/v0.5.0/agentmeter-0.5.0-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "dffe3317b0cdea83dd5bec54a1f29477980e6cd3c9d660f56bc972912556688e",
             "bins": {
-              "agentmeter": "agentmeter-0.4.1-x86_64-unknown-linux-musl/agentmeter"
+              "agentmeter": "agentmeter-0.5.0-x86_64-unknown-linux-musl/agentmeter"
             }
           }
         }
@@ -71345,32 +71345,32 @@
         "prefix": "grad"
       },
       {
-        "version": "0.4.1",
+        "version": "0.4.2",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.1/grad-aarch64-apple-darwin.tar.gz",
-            "sha256": "3ebdf506d3925b48dfb2a990d928ece53cca9835220c290907fa6a431c8d868a",
+            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.2/grad-aarch64-apple-darwin.tar.gz",
+            "sha256": "513d10d670066a19089c1449d9067e52fa375fd6545458ec744d51fa29b10ab4",
             "bins": {
               "grad": "grad-aarch64-apple-darwin/grad"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.1/grad-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "e6bca20061611421edd42b009930b58dcd72a19b6f6786f31d079ecaa3b92d1a",
+            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.2/grad-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "ecd1fa852eafdec4de00c1cd9fdd1444a85cba6c02d9e466819c78a3175ed802",
             "bins": {
               "grad": "grad-aarch64-unknown-linux-musl/grad"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.1/grad-x86_64-apple-darwin.tar.gz",
-            "sha256": "a6779dfb33dfa319d42c0198475bb2152cfc7b7cedd44d0655fb8fadf0476a1c",
+            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.2/grad-x86_64-apple-darwin.tar.gz",
+            "sha256": "f105362f8b9a77103c6c5f4ff587d9979689a22ab1fdffb60517742d4b7280c0",
             "bins": {
               "grad": "grad-x86_64-apple-darwin/grad"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.1/grad-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "4a70769ba965d0009e887e05d99a7594d9d4e5a07190b8452217118bf4d24f76",
+            "url": "https://github.com/Gradiated/grad/releases/download/v0.4.2/grad-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "d936bde76cf38d2a72bba35c26f5322a6fa6d211570e82a3dc20ca2aee3bd137",
             "bins": {
               "grad": "grad-x86_64-unknown-linux-musl/grad"
             }
@@ -73763,41 +73763,41 @@
         ]
       },
       {
-        "version": "0.4.3",
+        "version": "0.4.4",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.3/deliveryboy-0.4.3-aarch64-apple-darwin.tar.gz",
-            "sha256": "08ac6ba36070c33b26b948beb8c705d581f8704e53da954d60321ecccf136f96",
+            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.4/deliveryboy-0.4.4-aarch64-apple-darwin.tar.gz",
+            "sha256": "84f48840c1f901cceaea6446b3ee7e44a440f6c6d9f3a99deffd4b44a6f4b7e3",
             "bins": {
-              "deliver": "deliveryboy-0.4.3-aarch64-apple-darwin/deliver"
+              "deliver": "deliveryboy-0.4.4-aarch64-apple-darwin/deliver"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.3/deliveryboy-0.4.3-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "6b15fc993582eb88af7eeb9583152dd2e878ce4537b6223f4e5dbd64a859028d",
+            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.4/deliveryboy-0.4.4-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "45116ef8a2875041f1c786c8f2a8dd716c734d8c17c5436afc42c90fccffaf37",
             "bins": {
-              "deliver": "deliveryboy-0.4.3-aarch64-unknown-linux-gnu/deliver"
+              "deliver": "deliveryboy-0.4.4-aarch64-unknown-linux-gnu/deliver"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.3/deliveryboy-0.4.3-x86_64-apple-darwin.tar.gz",
-            "sha256": "5aa4f4428fe9b3d03f75b7d1338a8ebca25bd8d4b5fde41d3d1f6abfeadb451b",
+            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.4/deliveryboy-0.4.4-x86_64-apple-darwin.tar.gz",
+            "sha256": "01a0e92f38edcf701db453639f9ec99d38b12a337807a29e092c5acff6048b7e",
             "bins": {
-              "deliver": "deliveryboy-0.4.3-x86_64-apple-darwin/deliver"
+              "deliver": "deliveryboy-0.4.4-x86_64-apple-darwin/deliver"
             }
           },
           "x86_64-pc-windows-gnu": {
-            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.3/deliveryboy-0.4.3-x86_64-pc-windows-gnu.zip",
-            "sha256": "90a6e4a409aa37b4e43b33ead1b3e33cc47a2718248f752f04e4643289ad9e7a",
+            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.4/deliveryboy-0.4.4-x86_64-pc-windows-gnu.zip",
+            "sha256": "7cc93f6fb9f1ca73b6fb9387b63d8e24e047d625e69a2d3b4408aa00e8f60af8",
             "bins": {
               "deliver": "deliver.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.3/deliveryboy-0.4.3-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "f677268f33f7ed0be86ea2149fca82853c869594e8a78f5634912a0d6d359478",
+            "url": "https://github.com/SerenitySoftware/deliveryboy/releases/download/v0.4.4/deliveryboy-0.4.4-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "8b3d0f944422ec9268866465590c87e4f15728e451dca8d4ca14ac721c13347b",
             "bins": {
-              "deliver": "deliveryboy-0.4.3-x86_64-unknown-linux-gnu/deliver"
+              "deliver": "deliveryboy-0.4.4-x86_64-unknown-linux-gnu/deliver"
             }
           }
         }
