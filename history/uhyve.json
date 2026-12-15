@@ -1,0 +1,1 @@
+{"0.10.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/hermit-os/uhyve/releases/download/v0.10.0/uhyve-x86_64-unknown-linux-gnu.tar.gz","sha256":"81d072e000952708345613c6230734b4e992ad470881cf210dd7ade4effaf888","bins":{"uhyve":"uhyve"}}}}}

@@ -1,0 +1,1 @@
+{"1.10.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/SantaChains/heartflow/releases/download/v1.10.0/heartflow-1.10.0-x86_64-pc-windows-msvc.zip","sha256":"95f0d8afa69b289fac271b2068c969fd2eead836c9642cf8db6ca16c2fd7387f","bins":{"hf":"hf.exe"}}}}}

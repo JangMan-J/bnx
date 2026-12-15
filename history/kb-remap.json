@@ -1,0 +1,1 @@
+{"0.4.1":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/rossmacarthur/kb-remap/releases/download/0.4.1/kb-remap-0.4.1-aarch64-apple-darwin.tar.gz","sha256":"18b6f1e0d7719c610c5997a45fd8e42f9d33f44ee0bd2ae17516f193ab780bf3","bins":{"kb-remap":"kb-remap"}}}}}

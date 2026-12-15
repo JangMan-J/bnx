@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/arijit-gogoi/cacheclear/releases/download/v0.1.0/cacheclear-x86_64-pc-windows-msvc.zip","sha256":"63e7b3065f0bbd038c9e6679d0e1c5870f0732652bf27e1927469ffb7676e2f7","bins":{"cacheclear":"cacheclear.exe"}}}}}

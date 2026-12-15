@@ -1,0 +1,1 @@
+{"0.6.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/biface/chromatography/releases/download/v0.6.0/chrom-rs-v0.6.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"19f554813cf7754bb37fe9776c44dd4c70d5189a0c39dadf6fb0f037f328ffd1","bins":{"chrom-rs":"chrom-rs-v0.6.0-x86_64-unknown-linux-gnu/chrom-rs"}}}}}

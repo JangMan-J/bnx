@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Juanbanpar/pkcs11-stack/releases/download/v0.1.0/pkcs11ctl-0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"5b94fda8558a0133b12f9b07db75509c8d4e66854cc9e218d66005ebe0bdfc08","bins":{"pkcs11ctl":"pkcs11ctl-0.1.0-x86_64-unknown-linux-gnu/pkcs11ctl"}}}}}

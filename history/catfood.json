@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/thombruce/catfood/releases/download/v0.2.0/catfood-v0.2.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"4875d7ba217e210db7513958b5ed9eaeeaf4dd0582f3826741dd6408b9411e49","bins":{"catfood":"catfood-v0.2.0-x86_64-unknown-linux-gnu/catfood"}}}}}

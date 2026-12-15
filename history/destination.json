@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/grantspassoregon/destination/releases/download/v0.1.1/destination-x86_64-pc-windows-msvc.zip","sha256":"7a13ff756ffa8fd06cb037bd99fa1c2ffe0db3700585e78012a5f3ad72c787f0","bins":{"destination":"destination.exe"}}}}}

@@ -1,0 +1,1 @@
+{"0.3.3":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/andrei512/devpage/releases/download/v0.3.3/devpage-x86_64-pc-windows-msvc.zip","sha256":"0e3b24a4727a0f3b8d343aff4e8759072bdc644552e47ff13f6c9053a7b95ce6","bins":{"devpage":"devpage.exe"}}}}}

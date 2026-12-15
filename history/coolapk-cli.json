@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/LIghtJUNction/coolapk-cli/releases/download/v0.1.0/coolapk-cli-0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"927f422f52a7c3ae84a0af4dbbaf2477d19e9daf25bb97b1ce3768499597f6a9","bins":{"coolapk":"coolapk-cli-0.1.0-x86_64-unknown-linux-gnu/coolapk"}}}}}

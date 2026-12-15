@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/cumulus13/pyl/releases/download/v0.1.0/pyl-0.1.0-x86_64-pc-windows-msvc.zip","sha256":"1e74f382a3973869776313ede4b2758fa8a2b938e432664efc42392a1fe2a43a","bins":{"pyl":"pyl-0.1.0-x86_64-pc-windows-msvc/pyl.exe"}}}}}

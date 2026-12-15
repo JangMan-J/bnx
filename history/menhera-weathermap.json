@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/menhera-org/menhera-weathermap/releases/download/v0.1.0/menhera-weathermap-0.1.0-x86_64-unknown-linux-musl.tar.gz","sha256":"bfa92b5cef77d94095292ae8011b3c263a19e956986cecdfe47a7d1d6fc9128a","bins":{"menhera-weathermap":"menhera-weathermap"}}}}}

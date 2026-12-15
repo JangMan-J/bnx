@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/BoatRamp/cargo-sift/releases/download/v0.1.0/cargo-sift-x86_64-pc-windows-msvc.zip","sha256":"00cd30ea2850aca4621a118450d26bf948478c0088f9a414810849ca3032c6d4","bins":{"cargo-sift":"cargo-sift-x86_64-pc-windows-msvc/cargo-sift.exe"}}}}}

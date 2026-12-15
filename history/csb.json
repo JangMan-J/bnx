@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/shareefhadid/csb/releases/download/v0.1.0/csb-aarch64-apple-darwin.tar.gz","sha256":"f288d122f91615b6758baf72dbac0b2f78822d82bfc9c5c9637a6b18964ae080","bins":{"csb":"csb"}}}}}

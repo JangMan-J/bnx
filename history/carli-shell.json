@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/wjgilmore/carli/releases/download/v0.1.0/carli-v0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"15ae135ab7d0ee74e57d19a327891352649c346ba0fd68674f6eadd7ce332adb","bins":{"carli":"carli-v0.1.0-x86_64-unknown-linux-gnu/carli"}}}}}

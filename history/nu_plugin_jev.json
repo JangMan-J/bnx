@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/gleb-chipiga/nu_plugin_jev/releases/download/v0.1.1/nu_plugin_jev-x86_64-pc-windows-msvc.zip","sha256":"c60c152ca7277c4e47bc8a2aaa3585dc1f3571aa4f9dea26009cb853ff6e1e09","bins":{"nu_plugin_jev":"nu_plugin_jev.exe"}}}}}

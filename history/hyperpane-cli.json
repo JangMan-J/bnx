@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/fusor-rs/hyperpane/releases/download/v0.1.0/hyperpane-0.1.0-aarch64-apple-darwin.tar.gz","sha256":"77e4e309441cf58f8b7f6932b71a3f36251cb0f0786d2ae2a93cb14e9861e7da","bins":{"hyperpane":"hyperpane-0.1.0-aarch64-apple-darwin/bin/hyperpane"}}}}}

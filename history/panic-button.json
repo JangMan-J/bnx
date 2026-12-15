@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ohtf/panic-button/releases/download/v0.2.0/panic-button-x86_64-pc-windows-msvc.zip","sha256":"41ecfab8324ea8c24695393dcd5ab58f657b209b7593192a3ab2b23e641593b1","bins":{"panic-button":"panic-button.exe","panic-button-agent":"panic-button-agent.exe","panic-button-relay":"panic-button-relay.exe"}}}}}

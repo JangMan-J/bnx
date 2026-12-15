@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/varunswaika/pcap-anon/releases/download/v0.1.0/pcap-anon-x86_64-pc-windows-msvc.zip","sha256":"d340bb25564b8fac78176b43695a7713d70cc5df838a062c62ea80ca9b514c3d","bins":{"pcap-anon":"pcap-anon.exe"}}}}}

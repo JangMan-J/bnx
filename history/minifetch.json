@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/SzilvasiPeter/minifetch/releases/download/v0.3.0/minifetch-x86_64-unknown-linux-gnu.tar.gz","sha256":"c016583e014dcf76a0676322d6f6454fe2b5523804a0a94a4d25c4068138927c","bins":{"minifetch":"minifetch"}}}}}

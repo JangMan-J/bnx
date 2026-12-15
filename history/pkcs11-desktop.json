@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Juanbanpar/pkcs11-stack/releases/download/v0.1.0/pkcs11-desktop-0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"a7a2585d03cda61a50376e625ad0882f0f0973eed681cdb9663394961fa3c706","bins":{"pkcs11-desktop":"pkcs11-desktop-0.1.0-x86_64-unknown-linux-gnu/pkcs11-desktop"}}}}}

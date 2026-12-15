@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/LIghtJUNction/geg/releases/download/v0.1.0/geg-v0.1.0-x86_64-pc-windows-msvc.tar.gz","sha256":"94cc4c72dd12191693f0c41dfffee83beb23d8a3ff7a6f8fc272adeb0d8d8dfc","bins":{"geg":"geg.exe"}}}}}

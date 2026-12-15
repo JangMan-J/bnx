@@ -1,0 +1,1 @@
+{"0.1.2":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ahaoboy/exeico/releases/download/0.1.2/exeico-x86_64-pc-windows-msvc.zip","sha256":"feebf7f37d16e14230dfc51abdb6784dd60bfa3ee7dfa98e333b372e7ae3d20b","bins":{"exeico":"exeico.exe"}}}}}

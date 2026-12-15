@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/hexerei/modelcards/releases/download/v0.1.1/modelcards-x86_64-unknown-linux-gnu.tar.gz","sha256":"b94bf7635a78ed42eba864470726197b6012add9ece27d6d78af0ad46483f1e8","bins":{"modelcards":"modelcards"}}}}}

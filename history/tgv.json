@@ -1,0 +1,1 @@
+{"0.4.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/zeqianli/tgv/releases/download/v0.4.0/tgv-aarch64-apple-darwin.tar.gz","sha256":"b2fe3551e850366204041f27eecafc6366539795f5c0d8e33916366b3114ad0b","bins":{"tgv":"tgv"}}}}}

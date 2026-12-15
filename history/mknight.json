@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/FranciscoJBrito/mknight/releases/download/v0.1.0/mknight-x86_64-unknown-linux-gnu.tar.gz","sha256":"dfd7998712b5fc8537358000d425d9b9ce3cd77bdbdcc7aa790f9d0f52379a97","bins":{"mknight":"mknight"}}}}}

@@ -1,0 +1,1 @@
+{"0.2.3":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/hoijui/obadgen/releases/download/0.2.3/obadgen-0.2.3-x86_64-unknown-linux-musl.tar.gz","sha256":"b92e27242e0eb57091794d099488a69abf9ce28b68af2687b12deec73dd910ea","bins":{"obadgen":"obadgen-0.2.3-x86_64-unknown-linux-musl/obadgen"}}}}}

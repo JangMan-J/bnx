@@ -1,0 +1,1 @@
+{"0.1.6":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/manuel-woelker/nao/releases/download/v0.1.6/nao-v0.1.6-x86_64-unknown-linux-musl.tar.gz","sha256":"66268ea3f640a6a40054153e39a398d6f68e0eb78fe071550056f128b4a01457","bins":{"nao":"nao-v0.1.6-x86_64-unknown-linux-musl/nao"}}}}}

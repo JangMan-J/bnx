@@ -1,0 +1,1 @@
+{"0.2.2":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/abdelkadouss/pkg/releases/download/v0.2.2/pkg-x86_64-unknown-linux-gnu.tar.gz","sha256":"0a7465b1533724cf251151d4d345d2e9ef549e25962b2a66ecfb79a29bcbacc8","bins":{"pkg":"pkg"}}}}}

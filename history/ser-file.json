@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/themadcreator/ser-file/releases/download/v0.1.1/ser-file-v0.1.1-x86_64-pc-windows-msvc.zip","sha256":"7b68829219d7e7dc73c09fbe8ae958136dabf63f184fe0715d078c09d2d17964","bins":{"ser":"ser.exe"}}}}}

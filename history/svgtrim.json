@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/balx/svgtrim/releases/download/v0.1.0/svgtrim-x86_64-pc-windows-msvc.zip","sha256":"d281662e2b969d2666cea2832edb0e8d0fc279f946eea70cfdc8ba6a4d5249ff","bins":{"svgtrim":"svgtrim.exe"}}}}}

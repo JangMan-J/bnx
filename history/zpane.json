@@ -1,0 +1,1 @@
+{"0.5.2":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/zenthora/zpane/releases/download/v0.5.2/zpane-v0.5.2-x86_64-pc-windows-msvc.zip","sha256":"e4d4c4a839e0be716f58333a025ca5b81d2d09f50d5d84b48e32d2293c3f7a0d","bins":{"zpane":"zpane.exe"}}}}}

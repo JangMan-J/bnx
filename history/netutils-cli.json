@@ -1,0 +1,1 @@
+{"0.6.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dreamsxin/netutils-cli/releases/download/v0.6.0/netutils-v0.6.0-x86_64-pc-windows-msvc.zip","sha256":"2d8cbb55668a8ce7d102d21d7f09ef31b8d7f7885845f4060606fdd5cd123b8c","bins":{"netutils":"netutils-v0.6.0-x86_64-pc-windows-msvc/netutils.exe"}}}}}

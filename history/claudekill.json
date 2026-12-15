@@ -1,0 +1,1 @@
+{"0.5.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/olbboy/claudekill/releases/download/v0.5.0/claudekill-aarch64-apple-darwin.tar.gz","sha256":"926e8aa0c5c773f10decb04b84dd9fccb2d81256ca37a01269bb5c11d534c33a","bins":{"claudekill":"claudekill"}}}}}

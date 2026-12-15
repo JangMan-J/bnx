@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"x86_64-apple-darwin":{"url":"https://github.com/kyotalab/kterm/releases/download/v0.2.0/kterm-v0.2.0-x86_64-apple-darwin.tar.gz","sha256":"c8816d8616e60dcad8f63be0e11177d064a1b214b1427de571ba4ee466843065","bins":{"kterm":"kterm"}}}}}

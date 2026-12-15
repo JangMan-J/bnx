@@ -1,0 +1,1 @@
+{"0.5.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/FbN/wdog/releases/download/v0.5.0/wdog-v0.5.0-x86_64-unknown-linux-musl.tar.gz","sha256":"a28fad379064d850e39ccbde5e92acbd06fb7ff11f78e0d8790ba28c50a5ce5c","bins":{"wdog":"wdog"}}}}}

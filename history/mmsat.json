@@ -1,0 +1,1 @@
+{"0.2.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ARU-life-sciences/mmsat/releases/download/v0.2.1/mmsat-x86_64-pc-windows-msvc.zip","sha256":"101e92fbd85dfda20331c4effae731a6f5b6b1d0b2a897db4c66f2a9a373aa29","bins":{"mmsat":"mmsat.exe"}}}}}

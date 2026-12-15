@@ -1,0 +1,1 @@
+{"0.12.2":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/marxin/mdbook-linkcheck2/releases/download/v0.12.2/mdbook-linkcheck2-x86_64-unknown-linux-gnu.tar.gz","sha256":"c68bba37dd07887d308a8c1ccab56aef8250793196e35c0fe517b9c7fbc44c48","bins":{"mdbook-linkcheck2":"mdbook-linkcheck2"}}}}}
