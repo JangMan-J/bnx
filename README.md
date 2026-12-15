@@ -71,7 +71,9 @@ with `SHA256SUMS` to GitHub. It then publishes that same version to crates.io
 using trusted publishing. A push with an already-published version runs CI
 without rebuilding or republishing the release.
 
-The other workflows track crates.io, reconcile and sweep the listing, package
-it daily, and probe the live service. They do not release a new bnx version.
+[Listing maintenance](.github/workflows/maintain.yml) tracks crates.io,
+reconciles and sweeps the listing, and publishes the daily listing package.
+[The live probe](.github/workflows/live.yml) checks the public service without
+publishing anything. Neither workflow releases a new bnx version.
 See [the implementation notes](design/implementation.md#commands-and-workflows)
 for the schedule.

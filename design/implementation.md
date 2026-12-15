@@ -138,7 +138,7 @@ Unix: `std::process::Command::new(path).arg0(exe_name).args(rest).exec()`; the o
 
 Every worker command follows the same commit boundary per batch: check out the data branch, compute a batch's changes in memory, write the changed `store/`, regenerated `links/` and `history/` files and the `state/` files, `git commit`, `git push` (fast-forward only). If the push is rejected, the run fails without retrying; the next run starts from the last pushed state. Because `state/feed.json` is committed with the results, an event is either fully published or re-read next time, and handling an event twice gives the same store.
 
-All worker workflows share one Actions `concurrency` group, so only one Actions writer runs at a time.
+`maintain.yml` runs listing maintenance for each schedule or for a command chosen in a manual run. Its `bnx-listing-writer` concurrency group serializes writes.
 
 ### Commands and workflows
 
@@ -147,8 +147,8 @@ All worker workflows share one Actions `concurrency` group, so only one Actions 
 | `maintain` | every 15 min (`*/15 * * * *`) | feed changes since `state/feed.json`; acceptance attempts for new versions; due retries |
 | `reconcile` | daily | compare every listed release with the crates.io database dump |
 | `sweep-assets` | hourly, in chunks | GraphQL asset metadata for listed archives, one slice per run so every archive is checked once a day; re-verify changed assets |
-| `sweep-weekly` | weekly | try every undecided crates.io version that declares executables and names a GitHub repo, reading `bin_names` and `repository` from the dump |
-| `package` | daily (`listing-package.yml`) | build `listing.json.xz` from `store/` and replace the asset on the `listing` prerelease (`gh release upload listing listing.json.xz --clobber`, creating the prerelease if missing). No commit, no version change |
+| `sweep-weekly` | resumes hourly; a completed pass waits seven days | try every undecided crates.io version that declares executables and names a GitHub repo, reading `bin_names` and `repository` from the dump |
+| `package` | daily | build `listing.json.xz` from `store/` and replace the asset on the `listing` prerelease (`gh release upload listing listing.json.xz --clobber`, creating the prerelease if missing). No commit, no version change |
 | `import` | once | convert today's `progress.json` records into `store/` |
 
 **Releasing the runner.** A runner release is only for code changes. `scripts/release X.Y.Z` downloads the current listing package into `crates/bnx/listing.json.xz`, sets the version in `crates/bnx/Cargo.toml` and `Cargo.lock`, and commits both; pushing that commit to `main` starts `check.yml`, which releases as today (seven archives, the GitHub release, crates.io trusted publishing). `check.yml` refuses to release if the packaged listing's `taken` is more than 8 days before the release commit.
@@ -216,7 +216,7 @@ Each step is done when its observable checks pass; later steps build on it.
 8. **`accept` + `digests`.** ripgrep 15.2.0 accepted with GitHub and checksum-file digests; `nvmrc` 0.0.1 macOS arm64 rejected (stale `SHA256SUMS`); `lopatnov-conduit` 2.5.0 lists `x86_64-unknown-linux-gnu` from `conduit-x86_64-unknown-linux-gnu.tar.gz` via its `conduit-<target>` member and lists no musl target (only `…-musl-gateway` exists); `teams-cli` 0.2.11 lists `teams` only; `cupld` 0.4.0 is read through its `dist-manifest.json`; a fixture repository tagged `foo-v1.2.0` and `foo-server-v1.2.0` gives each package its own release, and one tagged only `v1.2.0` gives both packages that release; a release with no declared executable is not listed.
 9. **`feed` + `maintain`.** `changes_between_commits` between the 2026-12-07 snapshot and a post-collapse `master` reports added, yanked, unyanked, version-deleted and crate-deleted changes (measured: 115,012 in 17 s); `axle-mcp 0.2.5` and `kerb-sdk 0.3.0` come out yanked and, where newest, promote the previous release; replaying the same pair twice leaves the store unchanged; a crate deletion removes store, shards and history, and a later re-creation of the name starts empty; with the clone deleted, the run recovers the old commit by SHA.
 10. **`reconcile`, `retry`, `sweep-assets`, `sweep-weekly`.** A listed release yanked in the dump but never seen in the feed is marked yanked by `reconcile`; a version whose release appears 2 h later is accepted at the 6 h attempt; an asset replaced with different bytes loses its target and adds a line to `state/conflicts.jsonl`; the asset sweep spends no more than its hourly share of GraphQL points.
-11. **Workflows.** `maintain.yml` (every 15 min), `sweeps.yml` (hourly chunks, daily, weekly), `listing-package.yml` (daily: replaces the `listing` asset; the runner's version never changes); remove `index.yml`, `index/`. CI (`check.yml`) builds the workspace and publishes only `bnx`.
+11. **Workflows.** `maintain.yml` follows the feed, sweeps, reconciles, and replaces the daily `listing` asset without changing the runner version. CI (`check.yml`) builds the workspace and publishes only `bnx`. `live.yml` probes the public listing and registry separately.
 12. **`backfill`, once, locally.** The single pass over the census (≈86k earlier releases), resumable from its local results file, then one merge commit; a release `maintain` decided meanwhile is left as `maintain` decided it; shard sizes stay at today's; history files within the measured bounds.
 13. **Release.** README for the new invocation and exit codes; version bump to 0.4.0 on `main`, which the existing workflow tags, builds, releases and publishes.
 

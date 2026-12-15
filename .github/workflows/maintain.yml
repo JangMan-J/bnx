@@ -1,14 +1,102 @@
-name: Follow crates.io
+name: Maintain the verified listing
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/15 * * * *' # follow crates.io
+    - cron: '7 * * * *' # check published archives
+    - cron: '22 * * * *' # advance the weekly sweep
+    - cron: '37 4 * * *' # reconcile with the registry dump
+    - cron: '52 4 * * *' # publish listing.json.xz
   workflow_dispatch:
+    inputs:
+      command:
+        description: Listing operation
+        type: choice
+        options: [maintain, sweep-assets, sweep-weekly, reconcile, package]
+        default: maintain
+        required: true
 
 permissions:
   contents: write
 
+concurrency: bnx-listing-writer
+
 jobs:
-  maintain:
-    uses: ./.github/workflows/worker.yml
-    with:
-      command: maintain
+  run:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      DATA: ../bnx-data
+    steps:
+      - name: Select the listing operation
+        id: command
+        env:
+          MANUAL_COMMAND: ${{ inputs.command }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          case "${MANUAL_COMMAND:-$SCHEDULE}" in
+            maintain|'*/15 * * * *') command=maintain ;;
+            sweep-assets|'7 * * * *') command=sweep-assets ;;
+            sweep-weekly|'22 * * * *') command=sweep-weekly ;;
+            reconcile|'37 4 * * *') command=reconcile ;;
+            package|'52 4 * * *') command=package ;;
+            *) echo 'Unknown listing operation' >&2; exit 1 ;;
+          esac
+          echo "name=$command" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        id: worker
+        with:
+          path: target/release/bnx-worker
+          key: worker-${{ github.sha }}
+      - if: steps.worker.outputs.cache-hit != 'true'
+        run: cargo build --locked --release -p bnx-worker
+      - name: Keep the index clone across feed runs, refresh after the weekly collapse
+        if: steps.command.outputs.name == 'maintain'
+        id: week
+        run: echo "key=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        if: steps.command.outputs.name == 'maintain'
+        with:
+          path: target/index.git
+          key: crates-index-${{ steps.week.outputs.key }}
+      - name: Check out data separately; run code from main only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git fetch --depth=1 origin refs/heads/automation/backfill
+          git worktree add -b automation/backfill "$DATA" FETCH_HEAD
+          if [[ ! -f "$DATA/state/import.json" ]]; then
+            target/release/bnx-worker import --data "$DATA" --push
+          fi
+      - name: Publish completed batches and their cursors together
+        if: steps.command.outputs.name != 'package'
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMMAND: ${{ steps.command.outputs.name }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [[ $COMMAND == maintain ]]; then args+=(--index target/index.git); fi
+          target/release/bnx-worker "$COMMAND" --data "$DATA" --push "${args[@]}"
+      - name: Replace the listing prerelease asset without tagging a runner version
+        if: steps.command.outputs.name == 'package'
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s "$DATA/state/import.json"
+          target/release/bnx-worker package --data "$DATA" --output listing.json.xz
+          xz -dc listing.json.xz | jq -e '.records | length > 0'
+          if ! gh release view listing >/dev/null 2>&1; then
+            gh release create listing --prerelease --target "$GITHUB_SHA" --title 'Verified release listing' --notes 'Use bnx --update to download the latest listing.'
+          fi
+          gh release upload listing listing.json.xz --clobber
