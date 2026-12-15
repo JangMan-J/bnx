@@ -1,5 +1,5 @@
 {
-  "cursor": 2100,
+  "cursor": 2400,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -453,7 +453,7 @@
     "3axap4ehko/xhf": "xhf: xhf@0.0.4: not published or yanked; keeping previous index",
     "hadar01/ripindex": "ripindex: ripindex-0.1.1-aarch64-apple-darwin.tar.gz: missing binaries {'crash-harness'}",
     "corpunum/unumsearch": "unumsearch: unumsearch@0.1.13: not published or yanked; keeping previous index",
-    "saman-mb/cuttle": "cuttle-local-llm: cuttle-local-llm@0.8.28: not published or yanked; keeping previous index",
+    "saman-mb/cuttle": "cuttle-local-llm: cuttle-local-llm@0.8.32: not published or yanked; keeping previous index",
     "andygybels/rdirstat": "rdirstat: rdirstat@1.0.0: not published or yanked; keeping previous index",
     "argon-chat/redslangc": "redslangc: redslangc@0.5.0: not published or yanked; keeping previous index",
     "greensh16/rupico": "rupico: rupico@0.3.0: not published or yanked; keeping previous index",
@@ -76102,34 +76102,34 @@
         ]
       },
       {
-        "version": "0.3.0",
+        "version": "0.4.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.3.0/ripsem-v0.3.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "918a7613eb398a23540139beb3c59f63316afcb89c11e934d9624b6f97c5b862",
+            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.4.0/ripsem-v0.4.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "4eeed9e7ca092dec05ab334ebacd0d1dcb0cc9bc563ceec9ab03b7019c0c6c99",
             "bins": {
-              "ripsem": "ripsem-v0.3.0-aarch64-apple-darwin/ripsem"
+              "ripsem": "ripsem-v0.4.0-aarch64-apple-darwin/ripsem"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.3.0/ripsem-v0.3.0-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "540620d013a3cfd5733bd2207f39cad591d84fec8c17d556256954a7ecb9e714",
+            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.4.0/ripsem-v0.4.0-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "cce67f8159ec76fa5715555eeafac5fe9a3974b20506de33708b24a7f299d36f",
             "bins": {
-              "ripsem": "ripsem-v0.3.0-aarch64-unknown-linux-gnu/ripsem"
+              "ripsem": "ripsem-v0.4.0-aarch64-unknown-linux-gnu/ripsem"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.3.0/ripsem-v0.3.0-x86_64-pc-windows-msvc.zip",
-            "sha256": "af873243c2fa55861c599928299d58d8379915f6b1ff3e80a3e1367e52a6ee78",
+            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.4.0/ripsem-v0.4.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "1e37d216d6e14cddb96dbca527b3f7cba57c9ca6fd1f2416f7591ce6995e840b",
             "bins": {
-              "ripsem": "ripsem-v0.3.0-x86_64-pc-windows-msvc/ripsem.exe"
+              "ripsem": "ripsem-v0.4.0-x86_64-pc-windows-msvc/ripsem.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.3.0/ripsem-v0.3.0-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "e926a29895938439f9a7eddb8af11c4fc5f891da135b2ce0a729ca17704b6d4e",
+            "url": "https://github.com/Sadykhzadeh/ripsem/releases/download/v0.4.0/ripsem-v0.4.0-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "32c814cbf86db1b2820d49e1e393c6a8bc7ed1911aadd7cc8541c1b6a7aca379",
             "bins": {
-              "ripsem": "ripsem-v0.3.0-x86_64-unknown-linux-gnu/ripsem"
+              "ripsem": "ripsem-v0.4.0-x86_64-unknown-linux-gnu/ripsem"
             }
           }
         }
@@ -80201,39 +80201,39 @@
         ]
       },
       {
-        "version": "0.25.0",
+        "version": "0.26.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.25.0/forgemap-aarch64-apple-darwin.tar.gz",
-            "sha256": "b983ebdd1870c40d089c59aea5e12da5c74fe1e2507a9a8ba87dee5a010355c4",
+            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.26.0/forgemap-aarch64-apple-darwin.tar.gz",
+            "sha256": "34ea24caec70f5191b5cef5fbe7af0b0cecf56136c95b42f533204ce645ef956",
             "bins": {
               "forgemap": "forgemap"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.25.0/forgemap-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "50f4d79a63ae9aaf86efd76bf2b8cc37775a8ad58ef006bee905275e98d2f21e",
+            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.26.0/forgemap-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "c7f45150e839d09c5ae891705a652a22cc89e38e0f7223f3df7a010c83b3abe2",
             "bins": {
               "forgemap": "forgemap"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.25.0/forgemap-x86_64-apple-darwin.tar.gz",
-            "sha256": "8e6ed04452fabf30084ae773e9c769f0927d3332826dd401a4e8f6173eb3aeda",
+            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.26.0/forgemap-x86_64-apple-darwin.tar.gz",
+            "sha256": "1ad0b074c9edaa8b500a1f968f09ce2c95989d6dcde7860b2b1ea2f13aac5231",
             "bins": {
               "forgemap": "forgemap"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.25.0/forgemap-x86_64-pc-windows-msvc.tar.gz",
-            "sha256": "3e795c21b91c96ecee16fe42f5ac8337b1c0c03d85a7577e4993fa98160960a2",
+            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.26.0/forgemap-x86_64-pc-windows-msvc.tar.gz",
+            "sha256": "8132c00e0d09c5978d9dcab502b2804fccb456aefb725105c7b6b284e2ab2c2d",
             "bins": {
               "forgemap": "forgemap.exe"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.25.0/forgemap-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "61bf67fe7dad395d73e19d4bc3b34ff15fbaf3722f408cb4d873e3265374bcb3",
+            "url": "https://github.com/kirchDev/forgemap/releases/download/v0.26.0/forgemap-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "da566eae014e85084a52d751b5a725bc8dd84acf4ef1b1967d0e91b92e082ebd",
             "bins": {
               "forgemap": "forgemap"
             }
@@ -80942,32 +80942,32 @@
         ]
       },
       {
-        "version": "0.14.0",
+        "version": "0.15.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/leostera/mcpfs/releases/download/v0.14.0/mcpfs-v0.14.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "ee02c5b5bada6b7f778073d4f7e934f6b91fdaaf8786415f1125865f662b0d28",
+            "url": "https://github.com/leostera/mcpfs/releases/download/v0.15.0/mcpfs-v0.15.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "f5f64b79dcfe7ffda8ccb2a1e5e1e32e40e3d4e7770df4ee13e3b8f9479ce3a9",
             "bins": {
               "mcpfs": "./mcpfs"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/leostera/mcpfs/releases/download/v0.14.0/mcpfs-v0.14.0-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "043f336b6cbe2259a488e49959a3870dc86b93837487ad1adde005c66fa52d4b",
+            "url": "https://github.com/leostera/mcpfs/releases/download/v0.15.0/mcpfs-v0.15.0-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "b8398a2eaeaa43788907fea3b099dadabd837ee720b0e44e50dd3f46c663097c",
             "bins": {
               "mcpfs": "./mcpfs"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/leostera/mcpfs/releases/download/v0.14.0/mcpfs-v0.14.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "83f549f9975cb4458d80f12e3fd4d0301c9778c5ec661d4ce9a3452c0ca6898f",
+            "url": "https://github.com/leostera/mcpfs/releases/download/v0.15.0/mcpfs-v0.15.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "8e3b69cfcd88e33664be4ed71365075e0f374184bdd238f9c885b31ab234248e",
             "bins": {
               "mcpfs": "./mcpfs"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/leostera/mcpfs/releases/download/v0.14.0/mcpfs-v0.14.0-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "c76ffa8701fc00e58f8bdbf9fc78308414fc7d1f6ae892916e7e691f264137b9",
+            "url": "https://github.com/leostera/mcpfs/releases/download/v0.15.0/mcpfs-v0.15.0-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "2afb7d56dbc4f87c7c159ddc80f1e0ffca995b7874c57763888c482a6725de36",
             "bins": {
               "mcpfs": "./mcpfs"
             }
@@ -82849,53 +82849,53 @@
         "prefix": "pstsmith"
       },
       {
-        "version": "0.1.0",
+        "version": "0.1.2",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-aarch64-apple-darwin.tar.gz",
-            "sha256": "5c6e1404fd61d71d196620fd3dce90a4172f4efe700f4e88150a0d2a6ac6855d",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-aarch64-apple-darwin.tar.gz",
+            "sha256": "8587d1e26e8c8dea1826cddf4979ad3f70da6c4d5eb9828c567ae4c9cc3ccff4",
             "bins": {
               "pstsmith": "pstsmith-aarch64-apple-darwin/pstsmith"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "1b2213bff8d8684230dd7a8fc9e037f50f4b68b75a1eb2f53e32f0c6a6533e17",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "c30052de92fb9164576de551f580eeed4980205939c10042f84d7e8088937a06",
             "bins": {
               "pstsmith": "pstsmith-aarch64-unknown-linux-gnu/pstsmith"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "e39334c5f59e6904ca3204cc21f890795ed0337a7c3c333888b922f011363050",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "d11dd50e719278c05694e87ed0ecf2020baba279a9de89a082a3879f7f0d622a",
             "bins": {
               "pstsmith": "pstsmith-aarch64-unknown-linux-musl/pstsmith"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-x86_64-apple-darwin.tar.gz",
-            "sha256": "e4d04547ff0922debe46c1a88dab9f8766bad4aff48013c31816aef3abfe479e",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-x86_64-apple-darwin.tar.gz",
+            "sha256": "be7b6dfc75454c8aec5fcd49989825a23f5dec5520feda68600c8072f62732ce",
             "bins": {
               "pstsmith": "pstsmith-x86_64-apple-darwin/pstsmith"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-x86_64-pc-windows-msvc.zip",
-            "sha256": "e1189d7911cd626fc6b99d7d9f83de918673df539950c82a48fbf721c706a1d6",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-x86_64-pc-windows-msvc.zip",
+            "sha256": "7b993c400b27be1770781e22ef0749cf2ab94a2c65f24444e627caa04cea8123",
             "bins": {
               "pstsmith": "pstsmith-x86_64-pc-windows-msvc/pstsmith.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "c68a2b3bac910c67b6ccc77346c4d96ba72e29a0407e77662d2501405359ce33",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "992a7bdee3c8a56a23e22bf0988b4453f6a0b48b742130e128e75dfdb883bb84",
             "bins": {
               "pstsmith": "pstsmith-x86_64-unknown-linux-gnu/pstsmith"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.0/pstsmith-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "4a23b73528bb33bacbd06d914fc1d3a65301712c4af65b89222107b07fe5f090",
+            "url": "https://github.com/baozdemir/pstsmith/releases/download/v0.1.2/pstsmith-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "29c66a8fdb9e75036209cfd3b09a2085f4a9a343c161bd8c87eaa33a8f997adf",
             "bins": {
               "pstsmith": "pstsmith-x86_64-unknown-linux-musl/pstsmith"
             }
@@ -84232,34 +84232,34 @@
         ]
       },
       {
-        "version": "0.4.0",
+        "version": "0.4.1",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.0/sshpod-0.4.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "fd7ccc222086ae7a7391e0bebb80e9bdc1b2d6a9096c59334e77bae0ee8356f5",
+            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.1/sshpod-0.4.1-aarch64-apple-darwin.tar.gz",
+            "sha256": "407a3fe56009a87176be55afbb7ae304143b6856130219fd82c5353903939b0f",
             "bins": {
-              "sshpod": "sshpod-0.4.0-aarch64-apple-darwin/sshpod"
+              "sshpod": "sshpod-0.4.1-aarch64-apple-darwin/sshpod"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.0/sshpod-0.4.0-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "abd6b21969c0015f7c9ce9c8558943b99ea319d93bb520c25a7355d31a518e21",
+            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.1/sshpod-0.4.1-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "6ba18d8962f98936df2d50e227c2fd837b234423698b8847a69b4e737c20e17e",
             "bins": {
-              "sshpod": "sshpod-0.4.0-aarch64-unknown-linux-musl/sshpod"
+              "sshpod": "sshpod-0.4.1-aarch64-unknown-linux-musl/sshpod"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.0/sshpod-0.4.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "47fe862fcf3ab30f2abf867ec84fde59ce62259402b80de74d59287e6159bdf0",
+            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.1/sshpod-0.4.1-x86_64-apple-darwin.tar.gz",
+            "sha256": "18fa2e9ba62f0807918d73b1267df5dfdbe1c872a1a47e6210b3109cd08cec26",
             "bins": {
-              "sshpod": "sshpod-0.4.0-x86_64-apple-darwin/sshpod"
+              "sshpod": "sshpod-0.4.1-x86_64-apple-darwin/sshpod"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.0/sshpod-0.4.0-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "9fc41758b5e6351d7986ff2ffb6902a2b0a6fa013837e852e01c5237e94ee77c",
+            "url": "https://github.com/sshpod/sshpod/releases/download/0.4.1/sshpod-0.4.1-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "6930c3c6809dc7cd93f21e27c5d8a860c174e00b73a4194c4e45820c390c7b73",
             "bins": {
-              "sshpod": "sshpod-0.4.0-x86_64-unknown-linux-musl/sshpod"
+              "sshpod": "sshpod-0.4.1-x86_64-unknown-linux-musl/sshpod"
             }
           }
         }
@@ -85255,34 +85255,48 @@
         "prefix": "tx"
       },
       {
-        "version": "0.2.1",
+        "version": "0.3.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.2.1/tx-v0.2.1-aarch64-apple-darwin.tar.gz",
-            "sha256": "5c90a91c1ed7bd06f461233bb64c790639ba130039027a5e802840a18ee5f5f3",
+            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.3.0/tx-v0.3.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "b0ba31f77d8ca9c4631361ed29d7d6891928ed20159a9a929d6ba7c93f6a533c",
             "bins": {
-              "tx": "tx-v0.2.1-aarch64-apple-darwin/tx"
+              "tx": "tx-v0.3.0-aarch64-apple-darwin/tx"
+            }
+          },
+          "aarch64-pc-windows-msvc": {
+            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.3.0/tx-v0.3.0-aarch64-pc-windows-msvc.zip",
+            "sha256": "f37ec297e87c08f07790d41fb7565445400c033196e419e556899b9b4c62634e",
+            "bins": {
+              "tx": "tx-v0.3.0-aarch64-pc-windows-msvc/tx.exe"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.2.1/tx-v0.2.1-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "b06b7e2384f4dbb063cd1c431684984195eab1642753870d14120b28f8e75d4d",
+            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.3.0/tx-v0.3.0-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "5884d484eacd41878c913beb93b5b0fc31228db13a958886c8dd482e1329b44e",
             "bins": {
-              "tx": "tx-v0.2.1-aarch64-unknown-linux-musl/tx"
+              "tx": "tx-v0.3.0-aarch64-unknown-linux-musl/tx"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.2.1/tx-v0.2.1-x86_64-apple-darwin.tar.gz",
-            "sha256": "b868ee5e5dc692f0368ba5bb66805a80ed68498659301b16cce8c7952e8668bc",
+            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.3.0/tx-v0.3.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "905de5bb0e8e9dc59af6f93f5bfbcfccd301c0cef980468bfe8ff0ff9ffc0d16",
             "bins": {
-              "tx": "tx-v0.2.1-x86_64-apple-darwin/tx"
+              "tx": "tx-v0.3.0-x86_64-apple-darwin/tx"
+            }
+          },
+          "x86_64-pc-windows-msvc": {
+            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.3.0/tx-v0.3.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "5254a79d9a05aabf8f90bae6bebe93030d3623ed96ae27d7078965854351750d",
+            "bins": {
+              "tx": "tx-v0.3.0-x86_64-pc-windows-msvc/tx.exe"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.2.1/tx-v0.2.1-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "04c2a61e41b5a4a8d2f253b0f98d6881e44672a3d77cbea7affd8f73bf146e79",
+            "url": "https://github.com/chad-loder/tx-rs/releases/download/v0.3.0/tx-v0.3.0-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "513591f6c6d309c9268789a81a3daec1fa1c10a44b28cf664af3ed31ee9d31f0",
             "bins": {
-              "tx": "tx-v0.2.1-x86_64-unknown-linux-musl/tx"
+              "tx": "tx-v0.3.0-x86_64-unknown-linux-musl/tx"
             }
           }
         }
