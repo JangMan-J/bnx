@@ -22,11 +22,10 @@ release archives. When several packages match, bnx prompts in a terminal and
 reports the choices without prompting in scripts. Use `-p PACKAGE EXECUTABLE`
 to pick one explicitly. Arguments after the tool name go straight to the tool.
 
-On the first lookup, bnx downloads the current listing and falls back to the
-bundled snapshot if the download fails. Later lookups use that local copy,
-checking for additions on a miss. Use `bnx --update` to refresh it. bnx checks
-the archive's SHA-256 before caching the selected executable. It does not
-compile missing binaries or fall back to unverified downloads.
+On initial use bnx fetches the current listing. Subsequent lookups use a 
+cached copy. Use `bnx --update` to refresh it manually. bnx checks every
+archive's SHA-256 before caching. It does not compile incomplete binaries 
+or fall back to unverified downloads.
 
 ```sh
 bnx --list                 # show cached executables
@@ -73,9 +72,6 @@ with `SHA256SUMS` to GitHub. It then publishes that same version to crates.io
 using trusted publishing. A push with an already-published version runs CI
 without rebuilding or republishing the release.
 
-[Listing maintenance](.github/workflows/maintain.yml) tracks crates.io,
-reconciles and sweeps the listing, and publishes the daily listing package.
-[The live probe](.github/workflows/live.yml) checks the public service without
-publishing anything. Neither workflow releases a new bnx version.
-See [the implementation notes](design/implementation.md#commands-and-workflows)
+[Listing maintenance](.github/workflows/maintain.yml) tracks crates.io 
+and publishes the daily listing package. See [the implementation notes](design/implementation.md#commands-and-workflows)
 for the schedule.
