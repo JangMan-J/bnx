@@ -1,5 +1,5 @@
 {
-  "cursor": 2400,
+  "cursor": 2700,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -515,7 +515,7 @@
     "lsp1138/gitgraphd": "gitgraphd: gitgraphd@0.2.0: not published or yanked; keeping previous index",
     "plusky/rpmcrab": "rpmcrab: rpmcrab@0.4.5: not published or yanked; keeping previous index",
     "miruameli/verge": "verge-cli: verge-0.4.0-x86_64-pc-windows-msvc.zip: missing binaries {'verge'}",
-    "builtby-win/agent-hooks": "agent-hooks-cli: agent-hooks-cli@0.18.0: not published or yanked; keeping previous index",
+    "builtby-win/agent-hooks": "agent-hooks-cli: agent-hooks-cli@0.19.0: not published or yanked; keeping previous index",
     "wasmerio/anybuild": "anybuild-cli: anybuild-aarch64-apple-darwin.tar.gz: missing binaries {'shipit'}",
     "juuzoe/bloatrail": "bloatrail: bloatrail-v0.4.0-aarch64-unknown-linux-gnu.tar.gz: missing binaries {'bloatrail-gui'}",
     "natevick/bramley": "bramley: bramley@0.7.3: not published or yanked; keeping previous index",
@@ -90789,32 +90789,32 @@
         ]
       },
       {
-        "version": "0.5.0",
+        "version": "0.5.1",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/jaemk/detente/releases/download/v0.5.0/detente-0.5.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "48f7ff2e56994219a2077c0b86bf06e12aa53a67bdf8fa6e8398f1c1912b0d9d",
+            "url": "https://github.com/jaemk/detente/releases/download/v0.5.1/detente-0.5.1-aarch64-apple-darwin.tar.gz",
+            "sha256": "c3dbec95310266746f8027467b37575a495a055dac232f38da7e0cbba775085a",
             "bins": {
               "detente": "detente"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/jaemk/detente/releases/download/v0.5.0/detente-0.5.0-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "f70737d63c7b94c93b6781ae605c9e80932f22fc7ebeecffd475e75505847723",
+            "url": "https://github.com/jaemk/detente/releases/download/v0.5.1/detente-0.5.1-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "ea35cdd4bf207ee7d125ca0980ca261993c829444aff456f9548697c53efa8b9",
             "bins": {
               "detente": "detente"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/jaemk/detente/releases/download/v0.5.0/detente-0.5.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "4eac75ccba44bb842eb835f525a60ef49891b3f190694a32dbd0419c98245339",
+            "url": "https://github.com/jaemk/detente/releases/download/v0.5.1/detente-0.5.1-x86_64-apple-darwin.tar.gz",
+            "sha256": "855008240815a28d208794b54f370e58f851ee874d32df3831387ccb7a881a5f",
             "bins": {
               "detente": "detente"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/jaemk/detente/releases/download/v0.5.0/detente-0.5.0-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "947ab8469936dee5007854174b8bead58ea166b8435a1c0c5c9949e2fae34dfc",
+            "url": "https://github.com/jaemk/detente/releases/download/v0.5.1/detente-0.5.1-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "0563cb9722f1574d49914883849dde579a58eb368e46342f49faf289ce68edd6",
             "bins": {
               "detente": "detente"
             }
@@ -92712,34 +92712,34 @@
         ]
       },
       {
-        "version": "0.7.0",
+        "version": "0.7.1",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.0/klopf-v0.7.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "527bd1d3338cba1bdaa7813e3f00c628068cd29d0bf866f81b5fb968b82e71e9",
+            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.1/klopf-v0.7.1-aarch64-apple-darwin.tar.gz",
+            "sha256": "15810aae45a056f43e2bfb5fe47b212b6de0a8b5db509a1421999cd039d9b22c",
             "bins": {
-              "klopf": "klopf-v0.7.0-aarch64-apple-darwin/klopf"
+              "klopf": "klopf-v0.7.1-aarch64-apple-darwin/klopf"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.0/klopf-v0.7.0-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "73734ac59e4d69b1b9ba309f571a852ecb727edc21c8a5182d0f16d035521a5f",
+            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.1/klopf-v0.7.1-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "df50671116c33b589f2c54be50c8bc1f8fad970e58658e54719e7d596f5bdaba",
             "bins": {
-              "klopf": "klopf-v0.7.0-aarch64-unknown-linux-musl/klopf"
+              "klopf": "klopf-v0.7.1-aarch64-unknown-linux-musl/klopf"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.0/klopf-v0.7.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "9364a11fdb63e0de4dd5e8ba427e05919edd4bee0baa0a813ba23800c00ad908",
+            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.1/klopf-v0.7.1-x86_64-apple-darwin.tar.gz",
+            "sha256": "3bea510dbbb8f70bf023b23dfc834d557057f35f476bc6d14d9700b7934b7665",
             "bins": {
-              "klopf": "klopf-v0.7.0-x86_64-apple-darwin/klopf"
+              "klopf": "klopf-v0.7.1-x86_64-apple-darwin/klopf"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.0/klopf-v0.7.0-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "63826211224f7408ed60b589e12ba2e0418728d202cdb7e5aa7946edc2f4df09",
+            "url": "https://github.com/deemkeen/klopf/releases/download/v0.7.1/klopf-v0.7.1-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "9bf8a14b9c976c4405ae5589f931f8c20e11f0f7a05ab63a3547d080859b2836",
             "bins": {
-              "klopf": "klopf-v0.7.0-x86_64-unknown-linux-musl/klopf"
+              "klopf": "klopf-v0.7.1-x86_64-unknown-linux-musl/klopf"
             }
           }
         }
@@ -93065,46 +93065,46 @@
         ]
       },
       {
-        "version": "0.7.0",
+        "version": "0.8.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.7.0/errwise-aarch64-apple-darwin.tar.gz",
-            "sha256": "47ddb6f423602eec4a8e399f954f5e37c1e2a4950d36bb6839c4722c717ea4cb",
+            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.8.0/errwise-aarch64-apple-darwin.tar.gz",
+            "sha256": "8e62569b14dde88b55514d1e916a5f9b07b93d3f4a591f584aff11947fe8e878",
             "bins": {
               "errwise": "errwise-aarch64-apple-darwin/errwise"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.7.0/errwise-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "598e88f246cf53d0f72435660a9cb00edeb7cba07142d1763544701e3c423371",
+            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.8.0/errwise-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "9390efc27e2f007fddf2755dfcfd2842f1b6a3083bd80bd83821ac59ed3d1943",
             "bins": {
               "errwise": "errwise-aarch64-unknown-linux-musl/errwise"
             }
           },
           "armv7-unknown-linux-musleabihf": {
-            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.7.0/errwise-armv7-unknown-linux-musleabihf.tar.gz",
-            "sha256": "9364df60a18732d0ed31441a1dc7dc7df1272b8e4cdb2e7701657b74b9b136c7",
+            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.8.0/errwise-armv7-unknown-linux-musleabihf.tar.gz",
+            "sha256": "a39aad687dd6be8a8a77356407e28d8504631aedd7c18d13015822ac8c398003",
             "bins": {
               "errwise": "errwise-armv7-unknown-linux-musleabihf/errwise"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.7.0/errwise-x86_64-apple-darwin.tar.gz",
-            "sha256": "482ecfae2ed0da941d718b6ce40f27c0f6084160b95f56b6e37efb419863cc5a",
+            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.8.0/errwise-x86_64-apple-darwin.tar.gz",
+            "sha256": "5198d5ab050262a481bb74fce688fa0af4f2ee9029d7d12c2fbde46e5facce2e",
             "bins": {
               "errwise": "errwise-x86_64-apple-darwin/errwise"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.7.0/errwise-x86_64-pc-windows-msvc.tar.gz",
-            "sha256": "1fe4c8eebce4a459c4e88824360a4ac2feb5290926c60eb4605b35846bb98a47",
+            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.8.0/errwise-x86_64-pc-windows-msvc.tar.gz",
+            "sha256": "729e42e95c64ad19babddcaeb3740aff59ebd01e66706826d1737056e4b3c70f",
             "bins": {
               "errwise": "errwise-x86_64-pc-windows-msvc/errwise.exe"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.7.0/errwise-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "1e107ec810185a66ceef33d12402f3a0b58accbad8f20c32151d2f346d1d05c9",
+            "url": "https://github.com/klauslochmann/errwise/releases/download/v0.8.0/errwise-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "fbd9e790cf8258105b7c447985a7d6bfd4ecc51018bc6d7f09b9eab2bd822317",
             "bins": {
               "errwise": "errwise-x86_64-unknown-linux-musl/errwise"
             }
@@ -94454,48 +94454,48 @@
         ]
       },
       {
-        "version": "0.1.1",
+        "version": "0.1.2",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.1/paping-0.1.1-aarch64-apple-darwin.tar.gz",
-            "sha256": "920784861b1e6863d34b240884e0307a2aec6214dab5c283d11405695e32ce9d",
+            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.2/paping-0.1.2-aarch64-apple-darwin.tar.gz",
+            "sha256": "aec3f90137bbd83921b772e380919cf8ffd0e8c8983b1877e040cea3a7e5faf4",
             "bins": {
-              "paping": "paping-0.1.1-aarch64-apple-darwin/paping"
+              "paping": "paping-0.1.2-aarch64-apple-darwin/paping"
             }
           },
           "aarch64-pc-windows-msvc": {
-            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.1/paping-0.1.1-aarch64-pc-windows-msvc.zip",
-            "sha256": "061293477eed2cf146bafd87a2deedcb1380672a0c15c26ee5bd0de22656a579",
+            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.2/paping-0.1.2-aarch64-pc-windows-msvc.zip",
+            "sha256": "cae35f061f357129ece5fa080d620ce3bf8196e1c3e1aef7295b2ca39c86c271",
             "bins": {
-              "paping": "paping-0.1.1-aarch64-pc-windows-msvc/paping.exe"
+              "paping": "paping-0.1.2-aarch64-pc-windows-msvc/paping.exe"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.1/paping-0.1.1-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "0b48e0b24affdb5b1e9210ad4e140bfb1ee767936961e1cab99a075dc0f829b8",
+            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.2/paping-0.1.2-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "d6d331f4c26f2a3920b66655c6af0936e47885ef04c3b7ca76ab65ab313bbd92",
             "bins": {
-              "paping": "paping-0.1.1-aarch64-unknown-linux-musl/paping"
+              "paping": "paping-0.1.2-aarch64-unknown-linux-musl/paping"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.1/paping-0.1.1-x86_64-apple-darwin.tar.gz",
-            "sha256": "694d22acf5f29a858a38fa85cf73930503fddfaeef1c3b8a6d32498d6626d5ac",
+            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.2/paping-0.1.2-x86_64-apple-darwin.tar.gz",
+            "sha256": "e9f6cb7f68811051e25ede2e55ad11c6a9d95d30e813bd4fb2d239c2dd747ff6",
             "bins": {
-              "paping": "paping-0.1.1-x86_64-apple-darwin/paping"
+              "paping": "paping-0.1.2-x86_64-apple-darwin/paping"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.1/paping-0.1.1-x86_64-pc-windows-msvc.zip",
-            "sha256": "b4438c074527f77c97b8fbee9f147aa09f5c2402b976d547bc6749ada781877f",
+            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.2/paping-0.1.2-x86_64-pc-windows-msvc.zip",
+            "sha256": "b14a5715fae7b13b2cb23655ef9d307d35836023348ea6095ff46b16532626b1",
             "bins": {
-              "paping": "paping-0.1.1-x86_64-pc-windows-msvc/paping.exe"
+              "paping": "paping-0.1.2-x86_64-pc-windows-msvc/paping.exe"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.1/paping-0.1.1-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "e018a9ec67a82b690e45046fc5870d2686ac245759aa2f39709b1424cd8ae564",
+            "url": "https://github.com/Ariazonaa/paping/releases/download/v0.1.2/paping-0.1.2-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "7aae0c0d3881b1ca12b2331696189b5d10fab36323c236f16c6cf8fe0a83e881",
             "bins": {
-              "paping": "paping-0.1.1-x86_64-unknown-linux-musl/paping"
+              "paping": "paping-0.1.2-x86_64-unknown-linux-musl/paping"
             }
           }
         }
