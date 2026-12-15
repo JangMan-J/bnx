@@ -70,7 +70,7 @@ A release, once verified, keeps its recorded digest and archive, so a pin to any
 
 The default listing is published in three forms:
 
-- **The weekly listing package**, `listing.json.xz`: every package's newest record in one xz-compressed file, `{"taken": "<RFC 3339 time>", "records": {…}}` (about 1.4 MiB today). It is an asset of the GitHub release tagged `listing` in `JangMan-J/bnx`, at `https://github.com/JangMan-J/bnx/releases/download/listing/listing.json.xz`. Maintenance replaces it once a week when the listing changed. That release is marked as a prerelease so it is never the latest release of the runner, and publishing it changes no version of the runner.
+- **The listing package**, `listing.json.xz`: every package's newest record in one xz-compressed file, `{"taken": "<RFC 3339 time>", "records": {…}}` (about 1.4 MiB today). It is an asset of the GitHub release tagged `listing` in `JangMan-J/bnx`, at `https://github.com/JangMan-J/bnx/releases/download/listing/listing.json.xz`. Maintenance replaces it once a day when the listing changed; replacing a release asset changes no version and publishes nothing to crates.io. That release is marked as a prerelease so it is never the latest release of the runner, and publishing it changes no version of the runner.
 - On the `automation/backfill` branch, read from `https://raw.githubusercontent.com/JangMan-J/bnx/automation/backfill/`, kept current by every maintenance run:
   - `links/XX.json`: the same records split into 256 lookup files. A package's record is placed in the file named by the first byte, as two lowercase hex digits, of the SHA-256 of its exact crates.io name, again in the file of its name's canonical form, and again in the file of every executable name it provides. Looking up `NAME` needs the file for `NAME` and, when it differs, the file for `NAME`'s canonical form. A missing file means no record hashes there;
   - `history/PACKAGE.json`: each package's earlier releases.
@@ -79,10 +79,12 @@ The default listing is published in three forms:
 
 A runner looks names up in its **local copy** of the listing, without the network. The local copy is whichever is newer, by its `taken` time, of:
 
-- the weekly listing package `bnx --update` last downloaded, kept at `CACHE/.listing/listing.json`;
+- the listing package `bnx --update` last downloaded, kept at `CACHE/.listing/listing.json`;
 - the listing package built into the runner itself (see below).
 
-`bnx --update` downloads the weekly listing package (5-second connection timeout, 16 MiB limit), checks that it parses under the record rules, and replaces `CACHE/.listing/listing.json` by writing a temporary file and renaming it. It prints one line to stdout, `listing updated: N packages, taken TIME`, and exits 0, or fails with *unavailable* or *integrity failure* and leaves the previous copy in place. It updates only the listing, never the runner. Nothing else refreshes the local copy.
+`bnx --update` downloads the listing package (5-second connection timeout, 16 MiB limit), checks that it parses under the record rules, and replaces `CACHE/.listing/listing.json` by writing a temporary file and renaming it. It prints one line to stdout, `listing updated: N packages, taken TIME`, and exits 0, or fails with *unavailable* or *integrity failure* and leaves the previous copy in place. It updates only the listing, never the runner.
+
+**First run.** When `CACHE/.listing/listing.json` doesn't exist yet, the first request that needs a lookup (not `--list`, `--clean`, `--help` or `--version`) downloads the listing package exactly as `bnx --update` does, but silently, before resolving. If that download fails, the request continues with the packaged snapshot, and the next request tries again. After a successful first run, only `bnx --update` refreshes the local copy.
 
 Between updates, the runner contacts the listing only on a miss:
 
@@ -93,7 +95,7 @@ A miss that the network can't answer (offline, unreachable, refused) is decided 
 
 ### The packaged snapshot
 
-Every release of the runner is built with the weekly listing package current at that moment and carries it as its packaged snapshot. A runner release happens only for changes to the runner itself; a new weekly listing package never causes one.
+Every release of the runner is built with the listing package current at that moment and carries it as its packaged snapshot. A runner release happens only for changes to the runner itself; a new listing package never causes one.
 
 ### A custom source
 
@@ -158,7 +160,7 @@ The repository a release comes from is the one named in that version's own crate
 
 **Limits.** Requests to the crates.io API follow its crawler policy: at most one per second, with a `User-Agent` that names the project. Archives and checksum files come as release downloads and tags over git, which don't count against the GitHub API; asset digests and the daily sweep use batched GraphQL queries.
 
-**Timing.** A new version, yank or deletion reaches the published listing within about 15 minutes of reaching the crates.io index, within the retry schedule when binaries arrive late, and within about a day of reaching the database dump if the feed missed it. It reaches a runner once it is in a weekly listing package the user downloads with `bnx --update` (or a runner built after that package); a name the runner's copy doesn't know is fetched on first use. A runner that already cached a withdrawn release can still run it from its cache, as with any cached release.
+**Timing.** A new version, yank or deletion reaches the published listing within about 15 minutes of reaching the crates.io index, within the retry schedule when binaries arrive late, and within about a day of reaching the database dump if the feed missed it. It reaches a runner once it is in a listing package the user downloads with `bnx --update` (or a runner built after that package); a name the runner's copy doesn't know is fetched on first use. A runner that already cached a withdrawn release can still run it from its cache, as with any cached release.
 
 ### Filling in earlier releases
 
