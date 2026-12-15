@@ -1,4 +1,6 @@
-# bnx — npx for crates
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="bnx — npx for crates" width="100%">
+</p>
 
 Run a Rust command without installing it globally. bnx finds a prebuilt
 executable for your platform, verifies it, caches it, and runs it.
