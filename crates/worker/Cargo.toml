@@ -6,3 +6,17 @@ publish = false
 
 [dependencies]
 bnx = { path = "../bnx" }
+anyhow = "1"
+serde.workspace = true
+serde_json.workspace = true
+semver.workspace = true
+jiff.workspace = true
+ureq.workspace = true
+flate2.workspace = true
+tar.workspace = true
+crates-index-diff = "34"
+csv = "1"
+lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "xz", "encoder"] }
+
+[dev-dependencies]
+tempfile = "3"
