@@ -7,7 +7,7 @@ The runner is a single native executable, `bnx`, written in Rust. It reads a mai
 ```text
 bnx [OPTIONS] NAME[@VERSION] [ARGS...]
 bnx [OPTIONS] --package PACKAGE[@VERSION] EXECUTABLE [ARGS...]
-bnx --list | --clean [NAME...] | --help | --version
+bnx --update | --list | --clean [NAME...] | --help | --version
 ```
 
 The runner reads its own options only before the first positional argument. The first positional argument is always the name of a tool. Every argument after it goes to the tool unchanged, including arguments that look like runner options (`bnx rg -p foo` passes `-p foo` to `rg`). No positional argument is ever reinterpreted as a package or executable choice, and no argument after the name can trigger another lookup or fetch.
@@ -15,7 +15,8 @@ The runner reads its own options only before the first positional argument. The 
 | Option | Meaning |
 |---|---|
 | `-p`, `--package PACKAGE[@VERSION]` | Names the package. The next positional argument is the executable to run from it and is required. |
-| `--offline` | Use only the listing copies and executables already in the cache. Same as `BNX_OFFLINE=1`. |
+| `--offline` | Use only the local copy of the listing and executables already in the cache. Same as `BNX_OFFLINE=1`. |
+| `--update` | Download the current default listing into the cache and exit. |
 | `--source FILE-OR-HTTPS-URL` | Use a custom source instead of the default listing. Same as `BNX_SOURCE`. |
 | `--list` | Print the cache contents and exit. |
 | `--clean [NAME...]` | Remove cached executables and exit. |
@@ -67,17 +68,32 @@ A release, once verified, keeps its recorded digest and archive, so a pin to any
 
 ### The default listing
 
-The default listing is published as 256 shard files at `https://raw.githubusercontent.com/JangMan-J/bnx/automation/backfill/links/XX.json`. A shard is a JSON object of records. A package's record is placed in the shard named by the first byte, as two lowercase hex digits, of the SHA-256 of its exact crates.io name, again in the shard of its name's canonical form, and again in the shard of every executable name it provides. Looking up `NAME` needs the shard for `NAME` and, when it differs, the shard for `NAME`'s canonical form; most names need one. A missing shard means no record hashes there.
+The default listing is published in three forms:
 
-Each package's history file is published separately at `…/automation/backfill/history/PACKAGE.json`, so ordinary lookups never download history. The runner fetches it only for a pinned request whose version isn't the newest listed one, with the same timeout and limit, and keeps it at `CACHE/.listing/history/PACKAGE.json` under the same one-hour rule. A pin missing from a cached history file younger than an hour is looked up again only after it expires. A missing history file means no earlier releases are listed.
+- **The weekly listing package**, `listing.json.xz`: every package's newest record in one xz-compressed file, `{"taken": "<RFC 3339 time>", "records": {…}}` (about 1.4 MiB today). It is an asset of the GitHub release tagged `listing` in `JangMan-J/bnx`, at `https://github.com/JangMan-J/bnx/releases/download/listing/listing.json.xz`. Maintenance replaces it once a week when the listing changed. That release is marked as a prerelease so it is never the latest release of the runner, and publishing it changes no version of the runner.
+- On the `automation/backfill` branch, read from `https://raw.githubusercontent.com/JangMan-J/bnx/automation/backfill/`, kept current by every maintenance run:
+  - `links/XX.json`: the same records split into 256 lookup files. A package's record is placed in the file named by the first byte, as two lowercase hex digits, of the SHA-256 of its exact crates.io name, again in the file of its name's canonical form, and again in the file of every executable name it provides. Looking up `NAME` needs the file for `NAME` and, when it differs, the file for `NAME`'s canonical form. A missing file means no record hashes there;
+  - `history/PACKAGE.json`: each package's earlier releases.
 
-The runner fetches a shard with a 5-second timeout and a 2 MiB limit, and keeps it at `CACHE/.listing/XX.json`, replacing it by writing a temporary file and renaming it. A cached shard younger than one hour is used without contacting the network. An older shard is refreshed. If the refresh fails for any reason, the older shard is used silently. If the refresh fails and the packaged snapshot (below) is newer than the cached shard, the snapshot is used instead. With neither a cached shard nor a snapshot, the runner has only its cache (see *Offline*).
+### The runner's copy
+
+A runner looks names up in its **local copy** of the listing, without the network. The local copy is whichever is newer, by its `taken` time, of:
+
+- the weekly listing package `bnx --update` last downloaded, kept at `CACHE/.listing/listing.json`;
+- the listing package built into the runner itself (see below).
+
+`bnx --update` downloads the weekly listing package (5-second connection timeout, 16 MiB limit), checks that it parses under the record rules, and replaces `CACHE/.listing/listing.json` by writing a temporary file and renaming it. It prints one line to stdout, `listing updated: N packages, taken TIME`, and exits 0, or fails with *unavailable* or *integrity failure* and leaves the previous copy in place. It updates only the listing, never the runner. Nothing else refreshes the local copy.
+
+Between updates, the runner contacts the listing only on a miss:
+
+- **A name the local copy doesn't know.** If no record matches `NAME` at all, the runner fetches the lookup files for `NAME` (5-second timeout, 2 MiB limit), keeps them at `CACHE/.listing/links/XX.json` with the time they were fetched, and resolves against those records for that name. This keeps a tool published after the local copy was taken reachable without an update. A cached lookup file is used for later misses while it's newer than the local copy; once an update makes the local copy newer, it no longer is.
+- **A pinned version the local copy doesn't list.** If matching packages exist but none lists the pinned version as its newest release, the runner reads each such package's history file (cached at `CACHE/.listing/history/PACKAGE.json`, fetched if the cached copy doesn't list the pin), and, if the pin is still missing, the lookup files for `NAME` as above, in case the pin is a release newer than the local copy.
+
+A miss that the network can't answer (offline, unreachable, refused) is decided from what is local. An unpinned request for a name the local copy knows never contacts the listing, so it keeps running the release the local copy names until the next `bnx --update` or a newer runner.
 
 ### The packaged snapshot
 
-Every release of the runner carries a copy of the default listing's records (newest releases only, no history) as it stood when that release was built, with the time it was taken. The runner uses it only when it can't get a current shard: before a shard was ever fetched, offline, or when a fetch fails. A fetched shard always takes precedence; between a stale cached shard and the snapshot, the newer one is used. A pin to an earlier release still needs the history file, from the network or the cache.
-
-Once a day, if the listing changed since the last release, maintenance publishes a new patch release of the runner carrying the current snapshot, through the ordinary release process (GitHub release archives and the crates.io package).
+Every release of the runner is built with the weekly listing package current at that moment and carries it as its packaged snapshot. A runner release happens only for changes to the runner itself; a new weekly listing package never causes one.
 
 ### A custom source
 
@@ -142,7 +158,7 @@ The repository a release comes from is the one named in that version's own crate
 
 **Limits.** Requests to the crates.io API follow its crawler policy: at most one per second, with a `User-Agent` that names the project. Archives and checksum files come as release downloads and tags over git, which don't count against the GitHub API; asset digests and the daily sweep use batched GraphQL queries.
 
-**Timing.** A new version, yank or deletion reaches the listing within about 15 minutes of reaching the crates.io index, or within the retry schedule when binaries arrive late, and within about a day of reaching the database dump if the feed missed it, and reaches a runner within one further hour, the longest a runner keeps a shard. A runner that already cached a withdrawn release can still run it from its cache, as with any cached release.
+**Timing.** A new version, yank or deletion reaches the published listing within about 15 minutes of reaching the crates.io index, within the retry schedule when binaries arrive late, and within about a day of reaching the database dump if the feed missed it. It reaches a runner once it is in a weekly listing package the user downloads with `bnx --update` (or a runner built after that package); a name the runner's copy doesn't know is fetched on first use. A runner that already cached a withdrawn release can still run it from its cache, as with any cached release.
 
 ### Filling in earlier releases
 
@@ -211,7 +227,7 @@ Every network request the runner makes (shards, history files, archives and the 
 
 `--offline` or `BNX_OFFLINE=1` forbids all network access. A failed network request has the same effect for the rest of that request, without an error unless the request cannot be completed.
 
-Offline, resolution uses cached shards and history files of any age, or the packaged snapshot where it's newer than the cached shard. With neither, the runner resolves against the cache itself: every cached entry whose package has `NAME`'s canonical form or which provides an executable named exactly `NAME` is a candidate, taking the highest cached version of each package for an unpinned request. The collision rules are unchanged. A match found this way runs from its cached entry. A match whose entry is not cached fails with *unavailable*.
+Offline, resolution uses the local copy and any cached lookup and history files. If a name or pin isn't found there, the runner resolves against the cache itself: every cached entry whose package has `NAME`'s canonical form or which provides an executable named exactly `NAME` is a candidate, taking the highest cached version of each package for an unpinned request. The collision rules are unchanged. A match found this way runs from its cached entry. A match whose entry is not cached fails with *unavailable*.
 
 ## Failures
 
@@ -243,4 +259,4 @@ No failure falls back to a different package, an unverified download or a source
 
 `bnx --list` prints one line per valid entry to stdout: `PACKAGE VERSION TARGET EXECUTABLES LAST-USED PATH`, with executables comma-separated and the last use as an ISO 8601 date. The path is where the executable lives, for anyone who wants to copy a tool elsewhere.
 
-`bnx --clean` removes everything in the cache directory: entries, staging directories, cached shards and anything else found there. `bnx --clean NAME...` removes every entry whose package has `NAME`'s canonical form or which provides an executable named exactly `NAME`. An entry locked by a running fetch is skipped and reported. Running a tool never modifies `PATH`, the current project, lockfiles or anything outside the cache directory.
+`bnx --clean` removes everything in the cache directory: entries, staging directories, the downloaded listing, cached lookup and history files, and anything else found there. `bnx --clean NAME...` removes every entry whose package has `NAME`'s canonical form or which provides an executable named exactly `NAME`. An entry locked by a running fetch is skipped and reported. Running a tool never modifies `PATH`, the current project, lockfiles or anything outside the cache directory.
