@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Turbolet85/turtles/releases/download/v0.3.0/turtles-cli-x86_64-pc-windows-msvc.zip","sha256":"ad2a2d7aa31758663ab7eec1ace706e83cdd96e098e0d42b5492d82779c001d1","bins":{"cargo-turtles":"turtles-cli-x86_64-pc-windows-msvc/cargo-turtles.exe","turtles":"turtles-cli-x86_64-pc-windows-msvc/turtles.exe"}}}}}
