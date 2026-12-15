@@ -38,8 +38,17 @@ enum Line {
     Complete,
 }
 
+struct JournalLock(File);
+
+impl Drop for JournalLock {
+    fn drop(&mut self) {
+        // A fork can keep the open file description alive until the child execs.
+        let _ = self.0.unlock();
+    }
+}
+
 pub struct Journal {
-    file: File,
+    lock: JournalLock,
     pub plan: Plan,
     pub results: BTreeMap<Key, Option<Box<Verified>>>,
     pub complete: bool,
@@ -52,7 +61,7 @@ impl Journal {
         {
             fs::create_dir_all(parent)?;
         }
-        let mut file = OpenOptions::new()
+        let file = OpenOptions::new()
             .read(true)
             .write(true)
             .create(plan.is_some())
@@ -61,11 +70,13 @@ impl Journal {
             .with_context(|| format!("opening {}", path.display()))?;
         file.try_lock()
             .with_context(|| format!("journal already in use: {}", path.display()))?;
+        let mut lock = JournalLock(file);
+        let file = &mut lock.0;
         let mut found = None;
         let mut results = BTreeMap::new();
         let mut complete = false;
         let mut length = 0;
-        let mut reader = BufReader::new(&mut file);
+        let mut reader = BufReader::new(&mut *file);
         let mut bytes = Vec::new();
         loop {
             bytes.clear();
@@ -105,7 +116,7 @@ impl Journal {
                 found
             }
             (None, Some(plan)) => {
-                append(&mut file, &serde_json::json!({"plan": &plan}))?;
+                append(file, &serde_json::json!({"plan": &plan}))?;
                 plan
             }
             (None, None) => anyhow::bail!("journal has no plan"),
@@ -115,7 +126,7 @@ impl Journal {
             "invalid journal outcome count"
         );
         Ok(Self {
-            file,
+            lock,
             plan,
             results,
             complete,
@@ -128,7 +139,7 @@ impl Journal {
             "outcome already written for {key:?}"
         );
         let line = Line::Release { key, verified };
-        append(&mut self.file, &line)?;
+        append(&mut self.lock.0, &line)?;
         let Line::Release { key, verified } = line else {
             unreachable!()
         };
@@ -143,7 +154,7 @@ impl Journal {
             self.plan.total - self.results.len()
         );
         if !self.complete {
-            append(&mut self.file, &Line::Complete)?;
+            append(&mut self.lock.0, &Line::Complete)?;
             self.complete = true;
         }
         Ok(())
@@ -175,12 +186,19 @@ mod tests {
         };
         let mut journal = Journal::open(&path, Some(plan()))?;
         journal.record(a.clone(), None)?;
+        // A process forked by another thread can hold this descriptor until exec.
+        #[cfg(unix)]
+        let inherited = journal.lock.0.try_clone()?;
+        assert!(Journal::open(&path, None).is_err());
         drop(journal);
         OpenOptions::new()
             .append(true)
             .open(&path)?
             .write_all(b"{\"release\": {\"key\":")?;
-        let mut resumed = Journal::open(&path, Some(plan()))?;
+        let mut resumed = Journal::open(&path, Some(plan()))
+            .expect("closing the journal releases its lock even with an inherited descriptor");
+        #[cfg(unix)]
+        drop(inherited);
         assert_eq!(resumed.results.keys().cloned().collect::<Vec<_>>(), [a]);
         assert!(!resumed.complete);
         resumed.record(b, None)?;
