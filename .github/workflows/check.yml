@@ -21,11 +21,18 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s index
-      - run: cargo fetch --locked
-      - run: cargo fmt --all -- --check
-      - run: cargo clippy --all-targets -- -D warnings
-      - run: cargo test --locked
+      - run: ./scripts/check
+      - name: Check that the release runner ignores test endpoints
+        env:
+          BNX_TEST_LISTING_URL: http://127.0.0.1:2
+          BNX_CACHE_DIR: ${{ runner.temp }}/bnx
+        run: |
+          set -euo pipefail
+          cargo build --release --locked -p bnx
+          status=0
+          HTTPS_PROXY=http://127.0.0.1:1 NO_PROXY='' no_proxy='' target/release/bnx --update >out 2>err || status=$?
+          test "$status" = 74 && test ! -s out || exit 1
+          grep -F 'https://github.com/JangMan-J/bnx/releases/download/listing/listing.json.xz' err
       - name: Check GitHub and crates.io for the current version
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         id: version
@@ -34,6 +41,12 @@ jobs:
           tag=$(cargo metadata --locked --no-deps --format-version 1 | jq -er '.packages[] | select(.name == "bnx") | "v" + .version')
           existing=$(git ls-remote --refs origin "refs/tags/$tag")
           if [[ -z "$existing" ]]; then
+            taken=$(xz -dc crates/bnx/listing.json.xz | jq -er '.taken')
+            age=$(( $(git log -1 --format=%ct) - $(date -d "$taken" +%s) ))
+            if (( age > 8 * 86400 )); then
+              echo 'Packaged listing is over eight days old. Refresh it with scripts/release.' >&2
+              exit 1
+            fi
             echo "tag=$tag" >> "$GITHUB_OUTPUT"
           else
             echo "$tag already exists; skipping binary release"
@@ -80,8 +93,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y musl-tools
           rustup target add ${{ matrix.target }}
-      - run: cargo fetch --locked
-      - run: cargo build --release --locked --target ${{ matrix.target }}
+      - run: cargo build -p bnx --release --locked --target ${{ matrix.target }}
       - name: Package the release archive
         shell: bash
         run: |
@@ -164,4 +176,4 @@ jobs:
       - name: Publish to crates.io
         env:
           CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
-        run: cargo publish --locked
+        run: cargo publish -p bnx --locked

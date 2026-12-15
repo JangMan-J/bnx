@@ -1,0 +1,31 @@
+name: Probe public listing and registry
+on:
+  schedule:
+    - cron: '13 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: cargo build --locked -p bnx
+      - name: Check live diagnostics and a clean run
+        run: |
+          set -euo pipefail
+          check() {
+            local code=$1 needle=$2 tool=$3 status=0
+            target/debug/bnx "$tool" >out 2>err || status=$?
+            test "$status" = "$code" && test ! -s out && grep -F "$needle" err || { cat err; exit 1; }
+          }
+          check 67 'serde is a library, not a command' serde
+          check 66 'nothing named rg2 in the listing or on crates.io' rg2
+          check 68 'ripgrep 0.0.9 isn' ripgrep@0.0.9
+          target/debug/bnx rg --version 2>err | grep '^ripgrep '
+          test ! -s err

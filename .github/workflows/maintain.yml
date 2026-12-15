@@ -1,0 +1,14 @@
+name: Follow crates.io
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  maintain:
+    uses: ./.github/workflows/worker.yml
+    with:
+      command: maintain

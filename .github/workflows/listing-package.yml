@@ -1,0 +1,14 @@
+name: Publish listing package
+on:
+  schedule:
+    - cron: '52 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    uses: ./.github/workflows/worker.yml
+    with:
+      command: package

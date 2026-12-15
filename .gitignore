@@ -1,3 +1,8 @@
 .bin/
 target/
 /check.me
+
+# Retired 0.3 reference material in existing checkouts
+/src/
+/index/
+/tests/
