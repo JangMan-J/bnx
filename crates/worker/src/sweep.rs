@@ -369,6 +369,7 @@ mod tests {
                     repository: "https://github.com/me/new-repo".into(),
                     yanked: true,
                     published: Timestamp::UNIX_EPOCH,
+                    registry_checksum: None,
                 },
             )]),
         )]);

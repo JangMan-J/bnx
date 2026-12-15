@@ -40,6 +40,7 @@ struct Release {
     num: Version,
     bin_names: Option<String>,
     repository: Option<String>,
+    tar_sha256: Option<String>,
     yanked: String,
 }
 
@@ -126,6 +127,12 @@ fn scan(stream: impl Read, select: impl Fn(&str) -> bool, all_versions: bool) ->
                         repository: row.repository.unwrap_or_default(),
                         bins,
                         yanked,
+                        registry_checksum: row
+                            .tar_sha256
+                            .as_deref()
+                            .and_then(|s| s.strip_prefix("\\x"))
+                            .filter(|s| bnx::listing::valid_digest(s))
+                            .map(str::to_owned),
                         published: published
                             .parse()
                             .with_context(|| format!("invalid dump date {published}"))?,

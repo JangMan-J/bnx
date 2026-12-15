@@ -43,6 +43,25 @@ pub fn ready(dir: &Path) -> Result<()> {
     Ok(())
 }
 
+pub fn refresh(dir: &Path) -> Result<()> {
+    ready(dir)?;
+    checked(
+        dir,
+        &[
+            "fetch",
+            "--no-tags",
+            "origin",
+            &format!("refs/heads/{BRANCH}"),
+        ],
+    )?;
+    checked(dir, &["merge", "--ff-only", "FETCH_HEAD"])?;
+    ensure!(
+        checked(dir, &["rev-parse", "HEAD"])? == checked(dir, &["rev-parse", "FETCH_HEAD"])?,
+        "data checkout already contains an unpublished commit; rerun from a clean checkout of current tip"
+    );
+    Ok(())
+}
+
 pub fn commit(dir: &Path, command: &str) -> Result<()> {
     // `ready` rejected pre-existing edits; these command outputs belong together.
     checked(dir, &["add", "-A", "--", "."])?;

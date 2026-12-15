@@ -138,7 +138,11 @@ impl Store {
             }
         }
         for (i, shard) in shards.into_iter().enumerate() {
-            save(&self.data.join(format!("links/{i:02x}.json")), &shard)?;
+            save_bounded(
+                &self.data.join(format!("links/{i:02x}.json")),
+                &shard,
+                2 << 20,
+            )?;
         }
         for name in &self.dirty {
             let history = self.data.join("history").join(format!("{name}.json"));
@@ -149,7 +153,7 @@ impl Store {
                 if earlier.is_empty() {
                     remove(&history)?;
                 } else {
-                    save(&history, &earlier)?;
+                    save_bounded(&history, &earlier, 2 << 20)?;
                 }
             } else {
                 remove(&path)?;
@@ -229,8 +233,17 @@ pub fn optional<T: DeserializeOwned + Default>(path: &Path) -> Result<T> {
 }
 
 pub fn save<T: Serialize>(path: &Path, value: &T) -> Result<()> {
+    save_bounded(path, value, usize::MAX)
+}
+
+fn save_bounded<T: Serialize>(path: &Path, value: &T, limit: usize) -> Result<()> {
     let mut bytes = serde_json::to_vec(value)?;
     bytes.push(b'\n');
+    ensure!(
+        bytes.len() <= limit,
+        "{} exceeds {limit} bytes",
+        path.display()
+    );
     replace(path, &bytes)
 }
 

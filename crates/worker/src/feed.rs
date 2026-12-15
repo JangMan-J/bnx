@@ -55,7 +55,7 @@ fn checked(out: Output) -> Result<String> {
     Ok(String::from_utf8(out.stdout)?.trim().to_owned())
 }
 
-fn checkout(path: &Path) -> Result<String> {
+pub fn checkout(path: &Path) -> Result<String> {
     if !path.join("HEAD").exists() {
         fs::create_dir_all(path)?;
         checked(git(

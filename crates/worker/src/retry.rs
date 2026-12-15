@@ -61,6 +61,7 @@ mod tests {
             bins: vec![],
             yanked: false,
             published: start,
+            registry_checksum: None,
         };
         let mut queue = Retry::new();
         schedule(&mut queue, candidate.clone(), start, 0);

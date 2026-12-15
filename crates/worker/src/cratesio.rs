@@ -67,6 +67,7 @@ impl Client {
             bins: bin_names.unwrap_or_default(),
             yanked,
             published: created_at,
+            registry_checksum: None,
         }))
     }
 }

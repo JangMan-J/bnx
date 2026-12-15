@@ -33,6 +33,8 @@ pub struct Candidate {
     pub bins: Vec<String>,
     pub yanked: bool,
     pub published: jiff::Timestamp,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub registry_checksum: Option<String>,
 }
 
 impl Candidate {
@@ -110,6 +112,18 @@ pub fn accept(
     repo: &Repo,
     assets: &Assets,
 ) -> Result<Option<Decision>> {
+    inspect(github, package, repo, assets, None)
+}
+
+/// Backfill narrows name-based discovery to the names derived from the newest release.
+/// A matching dist manifest still controls the release as usual.
+pub fn inspect(
+    github: &Client,
+    package: &Candidate,
+    repo: &Repo,
+    assets: &Assets,
+    derived: Option<&BTreeMap<String, String>>,
+) -> Result<Option<Decision>> {
     let manifest = if let Some(file) = assets.get("dist-manifest.json") {
         if repo.asset_tag(&file.download_url).is_none() {
             return Ok(None);
@@ -149,7 +163,9 @@ pub fn accept(
             };
             (name.clone(), Some(artifact))
         } else {
-            let Some(name) = names(package, triple).find(|n| assets.contains_key(n)) else {
+            let Some(name) = names(package, triple).find(|n| {
+                derived.is_none_or(|names| names.get(triple) == Some(n)) && assets.contains_key(n)
+            }) else {
                 continue;
             };
             (name, None)
@@ -222,6 +238,7 @@ mod tests {
             bins: vec!["foo".into(), "missing".into()],
             yanked: false,
             published: jiff::Timestamp::UNIX_EPOCH,
+            registry_checksum: None,
         };
         let repo = package.repo().unwrap();
         let valid = TARGETS[0];

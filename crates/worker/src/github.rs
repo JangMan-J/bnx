@@ -84,6 +84,7 @@ pub struct Client {
     http: Http,
     token: String,
     graphql: String,
+    quota_reserve: u64,
     #[cfg(test)]
     pub downloads: Option<String>,
 }
@@ -170,9 +171,14 @@ impl Client {
             http,
             token,
             graphql,
+            quota_reserve: 20,
             #[cfg(test)]
             downloads: None,
         }
+    }
+
+    pub fn preserve_quota(&mut self, points: u64) {
+        self.quota_reserve = points;
     }
 
     pub fn bytes(&self, url: &str, limit: u64) -> Result<Option<Vec<u8>>> {
@@ -216,7 +222,7 @@ impl Client {
             .context("GitHub GraphQL returned no data")?;
         if let Some(quota) = data.remove("rateLimit") {
             ensure!(
-                quota["remaining"].as_u64().unwrap_or(0) >= 20,
+                quota["remaining"].as_u64().unwrap_or(0) >= self.quota_reserve,
                 "GitHub GraphQL quota reserve reached; resets {}",
                 quota["resetAt"]
             );
