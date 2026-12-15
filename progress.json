@@ -1,5 +1,5 @@
 {
-  "cursor": 2700,
+  "cursor": 3000,
   "errors": {
     "astral-sh/uv": "uv: uv-aarch64-apple-darwin.tar.gz: missing binaries {'uvw'}",
     "cross-rs/cross": "cross: cross-x86_64-apple-darwin.tar.gz: missing or conflicting SHA-256",
@@ -520,10 +520,9 @@
     "juuzoe/bloatrail": "bloatrail: bloatrail-v0.4.0-aarch64-unknown-linux-gnu.tar.gz: missing binaries {'bloatrail-gui'}",
     "natevick/bramley": "bramley: bramley@0.7.3: not published or yanked; keeping previous index",
     "slyverr/inifra": "inifra: inifra@0.9.0: not published or yanked; keeping previous index",
-    "adhikasp/kelir": "kelir: kelir@0.4.0: not published or yanked; keeping previous index",
-    "a12n4v/kula": "HTTP Error 403: rate limit exceeded",
+    "adhikasp/kelir": "kelir: kelir@0.5.0: not published or yanked; keeping previous index",
     "ctxinf/localenvx": "localenvx: localenvx@0.6.0: not published or yanked; keeping previous index",
-    "wikdsolvemprobler/process-tree-guard": "process-tree-guard: process-tree-guard-0.5.0-aarch64-pc-windows-msvc.zip: missing binaries {'process-tree-guard', 'ptg', 'process-tree-guard-gate', 'process-tree-guard-contain', 'testkit', 'process-tr",
+    "wikdsolvemprobler/process-tree-guard": "process-tree-guard: process-tree-guard-0.5.0-aarch64-pc-windows-msvc.zip: missing binaries {'process-tree-guard-gate', 'testkit', 'ptg', 'process-tree-guard', 'process-tree-guard-deadline', 'process-t",
     "sformisano/review-kit": "review-kit: review-kit@0.1.2: not published or yanked; keeping previous index",
     "ermag/rowbit": "rowbit: rowbit@0.2.2: not published or yanked; keeping previous index",
     "mzet97/laravel-rust-saas-kit": "laravel-rust-saas-kit: saas-kit-0.3.0-aarch64-apple-darwin.tar.gz: missing binaries {'laravel-rust-saas-kit'}",
@@ -533,7 +532,7 @@
     "rust-cp/rcp": "rust-cp: rust-cp@0.1.2: not published or yanked; keeping previous index",
     "srv6d/slopfilter": "slopfilter: unexpected asset URL https://github.com/marvinvogt/slopfilter/releases/download/v0.1.0/slopfilter-v0.1.0-aarch64-apple-darwin.tar.gz",
     "lnyo-cly/do-anything": "do-anything: do-anything@0.3.11: not published or yanked; keeping previous index",
-    "paceydev/gitforge-mcp": "gitforge-mcp: gitforge-mcp@0.2.2: not published or yanked; keeping previous index",
+    "paceydev/gitforge-mcp": "gitforge-mcp: gitforge-mcp@0.2.3: not published or yanked; keeping previous index",
     "termage/grofe": "grofe: grofe@0.8.1: not published or yanked; keeping previous index",
     "tantira/pqc-anything": "pqc-anything: pqc-anything-0.1.3-aarch64-apple-darwin.tar.gz: missing binaries {'tls_peer'}",
     "reka18/tailbus": "tailbus: tailbus@1.0.1: not published or yanked; keeping previous index",
@@ -97193,39 +97192,39 @@
         ]
       },
       {
-        "version": "2.6.0",
+        "version": "2.7.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/kclaka/seedkit/releases/download/v2.6.0/seedkit-aarch64-apple-darwin.tar.gz",
-            "sha256": "b07cf4d4becbe91476a6628cdcd0b1a7132eda3c945cd44634b7c723368db618",
+            "url": "https://github.com/kclaka/seedkit/releases/download/v2.7.0/seedkit-aarch64-apple-darwin.tar.gz",
+            "sha256": "8e4fd9c3240411bfa4bfed151765575e620c172c49f78e62c5e673f24299e499",
             "bins": {
               "seedkit": "seedkit"
             }
           },
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/kclaka/seedkit/releases/download/v2.6.0/seedkit-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "6258a7cfa12ba463a3b366a6fa4f5fa89a7e70e8ef43ab3019dd20366f73456b",
+            "url": "https://github.com/kclaka/seedkit/releases/download/v2.7.0/seedkit-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "6106485cdb7a6c9db5ab8efeecabd75ac061f3b01dcd8dbb236a62c38bf2b854",
             "bins": {
               "seedkit": "seedkit"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/kclaka/seedkit/releases/download/v2.6.0/seedkit-x86_64-apple-darwin.tar.gz",
-            "sha256": "0ec3146426d9237e400dd684635370db6a67e6831121099b3e6302c273a1701b",
+            "url": "https://github.com/kclaka/seedkit/releases/download/v2.7.0/seedkit-x86_64-apple-darwin.tar.gz",
+            "sha256": "838d54e7613abfeec93cbf33379223909a210d1dbbfabe951d3bff198bd5807b",
             "bins": {
               "seedkit": "seedkit"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/kclaka/seedkit/releases/download/v2.6.0/seedkit-x86_64-pc-windows-msvc.zip",
-            "sha256": "b7b5a2caccccdc8537339158ba121579c7d9f016d79dfba91466a1d0111e63f9",
+            "url": "https://github.com/kclaka/seedkit/releases/download/v2.7.0/seedkit-x86_64-pc-windows-msvc.zip",
+            "sha256": "a3e3264ac5385876510d4507b1ef4258e361e4b2220b7a9d596ea3e27e1c0028",
             "bins": {
               "seedkit": "seedkit.exe"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/kclaka/seedkit/releases/download/v2.6.0/seedkit-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "9d0b06ab8b71b18f8064aefdd28e87fb54a3b78ca81ac46f6ca990cfb1a9b02e",
+            "url": "https://github.com/kclaka/seedkit/releases/download/v2.7.0/seedkit-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "9fe7eacc1d6be7802d15a69a13ca62b3e4f3eaed1353ec114babfb554511b84b",
             "bins": {
               "seedkit": "seedkit"
             }
@@ -98449,41 +98448,41 @@
         "prefix": "meshforge"
       },
       {
-        "version": "0.4.0",
+        "version": "0.5.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.4.0/meshforge-0.4.0-aarch64-apple-darwin.tar.gz",
-            "sha256": "4ca6201954625020c3896a124f15fe6b7025216e2621ec8837fe0f8311dd0751",
+            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.5.0/meshforge-0.5.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "75c1ac507781f61e751efcaebdc8ea72f0de63e3748238023519111b2e13675a",
             "bins": {
-              "meshforge": "meshforge-0.4.0-aarch64-apple-darwin/meshforge"
+              "meshforge": "meshforge-0.5.0-aarch64-apple-darwin/meshforge"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.4.0/meshforge-0.4.0-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "52b379ecfc3f9921650ddae8cd9b8f0048bb37616baf959941e51f9e083691af",
+            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.5.0/meshforge-0.5.0-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "c5a239bf4f6cf1cdc6dc0b6ba6f78a10ba9515bcb3e7e51bb12c88e4ad640fae",
             "bins": {
-              "meshforge": "meshforge-0.4.0-aarch64-unknown-linux-gnu/meshforge"
+              "meshforge": "meshforge-0.5.0-aarch64-unknown-linux-gnu/meshforge"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.4.0/meshforge-0.4.0-x86_64-apple-darwin.tar.gz",
-            "sha256": "dcbb256c926ba8042d3c4aaf8d0003b23c1d192215156e0529c2066ab066ab39",
+            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.5.0/meshforge-0.5.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "2da2aef76d8219c242a98985eb944ed63d3770ee48932ebcc747f5639df8d6c6",
             "bins": {
-              "meshforge": "meshforge-0.4.0-x86_64-apple-darwin/meshforge"
+              "meshforge": "meshforge-0.5.0-x86_64-apple-darwin/meshforge"
             }
           },
           "x86_64-pc-windows-gnu": {
-            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.4.0/meshforge-0.4.0-x86_64-pc-windows-gnu.zip",
-            "sha256": "495be01ff3196844680e3c719d2360fab4ee2eb33fcdb6b7431273b3b7f3c079",
+            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.5.0/meshforge-0.5.0-x86_64-pc-windows-gnu.zip",
+            "sha256": "835cd3b720d3ef1925aecfd1abfa8e8093a8ab4e06c5c376b0f8ae39343ec5fb",
             "bins": {
-              "meshforge": "meshforge-0.4.0-x86_64-pc-windows-gnu/meshforge.exe"
+              "meshforge": "meshforge-0.5.0-x86_64-pc-windows-gnu/meshforge.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.4.0/meshforge-0.4.0-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "c791f61802e680ce01fc02a19b99f4e32fc7c0943dd5300f215659d1b1478edd",
+            "url": "https://github.com/PartiiGames/meshforge/releases/download/v0.5.0/meshforge-0.5.0-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "86cb992d7b947d6a446935386d191df9047f04c2079e746fcebcba922733a8f8",
             "bins": {
-              "meshforge": "meshforge-0.4.0-x86_64-unknown-linux-gnu/meshforge"
+              "meshforge": "meshforge-0.5.0-x86_64-unknown-linux-gnu/meshforge"
             }
           }
         }
@@ -100183,32 +100182,32 @@
         ]
       },
       {
-        "version": "0.5.0",
+        "version": "0.6.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/cesarferreira/k7/releases/download/v0.5.0/k7-aarch64-apple-darwin.tar.gz",
-            "sha256": "5a0c1a822426dfbc69d339a048e6427e0570dfa2915f1eaf8a6ca7dae272ff3b",
+            "url": "https://github.com/cesarferreira/k7/releases/download/v0.6.0/k7-aarch64-apple-darwin.tar.gz",
+            "sha256": "578866236524d0a58fa8271a1e6e912ee9c5b596e991e7d7b67e54902d8d3f0a",
             "bins": {
               "k7": "k7"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/cesarferreira/k7/releases/download/v0.5.0/k7-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "a07a47915230879c72d49fd1a8b503ac3231c3b1599753af65e495d28b77660f",
+            "url": "https://github.com/cesarferreira/k7/releases/download/v0.6.0/k7-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "867a19d1f940735131b3dc0a929f2cdab80ce898f76884a97dc65d8164cea339",
             "bins": {
               "k7": "k7"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/cesarferreira/k7/releases/download/v0.5.0/k7-x86_64-pc-windows-msvc.zip",
-            "sha256": "df8d486b49b5a8ab82c0cf478210fc4f8321431415ca1659595bdd164657d9d9",
+            "url": "https://github.com/cesarferreira/k7/releases/download/v0.6.0/k7-x86_64-pc-windows-msvc.zip",
+            "sha256": "fcc41dea34bd45dbfd166d931c1e7a96b19cde84f83b547f84989cf01ec9d230",
             "bins": {
               "k7": "k7.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/cesarferreira/k7/releases/download/v0.5.0/k7-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "5be013adce90f2ca03db7d0b9ea89070519639dad848a751cd7d76fddadd00e3",
+            "url": "https://github.com/cesarferreira/k7/releases/download/v0.6.0/k7-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "82b339a39379f05fb8386f68af1cfc9d33334f402eb0a725f9f7dc66bb9c0c5d",
             "bins": {
               "k7": "k7"
             }
@@ -100584,20 +100583,20 @@
         ]
       },
       {
-        "version": "0.8.1",
+        "version": "0.8.3",
         "targets": {
           "aarch64-unknown-linux-musl": {
-            "url": "https://github.com/lazypapibara/bitcoindtop/releases/download/v0.8.1/bitcoindtop-0.8.1-aarch64-unknown-linux-musl.tar.gz",
-            "sha256": "95f32dab0a6a57236d48ad6d8d33851b3946e80ae3c603e55eb48773f734dfa7",
+            "url": "https://github.com/lazypapibara/bitcoindtop/releases/download/v0.8.3/bitcoindtop-0.8.3-aarch64-unknown-linux-musl.tar.gz",
+            "sha256": "5a4eb0cd3fb38f49982de3033955b0d80702769caf9539f40f6e72d9178285b1",
             "bins": {
-              "bitcoindtop": "bitcoindtop-0.8.1-aarch64-unknown-linux-musl/bitcoindtop"
+              "bitcoindtop": "bitcoindtop-0.8.3-aarch64-unknown-linux-musl/bitcoindtop"
             }
           },
           "x86_64-unknown-linux-musl": {
-            "url": "https://github.com/lazypapibara/bitcoindtop/releases/download/v0.8.1/bitcoindtop-0.8.1-x86_64-unknown-linux-musl.tar.gz",
-            "sha256": "5e36791203eae54c6ec0fa2399eba6c598537575fd94d2be6ca113b38041a19b",
+            "url": "https://github.com/lazypapibara/bitcoindtop/releases/download/v0.8.3/bitcoindtop-0.8.3-x86_64-unknown-linux-musl.tar.gz",
+            "sha256": "bb953945abe8b31d2850a755545e40aefdad7533a5beeea73c6373e7b61a3dbd",
             "bins": {
-              "bitcoindtop": "bitcoindtop-0.8.1-x86_64-unknown-linux-musl/bitcoindtop"
+              "bitcoindtop": "bitcoindtop-0.8.3-x86_64-unknown-linux-musl/bitcoindtop"
             }
           }
         }
@@ -104302,41 +104301,41 @@
         "prefix": "veri"
       },
       {
-        "version": "0.1.2",
+        "version": "0.2.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/Theoistic/Veri/releases/download/v0.1.2/veri-v0.1.2-aarch64-apple-darwin.tar.gz",
-            "sha256": "9497cb89df6186eec5cdb88f7bcfa3df1ddc39fafeba0da1288df89b98c8df9e",
+            "url": "https://github.com/Theoistic/Veri/releases/download/v0.2.0/veri-v0.2.0-aarch64-apple-darwin.tar.gz",
+            "sha256": "a80dd9913200a05f6e8317118286f750c805284a47b959f3bd89cf249148b408",
             "bins": {
-              "veri": "veri-v0.1.2-aarch64-apple-darwin/veri"
+              "veri": "veri-v0.2.0-aarch64-apple-darwin/veri"
             }
           },
           "aarch64-unknown-linux-gnu": {
-            "url": "https://github.com/Theoistic/Veri/releases/download/v0.1.2/veri-v0.1.2-aarch64-unknown-linux-gnu.tar.gz",
-            "sha256": "908897cdd597a3e963f73387642279216004c8e33db8795d6453db8a096426ec",
+            "url": "https://github.com/Theoistic/Veri/releases/download/v0.2.0/veri-v0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "1af822f3b36e975df481b9c74422eb6844fba32bbca3fb9ace5381b90ec971dc",
             "bins": {
-              "veri": "veri-v0.1.2-aarch64-unknown-linux-gnu/veri"
+              "veri": "veri-v0.2.0-aarch64-unknown-linux-gnu/veri"
             }
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/Theoistic/Veri/releases/download/v0.1.2/veri-v0.1.2-x86_64-apple-darwin.tar.gz",
-            "sha256": "3d33bc0e8107ce65b6223e9edfa3e87a50f8f26284e36c288c4e216fd5661db2",
+            "url": "https://github.com/Theoistic/Veri/releases/download/v0.2.0/veri-v0.2.0-x86_64-apple-darwin.tar.gz",
+            "sha256": "27502fc9028abb111f430e446da3637d0738be61511497bae37f8770a1287b49",
             "bins": {
-              "veri": "veri-v0.1.2-x86_64-apple-darwin/veri"
+              "veri": "veri-v0.2.0-x86_64-apple-darwin/veri"
             }
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/Theoistic/Veri/releases/download/v0.1.2/veri-v0.1.2-x86_64-pc-windows-msvc.zip",
-            "sha256": "076b133310e2ada04e353175f0bc5ebdc2d904b971fa6f0e76294dd3b7551071",
+            "url": "https://github.com/Theoistic/Veri/releases/download/v0.2.0/veri-v0.2.0-x86_64-pc-windows-msvc.zip",
+            "sha256": "39f0c0bc3770c6068836175cfc2fb31fb1864598edf079391b5770153de66cf8",
             "bins": {
-              "veri": "veri-v0.1.2-x86_64-pc-windows-msvc/veri.exe"
+              "veri": "veri-v0.2.0-x86_64-pc-windows-msvc/veri.exe"
             }
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/Theoistic/Veri/releases/download/v0.1.2/veri-v0.1.2-x86_64-unknown-linux-gnu.tar.gz",
-            "sha256": "cbce36f16fc9ef3cf3dced9836f46721b7f81d036144e961adf0eefdbaace280",
+            "url": "https://github.com/Theoistic/Veri/releases/download/v0.2.0/veri-v0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "61b7884e75373585ee1223e8e115096ee098abc0503ab686568318ba1a59359e",
             "bins": {
-              "veri": "veri-v0.1.2-x86_64-unknown-linux-gnu/veri"
+              "veri": "veri-v0.2.0-x86_64-unknown-linux-gnu/veri"
             }
           }
         }
@@ -311745,6 +311744,7 @@
         ]
       },
       {
+        "version": "0.1.7",
         "targets": {
           "aarch64-apple-darwin": {
             "bins": {
@@ -311802,8 +311802,7 @@
             "sha256": "4375527deb43741d73ffa3d7752d5e99c0e45552ea50b0fa8ec7a9dd563a8552",
             "url": "https://github.com/JangMan-J/roger-wilco/releases/download/v0.1.7/roger-wilco-v0.1.7-x86_64-unknown-linux-musl.tar.gz"
           }
-        },
-        "version": "0.1.7"
+        }
       }
     ],
     "tui-see": [
@@ -311814,6 +311813,7 @@
         ]
       },
       {
+        "version": "0.1.0",
         "targets": {
           "aarch64-apple-darwin": {
             "bins": {
@@ -311843,8 +311843,7 @@
             "sha256": "fc52510638dc0381abccac67caaa2fea9c53d80f5a934e6398f91e40260af1d7",
             "url": "https://github.com/JangMan-J/tui-see/releases/download/v0.1.0/tui-see-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
           }
-        },
-        "version": "0.1.0"
+        }
       }
     ],
     "dreamer-server": [
@@ -311972,6 +311971,54 @@
             "sha256": "49135463c3462ac5f78e195929e183f8417af2a4ef806212908716fa06fc8b96",
             "bins": {
               "tapid": "tapid"
+            }
+          }
+        }
+      }
+    ],
+    "kula": [
+      {
+        "repo": "A12N4V/kula",
+        "bins": [
+          "kula"
+        ]
+      },
+      {
+        "version": "0.3.0",
+        "targets": {
+          "aarch64-apple-darwin": {
+            "url": "https://github.com/A12N4V/kula/releases/download/v0.3.0/kula-aarch64-apple-darwin.tar.gz",
+            "sha256": "73023d8e16361e043b03fc15cf734bbd6ced4c84b5a64b0449ac72ad7e8ff51c",
+            "bins": {
+              "kula": "kula"
+            }
+          },
+          "aarch64-unknown-linux-gnu": {
+            "url": "https://github.com/A12N4V/kula/releases/download/v0.3.0/kula-aarch64-unknown-linux-gnu.tar.gz",
+            "sha256": "d921f4b1273a82eaec1c799d10c6e4431d9b6a67432818f769ed7abf3b372706",
+            "bins": {
+              "kula": "kula"
+            }
+          },
+          "x86_64-apple-darwin": {
+            "url": "https://github.com/A12N4V/kula/releases/download/v0.3.0/kula-x86_64-apple-darwin.tar.gz",
+            "sha256": "45126129eaaa3644cebef76f8b82ed9abf3a8bf45826bca13e0c6b3abadc0203",
+            "bins": {
+              "kula": "kula"
+            }
+          },
+          "x86_64-pc-windows-msvc": {
+            "url": "https://github.com/A12N4V/kula/releases/download/v0.3.0/kula-x86_64-pc-windows-msvc.tar.gz",
+            "sha256": "fcb6d9964ece5170a8016a628cd1f7707088c87f42dfbb3b3f8666f701c23aac",
+            "bins": {
+              "kula": "kula.exe"
+            }
+          },
+          "x86_64-unknown-linux-gnu": {
+            "url": "https://github.com/A12N4V/kula/releases/download/v0.3.0/kula-x86_64-unknown-linux-gnu.tar.gz",
+            "sha256": "82568709380ba5a3a5ae8fb07d94134436fabdbb075a3fabfb5e9f3cbe3c42bb",
+            "bins": {
+              "kula": "kula"
             }
           }
         }
