@@ -1,0 +1,1 @@
+{"1.9.2":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/lazykern/mprisence/releases/download/v1.9.2/mprisence-v1.9.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"210a8325824e1a68e734bebac740f762c29725cbc2332bd699e6e3d3fe7faea9","bins":{"mprisence":"mprisence"}}}}}
