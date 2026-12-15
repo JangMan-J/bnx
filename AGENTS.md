@@ -2,7 +2,7 @@
 
 - Design: `design/kernel.md` (product), `design/protocol.md` (behavior), `design/implementation.md` (construction). Don't edit `kernel.md` or `protocol.md` while building; raise a conflict instead.
 - Gate: `./scripts/check` (`cargo fmt --all -- --check`, `cargo clippy --workspace --all-targets --locked -- -D warnings`, `cargo test --workspace --locked`).
-- Releases: bumping `version` in `crates/bnx/Cargo.toml` on `main` publishes a GitHub release and the crates.io package. Bump only for a release.
+- Releases: bumping `version` in `crates/bnx/Cargo.toml` on `main` publishes a GitHub release and the crates.io package. `snapshot.yml` does this daily when the listing changed; bump by hand only to release code changes. `crates/bnx/listing/snapshot.json` is generated; don't edit it.
 - Hygiene: `target/`, `design/research/` and `design/prototypes/` stay out of Git. Only the worker writes `automation/backfill`: its workflows on CI runners for maintenance, and the one-time `bnx-worker backfill --merge` run by hand locally. Never commit to it by hand.
 - Boundaries: `listing` and `archive` depend on nothing else in the crate; `resolve` does no I/O; only `fetch` creates cache entries; only `exec` replaces the process. The worker uses the `bnx` library, never the runner's I/O modules.
 - The `test-endpoints` feature (local test URLs, plain-HTTP archives) is for tests only. Release builds never enable it.

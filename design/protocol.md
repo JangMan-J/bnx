@@ -71,7 +71,13 @@ The default listing is published as 256 shard files at `https://raw.githubuserco
 
 Each package's history file is published separately at `…/automation/backfill/history/PACKAGE.json`, so ordinary lookups never download history. The runner fetches it only for a pinned request whose version isn't the newest listed one, with the same timeout and limit, and keeps it at `CACHE/.listing/history/PACKAGE.json` under the same one-hour rule. A pin missing from a cached history file younger than an hour is looked up again only after it expires. A missing history file means no earlier releases are listed.
 
-The runner fetches a shard with a 5-second timeout and a 2 MiB limit, and keeps it at `CACHE/.listing/XX.json`, replacing it by writing a temporary file and renaming it. A cached shard younger than one hour is used without contacting the network. An older shard is refreshed. If the refresh fails for any reason, the older shard is used silently. A shard that has never been fetched and cannot be fetched leaves the runner with only its cache (see *Offline*).
+The runner fetches a shard with a 5-second timeout and a 2 MiB limit, and keeps it at `CACHE/.listing/XX.json`, replacing it by writing a temporary file and renaming it. A cached shard younger than one hour is used without contacting the network. An older shard is refreshed. If the refresh fails for any reason, the older shard is used silently. If the refresh fails and the packaged snapshot (below) is newer than the cached shard, the snapshot is used instead. With neither a cached shard nor a snapshot, the runner has only its cache (see *Offline*).
+
+### The packaged snapshot
+
+Every release of the runner carries a copy of the default listing's records (newest releases only, no history) as it stood when that release was built, with the time it was taken. The runner uses it only when it can't get a current shard: before a shard was ever fetched, offline, or when a fetch fails. A fetched shard always takes precedence; between a stale cached shard and the snapshot, the newer one is used. A pin to an earlier release still needs the history file, from the network or the cache.
+
+Once a day, if the listing changed since the last release, maintenance publishes a new patch release of the runner carrying the current snapshot, through the ordinary release process (GitHub release archives and the crates.io package).
 
 ### A custom source
 
@@ -205,7 +211,7 @@ Every network request the runner makes (shards, history files, archives and the 
 
 `--offline` or `BNX_OFFLINE=1` forbids all network access. A failed network request has the same effect for the rest of that request, without an error unless the request cannot be completed.
 
-Offline, resolution uses cached shards and history files of any age. If the needed shard was never cached, the runner resolves against the cache itself: every cached entry whose package has `NAME`'s canonical form or which provides an executable named exactly `NAME` is a candidate, taking the highest cached version of each package for an unpinned request. The collision rules are unchanged. A match found this way runs from its cached entry. A match whose entry is not cached fails with *unavailable*.
+Offline, resolution uses cached shards and history files of any age, or the packaged snapshot where it's newer than the cached shard. With neither, the runner resolves against the cache itself: every cached entry whose package has `NAME`'s canonical form or which provides an executable named exactly `NAME` is a candidate, taking the highest cached version of each package for an unpinned request. The collision rules are unchanged. A match found this way runs from its cached entry. A match whose entry is not cached fails with *unavailable*.
 
 ## Failures
 
