@@ -36,11 +36,16 @@ jobs:
       - name: Check GitHub and crates.io for the current version
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         id: version
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           tag=$(cargo metadata --locked --no-deps --format-version 1 | jq -er '.packages[] | select(.name == "bnx") | "v" + .version')
-          existing=$(git ls-remote --refs origin "refs/tags/$tag")
-          if [[ -z "$existing" ]]; then
+          # A tag can exist after an interrupted GitHub release.
+          release_status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/releases/tags/$tag")
+          if [[ "$release_status" == 404 ]]; then
             taken=$(xz -dc crates/bnx/listing.json.xz | jq -er '.taken')
             age=$(( $(git log -1 --format=%ct) - $(date -d "$taken" +%s) ))
             if (( age > 8 * 86400 )); then
@@ -48,8 +53,11 @@ jobs:
               exit 1
             fi
             echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          elif [[ "$release_status" == 200 ]]; then
+            echo "$tag already has a GitHub release; skipping binary release"
           else
-            echo "$tag already exists; skipping binary release"
+            echo "Couldn't check the GitHub release for $tag (HTTP $release_status)" >&2
+            exit 1
           fi
 
           # A GitHub release can succeed before a crates.io upload fails.
@@ -128,6 +136,10 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: release-src
+          persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: release-*
@@ -141,12 +153,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.check.outputs.tag }}
         run: |
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+          set -euo pipefail
+          # The Releases API can reject creating a tag after main's workflows change.
+          # A non-force git push tags exactly the commit that built the archives.
+          gh auth setup-git
+          git -C release-src push origin "$GITHUB_SHA:refs/tags/$TAG"
+          gh release create "$TAG" --verify-tag --repo "$GITHUB_REPOSITORY" \
             --title "$TAG" --generate-notes -- *.tar.gz *.zip SHA256SUMS
 
   publish:
     needs: [check, release]
-    # Allow a skipped binary build only when the tag already existed.
+    # Allow a skipped binary build when the GitHub release already exists.
     if: >-
       !cancelled() && needs.check.result == 'success' &&
       needs.check.outputs.crate_tag != '' &&
@@ -167,8 +184,9 @@ jobs:
           TAG: ${{ needs.check.outputs.crate_tag }}
         run: |
           set -euo pipefail
-          released=$(gh release view "$TAG" --json isDraft,targetCommitish --jq 'select(.isDraft == false) | .targetCommitish')
-          test "$(git rev-parse HEAD)" = "$released"
+          released=$(gh release view "$TAG" --json isDraft,tagName --jq 'select(.isDraft == false) | .tagName')
+          test "$TAG" = "$released"
+          test "$(git rev-parse HEAD)" = "$(gh api "repos/$GITHUB_REPOSITORY/commits/$TAG" --jq .sha)"
           cargo metadata --locked --no-deps --format-version 1 |
             jq -e --arg tag "$TAG" 'any(.packages[]; .name == "bnx" and "v" + .version == $tag)'
       - uses: rust-lang/crates-io-auth-action@3268eb413133e2960fa4ae0e963ca76380c54cd9 # v1.0.6
