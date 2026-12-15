@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+fail() { printf '%s\n' "$*" >&2; exit 1; }
+
+[[ $# == 1 && $1 =~ ^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]] ||
+  fail 'Usage: scripts/release X.Y.Z'
+[[ $(git branch --show-current) == main ]] || fail 'Prepare the release on main.'
+[[ -z $(git status --porcelain) ]] || fail 'Commit or stash changes before preparing a release.'
+
+version=$1
+manifest=crates/bnx/Cargo.toml
+listing=crates/bnx/listing.json.xz
+current=$(cargo metadata --locked --no-deps --format-version 1 |
+  jq -er '.packages[] | select(.name == "bnx") | .version')
+jq -en --arg current "$current" --arg next "$version" '
+  [$current, $next] | map(split(".") | map(tonumber)) | .[0] < .[1]
+' >/dev/null || fail "The release version needs to be greater than $current."
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+gh release download listing --repo JangMan-J/bnx --pattern listing.json.xz --dir "$tmp"
+xz -dc "$tmp/listing.json.xz" | jq -e '
+  (.records | type == "object" and length > 0) and
+  ((.taken | sub("\\.[0-9]+Z$"; "Z") | fromdateiso8601) >= (now - 8 * 86400))
+' >/dev/null || fail 'The published listing is empty, invalid, or more than eight days old.'
+
+awk -v version="$version" '
+  /^\[/ { package = ($0 == "[package]") }
+  package && /^version = / { $0 = "version = \"" version "\"" }
+  { print }
+' "$manifest" > "$tmp/Cargo.toml"
+cp "$tmp/Cargo.toml" "$manifest"
+cargo update --workspace --offline
+cp "$tmp/listing.json.xz" "$listing"
+
+git add -- "$manifest" Cargo.lock "$listing"
+git commit -m "Release bnx $version"
+printf 'Push main to start the GitHub release and crates.io publish.\n'
