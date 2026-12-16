@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-apple-darwin":{"url":"https://github.com/zero-sh/apply-user-defaults/releases/download/0.1.1/apply-user-defaults-0.1.1-x86_64-apple-darwin.tar.gz","sha256":"9091f648e344419823af678600376ec40e7c3d2d54df58e6d93d552d80cb9124","bins":{"apply-user-defaults":"apply-user-defaults-0.1.1-x86_64-apple-darwin/apply-user-defaults"}}}}}
