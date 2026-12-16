@@ -1,0 +1,1 @@
+{"0.12.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/wcampbell0x2a/backhand/releases/download/v0.12.0/add-x86_64-unknown-linux-musl.tar.gz","sha256":"4727baca29a28b665960e96dc9633a7edc4b914d82bac3cadc8a1618c61990bf","bins":{"add":"add"}}}}}
