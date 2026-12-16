@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/carmisergio/baseic/releases/download/v0.1.0/baseic-v0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"f700a69889a29ea28190592fd74235febc525ecb8fa58b5b258df63bff5f8a63","bins":{"baseic":"baseic-v0.1.0-x86_64-unknown-linux-gnu/baseic"}}}}}
