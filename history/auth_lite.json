@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/jtdowney/auth_lite/releases/download/v0.1.0/auth_lite-x86_64-unknown-linux-gnu.tar.gz","sha256":"b5b0af0fd03240669546a23402064b4b8ee8f0a8eeafeee43912db5cf181b3e4","bins":{"auth_lite":"auth_lite"}}}}}
