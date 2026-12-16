@@ -1,0 +1,1 @@
+{"0.0.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/CompeyDev/bf-rs/releases/download/v0.0.1/bfrs-x86_64-unknown-linux-gnu.zip","sha256":"5e879dde2996837473160237eb64b87eb4cf25dfa0629fa20ad061bf90f24805","bins":{"bfrs":"bfrs"}}}}}
