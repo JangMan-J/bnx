@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/conao3/rust-cloaksh/releases/download/v0.1.0/cloaksh-v0.1.0-x86_64-pc-windows-msvc.zip","sha256":"859d10e9bbdda070bf844e0c7c71c22e9020bcd8f5c971577192c0f7252aee43","bins":{"cloaksh":"cloaksh.exe"}}}}}
