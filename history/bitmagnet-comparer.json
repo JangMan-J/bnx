@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Mistikan/bitmagnet-comparer/releases/download/v0.1.1/bitmagnet-comparer-x86_64-unknown-linux-gnu.tar.gz","sha256":"c711fad4067a98635cd9a2322d368f73a9050c784511a9678b52775fb4fd0c45","bins":{"bitmagnet-comparer":"bitmagnet-comparer"}}}}}
