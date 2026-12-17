@@ -1,0 +1,1 @@
+{"1.0.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/nanashi-1/bilibili-extractor/releases/download/v1.0.1/bilibili-extractor-x86_64-unknown-linux-gnu.tgz","sha256":"5befa4ca06303eaf72e900d1f67c64f626a2b2164110d91ea35e1c6dd9abd307","bins":{"bilibili_extractor_cli":"bilibili_extractor_cli"}}}}}
