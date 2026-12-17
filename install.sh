@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-exec cargo ship "$@" bnx
+exec cargo install --force --path crates/bnx "$@"
