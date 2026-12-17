@@ -1,0 +1,1 @@
+{"0.8.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/alexfertel/bulloak/releases/download/v0.8.0/bulloak-aarch64-apple-darwin.tar.xz","sha256":"856ad15c4a753bff82bac6ec3ef934998a2e7d2d0988c1ecd8bf382d651b7798","bins":{"bulloak":"bulloak-aarch64-apple-darwin/bulloak"}}}}}
