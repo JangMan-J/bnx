@@ -1,0 +1,1 @@
+{"0.0.2":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AprilNEA/slk/releases/download/v0.0.2/slk-x86_64-pc-windows-msvc.zip","sha256":"57c68a397d68ad349b4be7dde70f797631e197eaf0bffbb851a3eef7b4518323","bins":{"slk":"slk.exe"}}}}}
