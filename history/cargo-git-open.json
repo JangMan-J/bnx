@@ -1,0 +1,1 @@
+{"0.0.8":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/jsgv/git-open/releases/download/v0.0.8/git-open-x86_64-unknown-linux-gnu.tar.gz","sha256":"7894cff0dbc32c0f73508e7f089542ff143af83c108ae0fe0499f39edf7d6ad3","bins":{"git-open":"git-open"}}}}}
