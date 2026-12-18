@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/craftwork4498/byte-baker/releases/download/v0.1.1/bb-v0.1.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"b6800f35f9b3a275b2ac5ce59e6ab1ad431ce071e233207f1c502388cfaafc67","bins":{"bb":"bb-v0.1.1-x86_64-unknown-linux-gnu/bb"}}}}}
