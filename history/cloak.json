@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/evansmurithi/cloak/releases/download/v0.1.0/cloak-v0.1.0-x86_64-pc-windows-msvc.zip","sha256":"1df16fe865284ad0df3fc64658404abd889162b3604d97b47105f6c5111937b1","bins":{"cloak":"cloak.exe"}}}}}
