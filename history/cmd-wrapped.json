@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-apple-darwin":{"url":"https://github.com/YiNNx/cmd-wrapped/releases/download/v0.3.0/cmd-wrapped-x86_64-apple-darwin.zip","sha256":"298f68b599b89ed11c3762f1ee6d05c04d7794143a201348a394fa9b90053b66","bins":{"cmd-wrapped":"build/cmd-wrapped-x86_64-apple-darwin"}}}}}
