@@ -1,0 +1,1 @@
+{"1.0.11":{"targets":{"x86_64-apple-darwin":{"url":"https://github.com/urschrei/rust_anybar/releases/download/v1.0.11/anybar_rs-v1.0.11-x86_64-apple-darwin.tar.gz","sha256":"fcbc5a9ca60d8f698b3aa09ba8563b599a2f9bf123a1cca7ae4c750b315a186a","bins":{"anybar_rs":"anybar_rs"}}}}}
