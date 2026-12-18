@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/Andriamanitra/coctus/releases/download/v0.2.0/coctus_v0.2.0_x86_64-unknown-linux-musl.zip","sha256":"150a8bea2f9a865d69c293c35df22657b5af41cab2975149b386109291c284af","bins":{"coctus":"coctus"}}}}}
