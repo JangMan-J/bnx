@@ -1,0 +1,1 @@
+{"0.2.8":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/cargo-bins/cargo-quickinstall/releases/download/cargo-quickinstall-0.2.8/cargo-quickinstall-0.2.8-x86_64-unknown-linux-musl.tar.gz","sha256":"f871b5bba4f56f652960e2b1190efb7188c7a04e0945bdcbb9d67a5465b05a83","bins":{"cargo-quickinstall":"cargo-quickinstall"}}}}}
