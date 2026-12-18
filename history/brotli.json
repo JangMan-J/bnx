@@ -1,1 +1,0 @@
-{"1.0.7":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/dropbox/rust-brotli/releases/download/1.0.7/brotli-1.0.7-x86_64-pc-windows-msvc.zip","sha256":"368c97e04fc91251c0c8a550230c89ed17bd6b45ce7959354b744a6a63152bbe","bins":{"brotli":"brotli.exe"}}}}}
