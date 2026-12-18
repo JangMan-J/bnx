@@ -2,7 +2,7 @@ use crate::{
     accept::{self, ARCHIVE_LIMIT},
     dump::{self, Catalog},
     github::{self, Asset, Client, Repo},
-    http::Http,
+    http::{Http, RateLimited},
     maintain::{self, BATCH, TIME_BUDGET},
     retry::{self, Retry},
     store::{self, Store},
@@ -54,8 +54,9 @@ fn compare(store: &mut Store, retries: &mut Retry, dump: &Catalog, at: Timestamp
     for name in names {
         let pkg = &store.packages[&name];
         let id = dump.ids.get(&name).copied();
-        if let Some(old) = pkg.crate_id
-            && (dump.deleted.contains(&old) || id.is_some_and(|id| old != id))
+        // deleted_crates.id identifies a deletion event, not a crate.
+        if let (Some(old), Some(current)) = (pkg.crate_id, id)
+            && old != current
         {
             store.remove(&name);
             retries.remove(&name);
@@ -153,7 +154,14 @@ pub fn weekly(
             return Ok(());
         }
         let requests: Vec<_> = batch.iter().map(|(r, t, _)| (r, t.as_slice())).collect();
-        let responses = github.releases(&requests)?;
+        let responses = match github.releases(&requests) {
+            Err(error) if error.is::<RateLimited>() => {
+                // Only completed batches have moved the cursor. Resume next hour.
+                eprintln!("weekly sweep deferred: {error:#}");
+                return Ok(());
+            }
+            result => result?,
+        };
         for ((repo, _, candidate), assets) in batch.iter().zip(responses) {
             if start.elapsed() >= TIME_BUDGET {
                 break;

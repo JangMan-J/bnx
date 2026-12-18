@@ -1,5 +1,5 @@
 //! Authenticated GraphQL metadata; public downloads use a separate, token-free request.
-use crate::http::Http;
+use crate::http::{Http, RateLimited};
 use anyhow::{Context, Result, ensure};
 use jiff::Timestamp;
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
@@ -210,6 +210,9 @@ impl Client {
         let mut reply: Envelope<BTreeMap<String, Value>> =
             serde_json::from_slice(&self.http.graphql(&self.graphql, &self.token, &query)?)?;
         for error in reply.errors {
+            if error["type"] == "RATE_LIMITED" {
+                return Err(RateLimited(format!("GitHub GraphQL: {error}")).into());
+            }
             // Missing repositories or tags are negative results, not archive rejections on transport errors.
             ensure!(
                 error.get("type").and_then(Value::as_str) == Some("NOT_FOUND"),
@@ -221,11 +224,16 @@ impl Client {
             .take()
             .context("GitHub GraphQL returned no data")?;
         if let Some(quota) = data.remove("rateLimit") {
-            ensure!(
-                quota["remaining"].as_u64().unwrap_or(0) >= self.quota_reserve,
-                "GitHub GraphQL quota reserve reached; resets {}",
-                quota["resetAt"]
-            );
+            let remaining = quota["remaining"]
+                .as_u64()
+                .context("missing GraphQL remaining quota")?;
+            if remaining < self.quota_reserve {
+                return Err(RateLimited(format!(
+                    "GitHub GraphQL quota reserve reached ({remaining} left); resets {}",
+                    quota["resetAt"]
+                ))
+                .into());
+            }
         }
         Ok(serde_json::from_value(serde_json::to_value(data)?)?)
     }

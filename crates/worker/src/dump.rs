@@ -16,7 +16,6 @@ use std::{
 pub struct Catalog {
     pub at: Option<Timestamp>,
     pub ids: BTreeMap<String, u64>,
-    pub deleted: BTreeSet<u64>,
     pub versions: BTreeMap<String, BTreeMap<Version, Candidate>>,
 }
 
@@ -28,10 +27,6 @@ struct Meta {
 struct Crate {
     id: u64,
     name: String,
-}
-#[derive(Deserialize)]
-struct Deleted {
-    id: u64,
 }
 #[derive(Deserialize)]
 struct Release {
@@ -90,12 +85,6 @@ fn scan(stream: impl Read, select: impl Fn(&str) -> bool, all_versions: bool) ->
                     }
                 }
             }
-            "deleted_crates.csv" => {
-                ensure!(tables.insert("deleted"), "duplicate deleted_crates.csv");
-                for row in csv::Reader::from_reader(&mut entry).deserialize::<Deleted>() {
-                    result.deleted.insert(row?.id);
-                }
-            }
             "versions.csv" => {
                 ensure!(
                     tables.contains("crates") && tables.insert("versions"),
@@ -146,12 +135,12 @@ fn scan(stream: impl Read, select: impl Fn(&str) -> bool, all_versions: bool) ->
             }
             _ => continue,
         }
-        if tables.len() == 4 {
+        if tables.len() == 3 {
             break;
         }
     }
     ensure!(
-        tables.len() == 4,
+        tables.len() == 3,
         "incomplete crates.io dump: read {tables:?}"
     );
     Ok(result)

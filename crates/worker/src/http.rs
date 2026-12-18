@@ -1,8 +1,19 @@
 use anyhow::{Result, ensure};
-use std::{io::Read, time::Duration};
+use std::{fmt, io::Read, time::Duration};
 use ureq::{Agent, Body, http::Response};
 
 pub const USER_AGENT: &str = "bnx-worker (github.com/JangMan-J/bnx)";
+
+#[derive(Debug)]
+pub struct RateLimited(pub String);
+
+impl fmt::Display for RateLimited {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.write_str(&self.0)
+    }
+}
+
+impl std::error::Error for RateLimited {}
 
 #[derive(Clone)]
 pub struct Http(Agent);
@@ -46,12 +57,41 @@ impl Http {
             .post(url)
             .header("Authorization", format!("Bearer {token}"))
             .send_json(serde_json::json!({"query": query}))?;
-        ensure!(
-            response.status().is_success(),
-            "GitHub GraphQL returned HTTP {}",
-            response.status()
+        let status = response.status();
+        if status.is_success() {
+            return read(response.into_body(), 16 << 20);
+        }
+
+        let (parts, body) = response.into_parts();
+        let header = |name: &str| {
+            parts
+                .headers
+                .get(name)
+                .and_then(|v| v.to_str().ok())
+                .unwrap_or("-")
+        };
+        let remaining = header("x-ratelimit-remaining");
+        let reset = header("x-ratelimit-reset");
+        let retry = header("retry-after");
+        let mut bytes = Vec::new();
+        body.into_reader().take(8192).read_to_end(&mut bytes)?;
+        let json = serde_json::from_slice::<serde_json::Value>(&bytes).unwrap_or_default();
+        let message = json["message"]
+            .as_str()
+            .or_else(|| json["errors"][0]["message"].as_str())
+            .unwrap_or("no GitHub error message");
+        let detail = format!(
+            "GitHub GraphQL returned HTTP {status}: {message:?} (remaining={remaining}, reset={reset}, retry-after={retry})"
         );
-        read(response.into_body(), 16 << 20)
+        if status == 429
+            || (status == 403
+                && (remaining == "0"
+                    || retry != "-"
+                    || message.to_ascii_lowercase().contains("rate limit")))
+        {
+            return Err(RateLimited(detail).into());
+        }
+        anyhow::bail!(detail)
     }
 }
 

@@ -8,6 +8,8 @@ mod github;
 mod http;
 mod journal;
 mod maintain;
+#[cfg(test)]
+mod maintenance_tests;
 mod publish;
 mod retry;
 mod store;
