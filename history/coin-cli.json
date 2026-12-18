@@ -1,0 +1,1 @@
+{"0.0.8":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/HighDesertCode/coin-cli/releases/download/v0.0.8/coin-cli-x86_64-pc-windows-msvc.zip","sha256":"bbfabb6113c8c2352b8a66b431e1e9b1378696f93be28ce633b5ff0a960e171a","bins":{"coin":"coin.exe"}}}}}
