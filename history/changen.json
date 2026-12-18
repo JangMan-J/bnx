@@ -1,0 +1,1 @@
+{"0.1.9":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/wiiznokes/changen/releases/download/0.1.9/changen-x86_64-unknown-linux-gnu.tar.gz","sha256":"44883fb290e9c156dac91410b676ca8c722ac6dc08157a3d49404de8ca8e3269","bins":{"changen":"changen"}}}}}
