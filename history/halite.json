@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/reednaa/halite/releases/download/v0.1.0/halite-0.1.0-aarch64-apple-darwin.tar.gz","sha256":"d688bc37ac58ea1b9d21b94d171d3c8fd8ad7e523fe070d1d35b4acd408915a1","bins":{"halite":"halite"}}}}}
