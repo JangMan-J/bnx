@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/daphnediane/container-mount/releases/download/v0.1.0/container-mount-aarch64-apple-darwin-v0.1.0.tar.gz","sha256":"4c0f64279d5fdfbe068ecf18f97b239057e265f2bc729c0cd01202697e4d397d","bins":{"container-mount":"container-mount-aarch64-apple-darwin-v0.1.0/container-mount"}}}}}
