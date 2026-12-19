@@ -1,0 +1,1 @@
+{"0.2.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/claude-agent-foxvuk/rust-inquisitor/releases/download/v0.2.1/rust-inquisitor-0.2.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"ec07a09207b7118d2a5ad49ddfa7b2b1cbd1efe650b4cbc9fdd111a5b5e2f7de","bins":{"rust-inquisitor":"rust-inquisitor"}}}}}
