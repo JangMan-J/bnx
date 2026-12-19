@@ -1,0 +1,1 @@
+{"0.6.1":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/coursesproject/courses/releases/download/v0.6.1/courses_v0.6.1_x86_64-unknown-linux-musl.tar.gz","sha256":"a557aa98b21942ba9ceed9ef1a9ad1feda1cd6f3c27627f4073e7331d036d613","bins":{"courses":"courses"}}}}}
