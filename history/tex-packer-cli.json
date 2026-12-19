@@ -1,0 +1,1 @@
+{"0.4.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Latias94/tex-packer/releases/download/v0.4.0/tex-packer-cli-x86_64-pc-windows-msvc.zip","sha256":"f53bbc5b28314f9d10cb862542a65fd7373ade32887d4a27d9687def3cd7ba26","bins":{"tex-packer":"tex-packer.exe"}}}}}
