@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_javadoc-x86_64-pc-windows-msvc.zip","sha256":"33f289df425293b4b23857c82b4f9e466d7d0ad4fadc054107d2c3d56db54437","bins":{"javadoc":"javadoc.exe"}}}}}

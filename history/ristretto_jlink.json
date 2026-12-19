@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jlink-x86_64-pc-windows-msvc.zip","sha256":"51543d286e873e14bd30bc19afb1866df3d6a22b2b5f2038a39ca38bd03a64b7","bins":{"jlink":"jlink.exe"}}}}}

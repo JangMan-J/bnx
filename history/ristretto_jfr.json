@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jfr-x86_64-pc-windows-msvc.zip","sha256":"de215d5cdc60301e0fe95e91339132d7f7da53603e5622d2c950d1f51bac5943","bins":{"jfr":"jfr.exe"}}}}}

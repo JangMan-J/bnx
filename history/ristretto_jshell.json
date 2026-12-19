@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jshell-x86_64-pc-windows-msvc.zip","sha256":"03af0c1c5a8ac76cd4b3e1a165075acc9d2bd3fcca6170f6f396bf5089880d0f","bins":{"jshell":"jshell.exe"}}}}}

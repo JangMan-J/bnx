@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_javap-x86_64-pc-windows-msvc.zip","sha256":"56dd23e7a1d377c421605f7dfa8fcc5c297ce417bb4c321dfce00b9b9ed4cb8a","bins":{"javap":"javap.exe"}}}}}

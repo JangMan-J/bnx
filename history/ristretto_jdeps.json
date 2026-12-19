@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jdeps-x86_64-pc-windows-msvc.zip","sha256":"dc5802b5712882984de1da7c744ebf2d2a956246e26e1433699e63be3e8996cf","bins":{"jdeps":"jdeps.exe"}}}}}

@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jmod-x86_64-pc-windows-msvc.zip","sha256":"24c9a9c8812a0b7a4f02fc1820a3b08637c5509058d316538d24d9e58badc0eb","bins":{"jmod":"jmod.exe"}}}}}
