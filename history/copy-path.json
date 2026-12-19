@@ -1,0 +1,1 @@
+{"0.1.4":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ahaoboy/copy-path/releases/download/v0.1.4/copy-path-x86_64-pc-windows-msvc.zip","sha256":"a6f2ff2b2c5645cb51c7217abd57a87907272f2cf8023b50ffea0de0b5329d62","bins":{"copy-path":"copy-path.exe"}}}}}
