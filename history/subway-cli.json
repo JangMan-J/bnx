@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ghaliomar/subway-cli/releases/download/v0.1.0/subway-cli-x86_64-pc-windows-msvc.zip","sha256":"2162e4d264fee0a9efb7ddc0b47968fd459f343570cbcb6370cab371bebf9007","bins":{"subway":"subway.exe"}}}}}
