@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jdb-x86_64-pc-windows-msvc.zip","sha256":"92aec0f7f48adc8bc759196c78ac7bd7641c2ee921e68114c50526daa0541ac1","bins":{"jdb":"jdb.exe"}}}}}

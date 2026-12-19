@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jar-x86_64-pc-windows-msvc.zip","sha256":"cce5fb0b798ff865b4d5a636326e091866f9e6a366b9d55bafe5067e1f05ab70","bins":{"jar":"jar.exe"}}}}}

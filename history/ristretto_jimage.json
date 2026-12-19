@@ -1,0 +1,1 @@
+{"0.36.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/theseus-rs/ristretto/releases/download/v0.36.0/ristretto_jimage-x86_64-pc-windows-msvc.zip","sha256":"ee28d3a82590c5596299eb0be7c9502a810ac3a7b25ee97f446ba330059147c0","bins":{"jimage":"jimage.exe"}}}}}
