@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/myaux0/argon2-rust-cli/releases/download/v0.3.0/argon2-rust-cli-x86_64-pc-windows-msvc.zip","sha256":"6d50369220109150027df635ff8e2a8beeb4b34b2993f842d1cdd73e3b453e0d","bins":{"argon2-rust-cli":"argon2-rust-cli.exe"}}}}}
