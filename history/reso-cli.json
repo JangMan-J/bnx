@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/resolang/reso/releases/download/v0.1.0/reso-cli-x86_64-pc-windows-msvc.zip","sha256":"9b8acdb0d375ed1cf3f4e5fbf4f62eaa6161f28ac675f9a78723289ffaa10729","bins":{"reso":"reso.exe"}}}}}
