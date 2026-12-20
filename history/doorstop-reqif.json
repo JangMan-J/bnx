@@ -1,0 +1,1 @@
+{"0.1.2":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/invap/doorstop-reqif/releases/download/0.1.2/doorstop-reqif_0.1.2_x86_64-unknown-linux-musl.tar.gz","sha256":"d8fe0fe264d49f732bd0b70d77a77c5ef1b1c9e15ee194e7a7b2f0b9fb80973e","bins":{"doorstop-reqif":"doorstop-reqif"}}}}}
