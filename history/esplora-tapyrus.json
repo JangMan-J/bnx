@@ -1,0 +1,1 @@
+{"0.5.7":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/chaintope/esplora-tapyrus/releases/download/v0.5.7/electrs-v0.5.7-aarch64-apple-darwin.tar.gz","sha256":"6d721eba1c9191f5c01a8edb18b0ec16865cedd5e8bc1176c9c2d17e4373f223","bins":{"electrs":"electrs"}}}}}
