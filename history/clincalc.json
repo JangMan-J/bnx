@@ -1,0 +1,1 @@
+{"0.5.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/ohtf/clincalc/releases/download/v0.5.0/clincalc-x86_64-pc-windows-msvc.zip","sha256":"9fb03cc88c265a6dfb9b5e9887f339bdc7a760c223d5763cf3b6b9c376e87cc7","bins":{"clincalc":"clincalc.exe"}}}}}
