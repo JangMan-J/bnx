@@ -1,0 +1,1 @@
+{"0.8.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/finalfusion/finalfrontier/releases/download/0.8.0/finalfrontier-0.8.0-x86_64-unknown-linux-musl.tar.gz","sha256":"7d00b1adeeeede67d376c3d2733ad5a21ca74e63f63117ce4d3e705fb0f36c07","bins":{"finalfrontier":"finalfrontier"}}}}}
