@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/conao3/cargo-unkernel/releases/download/v0.1.0/cargo-unkernel-v0.1.0-x86_64-pc-windows-msvc.zip","sha256":"af5e5d7abb829c3fc938e52173012a878bea572fdcb8270f046a4f4452dcd309","bins":{"cargo-unkernel":"cargo-unkernel.exe"}}}}}
