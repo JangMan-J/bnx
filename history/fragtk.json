@@ -1,0 +1,1 @@
+{"1.7.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/stuart-lab/fragtk/releases/download/1.7.0/fragtk_1.7.0_x86_64-unknown-linux-musl.tar.gz","sha256":"f7e447e440a2f766063e37424b1d02fc3a702522da38154e41f84c469cb52422","bins":{"fragtk":"fragtk"}}}}}
