@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/mgramigna/elmforge/releases/download/v0.1.0/elmforge-cli-x86_64-pc-windows-msvc.zip","sha256":"8c974861f299c5d2456e034826a3663f490a05a47115c583f2ca8bb684fa8ec1","bins":{"elmforge":"elmforge.exe"}}}}}
