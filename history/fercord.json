@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/kekonn/fercord/releases/download/v0.2.0/fercord-x86_64-unknown-linux-gnu.tar.xz","sha256":"0c4bbb769b72af6bcdd5b5f1fbdd10a91a13c8f01fc313d7f5ac18ed037b5931","bins":{"fercord":"fercord-x86_64-unknown-linux-gnu/fercord"}}}}}
