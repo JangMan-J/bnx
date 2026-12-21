@@ -1,0 +1,1 @@
+{"0.1.2":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/nanonet-project/nanonet/releases/download/v0.1.2/nanonet-v0.1.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"60980cb4a267e712c6b5020319c8910fb7499ca83e62af000f6729ca0c32386c","bins":{"nanonet":"./nanonet"}}}}}
