@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Veba-n/rattle-contracts/releases/download/v0.3.0/cargo-rattle-contracts-x86_64-unknown-linux-gnu.tar.gz","sha256":"ec708d161f83e9221a79bdf1a605d8ae17de09d08e02685b7df0a66d4e2792fb","bins":{"cargo-rattle-contracts":"cargo-rattle-contracts"}}}}}
