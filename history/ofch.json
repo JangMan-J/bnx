@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/oneAI-company/ofch/releases/download/v0.2.0/ofch-aarch64-apple-darwin.tar.gz","sha256":"ddf74fae9526848dbbe99cb8e09d06389533f2604589dea6c46a32994cb16bc4","bins":{"ofch":"ofch"}}}}}
