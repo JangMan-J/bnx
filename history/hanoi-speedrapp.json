@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/SpeckyYT/hanoi-speedrapp/releases/download/v0.1.0/hanoi-speedrapp_v0.1.0_x86_64-unknown-linux-musl.zip","sha256":"013cff6340770b4490868f99a19f62c83803b937574b300370cb97579cec60f0","bins":{"hanoi-speedrapp":"hanoi-speedrapp"}}}}}
