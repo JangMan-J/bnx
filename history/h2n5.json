@@ -1,0 +1,1 @@
+{"0.1.8":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/aschampion/h2n5/releases/download/v0.1.8/h2n5-aarch64-apple-darwin.tgz","sha256":"37a173a4ff09146cb7ff2d1351724254e92c7544cdd9d488fbaa6e46e20a3b94","bins":{"h2n5":"h2n5-aarch64-apple-darwin"}}}}}
