@@ -1,0 +1,1 @@
+{"0.1.3":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/EliteScripts/hopla/releases/download/v0.1.3/hopla-v0.1.3-x86_64-unknown-linux-musl.tar.gz","sha256":"7b12409e0387b35d18f8999c4fe02df7cf5800a66110222f3da13870c3d151dd","bins":{"hopla":"hopla-v0.1.3-x86_64-unknown-linux-musl/hopla"}}}}}
