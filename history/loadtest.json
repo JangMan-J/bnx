@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/AbdeldjalilChougui/loadtest/releases/download/v0.1.0/loadtest-x86_64-pc-windows-msvc.zip","sha256":"846ed215bb5109f7ede31c6997ff1923c5e7654db784612f72c5f681bffefcf0","bins":{"loadtest":"loadtest.exe"}}}}}
