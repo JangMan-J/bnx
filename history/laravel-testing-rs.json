@@ -1,0 +1,1 @@
+{"0.4.3":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/jfatr/laravel-testing-rs/releases/download/v0.4.3/cargo-laravel-test-aarch64-apple-darwin.tar.gz","sha256":"dc538ac87bae8fd109249e3afc4658fce647d3ce77bd67692fd82457af29157c","bins":{"cargo-laravel-test":"cargo-laravel-test"}}}}}
