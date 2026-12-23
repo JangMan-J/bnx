@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Comprehensive-Computing/warp/releases/download/v0.1.0/warp-0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"39414a3caa8e2f877952c608d8b03474faf024ea2b8708fcbfb2a99c24fda034","bins":{"warp":"warp"}}}}}
