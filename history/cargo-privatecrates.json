@@ -1,0 +1,1 @@
+{"0.2.10":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/instantstartup/privatecrates.dev/releases/download/v0.2.10/cargo-privatecrates-x86_64-pc-windows-msvc.zip","sha256":"e39fafea0e48816bc92fdf4ef9b1cd4ca23c8b7b501951081ee0107cd873d0b6","bins":{"cargo-privatecrates":"cargo-privatecrates-x86_64-pc-windows-msvc/cargo-privatecrates.exe"}}}}}
