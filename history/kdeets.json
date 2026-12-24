@@ -1,0 +1,1 @@
+{"0.1.31":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/jerus-org/kdeets/releases/download/kdeets-v0.1.31/kdeets-x86_64-unknown-linux-gnu.tar.gz","sha256":"986ca131df97a28d45d3cb4ed22d421eead9d708b9f11dd7ab813068f1834ad9","bins":{"kdeets":"kdeets"}}}}}
