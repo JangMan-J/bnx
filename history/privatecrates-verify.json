@@ -1,0 +1,1 @@
+{"0.2.10":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/instantstartup/privatecrates.dev/releases/download/v0.2.10/privatecrates-verify-x86_64-pc-windows-msvc.zip","sha256":"d67eff9966c42e0226345704de2c69486fdc9190ac4a1e27b0b9bbb37f54067d","bins":{"privatecrates-verify":"privatecrates-verify-x86_64-pc-windows-msvc/privatecrates-verify.exe"}}}}}
