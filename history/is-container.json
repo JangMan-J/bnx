@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/maolonglong/is-container/releases/download/0.1.0/is-container-0.1.0-x86_64-unknown-linux-musl.tar.gz","sha256":"6b1c6ae9f4d016a040cd3e65ef57a3cf6476b92d6f141dce066b7ab61119c2e2","bins":{"is-container":"is-container"}}}}}
