@@ -1,0 +1,1 @@
+{"0.0.1":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/masakiyuizzz/ymp/releases/download/v0.0.1/ymp-0.0.1-aarch64-apple-darwin.tar.gz","sha256":"0115dfee40c4e07d75f0af0af3c6e5e3fd1e209380eb431ce4aacf962a8eb9ed","bins":{"ymp":"ymp-0.0.1-aarch64-apple-darwin/ymp"}}}}}
