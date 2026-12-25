@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/kjmrknsn/livy-manager/releases/download/0.1.0/livy-manager-0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"c98f0d7e23680576ca8dbb32b391edf430931c51c191e8a20ea0ca2b2469ff8f","bins":{"livy-manager":"livy-manager-0.1.0-x86_64-unknown-linux-gnu/livy-manager"}}}}}
