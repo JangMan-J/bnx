@@ -1,0 +1,1 @@
+{"0.10.5":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/eRgo35/lyra/releases/download/v0.10.5/lyra-x86_64-unknown-linux-gnu.tar.xz","sha256":"b47cf2a6597e520c1f67f2cec93f8ee83acf3dbec1930e9682a65b3882f74888","bins":{"lyra":"lyra-x86_64-unknown-linux-gnu/lyra"}}}}}
