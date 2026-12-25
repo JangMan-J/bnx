@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Kalmarv/locum/releases/download/v0.1.0/locum-cli-0.1.0-x86_64-pc-windows-msvc.zip","sha256":"11b991f52bdcbab636e0a085b878681124709535aa9d04bd2df2390f119219fd","bins":{"locum-cli":"locum-cli-0.1.0-x86_64-pc-windows-msvc/locum-cli.exe"}}}}}
