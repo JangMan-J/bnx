@@ -1,0 +1,1 @@
+{"0.9.1":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/Epistates/pmetal/releases/download/v0.9.1/pmetal-v0.9.1-aarch64-apple-darwin.tar.gz","sha256":"6250f9df0c97da7d22ff15119673344ec61622a6da06329d749a1a7771f4f5ea","bins":{"pmetal":"pmetal"}}}}}
