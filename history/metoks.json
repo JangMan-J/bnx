@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/maxinelevesque/metoks/releases/download/v0.1.1/metoks-v0.1.1-aarch64-apple-darwin.tar.gz","sha256":"fa53adb31a5b30d76efc8c523fa1d6496f31a9e3af816325439ff1aec52558c3","bins":{"metoks":"metoks"}}}}}
