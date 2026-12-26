@@ -1,0 +1,1 @@
+{"1.1.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/konanzheng/nb3_import/releases/download/v1.1.1/nb3_import-x86_64-unknown-linux-gnu.tar.gz","sha256":"fe42f5dc722a3bc3b185a0e5c3bccd85d809e445a9780ec36d925c9b4fe9eb5d","bins":{"nb3_import":"nb3_import"}}}}}
