@@ -1,0 +1,1 @@
+{"1.0.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/typho/opstr/releases/download/v1.0.0/opstr_v1.0.0_x86_64-unknown-linux-musl.tar.gz","sha256":"4edee5647d16ba71c604adfb9103369936527a8cd86a0be3253aa04b453a60fc","bins":{"opstr":"opstr"}}}}}
