@@ -1,0 +1,1 @@
+{"0.1.3":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Natoandro/park/releases/download/v0.1.3/park-v0.1.3-x86_64-unknown-linux-gnu.tar.gz","sha256":"6fd0f99b3b9aa3fb5f63e8dfc4d5ac534e078748d39e462d1caede877cdfe18f","bins":{"park":"park-v0.1.3-x86_64-unknown-linux-gnu/park"}}}}}
