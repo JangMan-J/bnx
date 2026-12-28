@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/Kynonim/Gameku/releases/download/v0.1.1/gameku-v0.1.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"0fe4c400e4564b1a3f591cc0d87afb0346cd877d2d7a652c170767a3200010fb","bins":{"gameku":"./gameku"}}}}}
