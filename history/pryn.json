@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/MQSethar/pryn/releases/download/v0.1.0/pryn-v0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"2c96609110d1cc5ce318f4b11e54acd3e2096a8252db3bbcc5bb588298fad6e8","bins":{"pryn":"pryn-v0.1.0/pryn"}}}}}
