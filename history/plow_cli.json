@@ -1,0 +1,1 @@
+{"0.5.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/field33/plow/releases/download/plow_cli-v0.5.1/plow_cli-x86_64-unknown-linux-gnu.tar.xz","sha256":"190e72f725d56601f497cb1e398c86293cfcf82339ee0e21d5fa4956f425e77e","bins":{"plow":"plow_cli-x86_64-unknown-linux-gnu/plow"}}}}}
