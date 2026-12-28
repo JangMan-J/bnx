@@ -1,0 +1,1 @@
+{"0.3.2":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/JayanAXHF/portside/releases/download/v0.3.2/portside-tui-x86_64-pc-windows-msvc-v0.3.2.zip","sha256":"b65c438c580429e588a3b69c87c2e4025e0daffa943c9b1613a6f787a6693738","bins":{"portside":"portside.exe"}}}}}
