@@ -1,0 +1,1 @@
+{"0.3.2":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/theuselessai/plit/releases/download/v0.3.2/plit-v0.3.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"8fffaf18ed9e2ec50ef1eef02f751e8f2c466ca15b892f4d7db11c1b57cd108c","bins":{"plit":"plit"}}}}}
