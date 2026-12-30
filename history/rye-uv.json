@@ -1,0 +1,1 @@
+{"0.1.2":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/lucianosrp/rye-uv/releases/download/v0.1.2/rye-uv_v0.1.2_x86_64-unknown-linux-musl.tar.gz","sha256":"b2a842fe86b7584dc37a45c3978c1ba0ee644075d2a0dff34fc58a04f0c32e9a","bins":{"rye-uv":"rye-uv"}}}}}
