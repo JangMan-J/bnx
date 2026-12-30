@@ -1,0 +1,1 @@
+{"1.0.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/moriturus/sanjo/releases/download/1.0.0/sanjo_x86_64-unknown-linux-musl.zip","sha256":"12dce11d04e69895863a22c8de3eae3f2dbeb69b838848ee6639b39929f65e53","bins":{"sanjo":"sanjo"}}}}}
