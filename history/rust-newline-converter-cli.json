@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/spitfire05/rnc/releases/download/0.1.1/rnc-0.1.1-x86_64-pc-windows-msvc.zip","sha256":"7ae7a0d418ab3dc17883d78af0c8a8cb2971f229a9e7ba5b24144630a3a8ddda","bins":{"rnc":"rnc-0.1.1-x86_64-pc-windows-msvc/rnc.exe"}}}}}
