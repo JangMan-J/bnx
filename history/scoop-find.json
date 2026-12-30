@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/amorphobia/scoop-find/releases/download/v0.1.0/scoop-find-x86_64-pc-windows-msvc.zip","sha256":"29f3d5fba1c773427da39674597ee957933a1542990935c550fa21c05a616aeb","bins":{"scoop-find":"scoop-find.exe"}}}}}
