@@ -1,0 +1,1 @@
+{"0.5.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/Aine-dickson/rux/releases/download/v0.5.1/rux-v0.5.1-x86_64-pc-windows-msvc.zip","sha256":"fa82e8dca5413c70edd83fe40fc668eb8ddfe4a917d7d5fbac1fb5a4aa821fe2","bins":{"rux":"rux.exe"}}}}}
