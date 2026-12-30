@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/jaon13/tinbox/releases/download/v0.3.0/tinbox-v0.3.0-x86_64-pc-windows-msvc.zip","sha256":"6c9802df08934ed80442c0d1d4aeac0ed75ee1450348b61165ebe06e989b98aa","bins":{"tinbox":"tinbox.exe"}}}}}
