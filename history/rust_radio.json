@@ -1,0 +1,1 @@
+{"1.0.1":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/palaster/rust_radio/releases/download/v1.0.1/rust_radio-1.0.1-x86_64-unknown-linux-gnu.tar.gz","sha256":"de6b596cfb9843ad41881fd6090227b313bb74706477e4f70db101e79768e39f","bins":{"rust_radio":"rust_radio-1.0.1-x86_64-unknown-linux-gnu"}}}}}
