@@ -1,0 +1,1 @@
+{"0.1.16":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/ziuus/settings-tui/releases/download/v0.1.16/settings-tui-v0.1.16-x86_64-unknown-linux-gnu.tar.gz","sha256":"db423fb89350478c2fa46dad77f27a180a6400a42f9aad1705802d2d6a055c57","bins":{"settings-tui":"settings-tui"}}}}}
