@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/jonboh/shai/releases/download/v0.1.0/shai-0.1.0-x86_64-unknown-linux-gnu.tar.gz","sha256":"fa260985ac24a13d2b5060fd4e312298b8b79e9f1d662466e457ef3d0ce53bb3","bins":{"shai":"shai"}}}}}
