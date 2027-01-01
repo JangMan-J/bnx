@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/tahakuzgun/ravust/releases/download/v0.1.1/ravust-0.1.1-x86_64-pc-windows-msvc.zip","sha256":"d10f6d1378efb257f496185f9fb57096db41ccb9ad566cd6b68a7571ffa7a059","bins":{"ravust":"ravust-0.1.1-x86_64-pc-windows-msvc/ravust.exe"}}}}}
