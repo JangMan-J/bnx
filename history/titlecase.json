@@ -1,0 +1,1 @@
+{"0.9.1":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/wezm/titlecase/releases/download/0.9.1/titlecase-0.9.1-x86_64-pc-windows-msvc.zip","sha256":"7d9773ca26c3af70a471bb505a6aa33edcd03be7837463737ece7537ff7a09c3","bins":{"titlecase":"titlecase.exe"}}}}}
