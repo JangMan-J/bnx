@@ -1,0 +1,1 @@
+{"0.1.2":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/pando85/timer/releases/download/v0.1.2/timer-0.1.2-x86_64-unknown-linux-gnu.tar.gz","sha256":"851cc96fb21861c8fcd3ba0acc83dd67ef1862f922fd0b644eb15563de09e4ca","bins":{"timer":"timer"}}}}}
