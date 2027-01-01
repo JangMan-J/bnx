@@ -1,0 +1,1 @@
+{"0.3.0":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/RIZAmohammadkhan/TerminalMusicPlayer/releases/download/v0.3.0/trix-player-x86_64-unknown-linux-gnu.tar.xz","sha256":"e9d994a31fcb4cd9db1c2abf53102fa4ccf4a7600d65d9b95f20e0265194c88f","bins":{"trix":"trix-player-x86_64-unknown-linux-gnu/trix"}}}}}
