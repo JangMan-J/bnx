@@ -1,0 +1,1 @@
+{"0.1.1":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/wc0x2b/truthsayer/releases/download/v0.1.1/truthsayer-v0.1.1-x86_64-unknown-linux-musl.tar.gz","sha256":"279599589ff8df669dab5a7855423df00bddf190659b39451f7bfbdcb18cae6b","bins":{"truthsayer":"truthsayer"}}}}}
