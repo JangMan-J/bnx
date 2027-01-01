@@ -1,0 +1,1 @@
+{"1.0.0":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/Dimitri-chln/tt2-climb-the-tower/releases/download/1.0.0/tt2-climb-the-tower_1.0.0_x86_64-unknown-linux-musl.tar.gz","sha256":"64d545ee0b35723c46100ec5a202fba65bc7faffd15287d41758464abfec02a2","bins":{"tt2-climb-the-tower":"tt2-climb-the-tower"}}}}}
