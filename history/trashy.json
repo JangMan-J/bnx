@@ -1,0 +1,1 @@
+{"1.0.3":{"targets":{"x86_64-unknown-linux-gnu":{"url":"https://github.com/oberblastmeister/trashy/releases/download/v1.0.3/trash-x86_64-unknown-linux-gnu.tar.gz","sha256":"289dd28e3188e75fce1dc575cf25d0d7e08c377c7e871d517813028e4e3ac8ea","bins":{"trash":"trash"}}}}}
