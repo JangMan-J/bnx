@@ -1,0 +1,1 @@
+{"0.1.0":{"targets":{"aarch64-apple-darwin":{"url":"https://github.com/ncipollo/sour/releases/download/0.1.0/sour-aarch64-apple-darwin.tar.gz","sha256":"7af32b0b081b5a97bb3e3a8e47eff00a0f8aa99b454178bb4c4a1ea4eb6303be","bins":{"sour":"sour"}}}}}
