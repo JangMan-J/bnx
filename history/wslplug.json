@@ -1,0 +1,1 @@
+{"0.2.0":{"targets":{"x86_64-pc-windows-msvc":{"url":"https://github.com/inaku-Gyan/wslplug/releases/download/v0.2.0/wslplug-x86_64-pc-windows-msvc.zip","sha256":"727c8072662100644b2b9c5e3628c527af5ec442c498676709fc33e5eb176355","bins":{"wslplug":"wslplug-x86_64-pc-windows-msvc/wslplug.exe"}}}}}
