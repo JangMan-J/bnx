@@ -1,0 +1,1 @@
+{"0.11.4":{"targets":{"x86_64-unknown-linux-musl":{"url":"https://github.com/Sustenaut/pubrel/releases/download/v0.11.4/pubrel-0.11.4-x86_64-unknown-linux-musl.tar.gz","sha256":"dacf23d1a317d116e0b98c9deb4075264d362032548734c74553c622e2b88a23","bins":{"pubrel":"pubrel"}}}}}
